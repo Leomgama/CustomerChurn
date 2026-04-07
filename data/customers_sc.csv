@@ -1,0 +1,545 @@
+customer_id,customer_name,state,branch,branch_lat,branch_lng,customer_lat,customer_lng,active,segment,industry,contract_type,customer_since,preferred_channel,payment_method,payment_terms,satisfaction_score,support_tickets_12m,account_manager
+SC-CL1000009,Customer_1,South Carolina,Charleston,32.7765,-79.9311,32.701224,-79.860223,Y,SMB,Manufacturing,Annual,2023-05-01,Online Portal,Credit Card,Net 60,4.1,0,David Chen
+SC-CL1000028,Customer_2,South Carolina,Greenville,34.8526,-82.394,35.123029,-82.479102,N,Enterprise,Construction,Annual,2023-02-01,Phone,ACH Transfer,Net 30,1.6,5,James Carter
+SC-CL1000076,Customer_3,South Carolina,Columbia,34.0007,-81.0348,34.139896,-81.266665,Y,Mid-Market,Retail,Annual,2018-10-01,Phone,Credit Card,Due on Receipt,4.2,8,Emily Rodriguez
+SC-CL1000104,Customer_4,South Carolina,Columbia,34.0007,-81.0348,34.059895,-80.931856,Y,Mid-Market,Government,Month-to-Month,2018-04-01,Phone,ACH Transfer,Net 60,3.6,0,Emily Rodriguez
+SC-CL1000119,Customer_5,South Carolina,Charleston,32.7765,-79.9311,32.570111,-79.918915,Y,Mid-Market,Manufacturing,Annual,2022-04-01,Sales Rep,Check,Net 60,3.1,0,Emily Rodriguez
+SC-CL1000177,Customer_6,South Carolina,Greenville,34.8526,-82.394,34.646197,-82.230609,Y,SMB,Technology,Multi-Year,2021-04-01,Online Portal,Check,Net 60,4.3,8,Marcus Webb
+SC-CL1000204,Customer_7,South Carolina,Greenville,34.8526,-82.394,34.58745,-82.381902,Y,SMB,Technology,Month-to-Month,2018-03-01,Phone,Check,Due on Receipt,3.6,4,James Carter
+SC-CL1000244,Customer_8,South Carolina,Columbia,34.0007,-81.0348,34.220406,-80.823491,Y,Mid-Market,Real Estate,Month-to-Month,2020-03-01,Online Portal,Credit Card,Net 60,4.2,5,Marcus Webb
+SC-CL1000255,Customer_9,South Carolina,Charleston,32.7765,-79.9311,32.837169,-79.899956,N,SMB,Nonprofit,Annual,2020-02-01,Sales Rep,Credit Card,Net 30,1.5,15,Sarah Kim
+SC-CL1000335,Customer_10,South Carolina,Charleston,32.7765,-79.9311,32.901344,-79.894537,Y,Mid-Market,Financial Services,Month-to-Month,2020-06-01,Sales Rep,ACH Transfer,Net 60,2.7,1,James Carter
+SC-CL1000339,Customer_11,South Carolina,Charleston,32.7765,-79.9311,32.488851,-79.705108,Y,SMB,Technology,Month-to-Month,2023-08-01,Online Portal,ACH Transfer,Net 30,4.0,0,Sarah Kim
+SC-CL1000371,Customer_12,South Carolina,Greenville,34.8526,-82.394,35.134546,-82.45191,Y,Mid-Market,Government,Month-to-Month,2018-09-01,Sales Rep,ACH Transfer,Net 60,3.8,6,Marcus Webb
+SC-CL1000399,Customer_13,South Carolina,Greenville,34.8526,-82.394,35.052066,-82.613591,Y,SMB,Legal Services,Multi-Year,2022-04-01,Sales Rep,ACH Transfer,Due on Receipt,3.2,5,David Chen
+SC-CL1000426,Customer_14,South Carolina,Greenville,34.8526,-82.394,34.680003,-82.67673,Y,SMB,Education,Multi-Year,2023-04-01,Sales Rep,ACH Transfer,Net 60,4.3,0,Sarah Kim
+SC-CL1000482,Customer_15,South Carolina,Charleston,32.7765,-79.9311,32.585595,-79.778018,Y,SMB,Legal Services,Multi-Year,2019-02-01,Online Portal,Credit Card,Net 60,4.4,1,Emily Rodriguez
+SC-CL1000496,Customer_16,South Carolina,Charleston,32.7765,-79.9311,32.586543,-79.858914,Y,Mid-Market,Real Estate,Multi-Year,2023-06-01,Online Portal,ACH Transfer,Net 30,3.5,7,Emily Rodriguez
+SC-CL1000502,Customer_17,South Carolina,Greenville,34.8526,-82.394,34.735145,-82.271552,Y,Enterprise,Real Estate,Annual,2019-11-01,Sales Rep,Credit Card,Due on Receipt,2.9,5,Sarah Kim
+SC-CL1000552,Customer_18,South Carolina,Columbia,34.0007,-81.0348,34.015554,-81.207022,Y,SMB,Legal Services,Multi-Year,2022-11-01,Online Portal,Credit Card,Due on Receipt,3.2,1,Marcus Webb
+SC-CL1000553,Customer_19,South Carolina,Charleston,32.7765,-79.9311,32.735667,-80.149277,Y,Mid-Market,Retail,Multi-Year,2019-08-01,Phone,Credit Card,Due on Receipt,2.9,3,Marcus Webb
+SC-CL1000559,Customer_20,South Carolina,Columbia,34.0007,-81.0348,33.875437,-81.326073,Y,SMB,Financial Services,Multi-Year,2019-11-01,Sales Rep,Check,Due on Receipt,3.4,8,Emily Rodriguez
+SC-CL1000563,Customer_21,South Carolina,Greenville,34.8526,-82.394,34.919712,-82.483647,N,Mid-Market,Retail,Month-to-Month,2018-04-01,Online Portal,Check,Net 30,1.8,15,Marcus Webb
+SC-CL1000575,Customer_22,South Carolina,Columbia,34.0007,-81.0348,33.784396,-80.980849,Y,Enterprise,Retail,Multi-Year,2021-05-01,Online Portal,Check,Net 60,4.6,5,Emily Rodriguez
+SC-CL1000580,Customer_23,South Carolina,Greenville,34.8526,-82.394,34.727887,-82.458654,Y,SMB,Education,Month-to-Month,2019-11-01,Online Portal,ACH Transfer,Net 30,2.7,5,Marcus Webb
+SC-CL1000615,Customer_24,South Carolina,Columbia,34.0007,-81.0348,33.920517,-81.072315,Y,Enterprise,Government,Multi-Year,2019-05-01,Sales Rep,Credit Card,Net 30,3.7,7,David Chen
+SC-CL1000626,Customer_25,South Carolina,Charleston,32.7765,-79.9311,32.750142,-79.688605,N,Enterprise,Construction,Month-to-Month,2022-09-01,Phone,Credit Card,Net 60,1.3,14,James Carter
+SC-CL1000638,Customer_26,South Carolina,Columbia,34.0007,-81.0348,34.171806,-81.125847,Y,SMB,Retail,Multi-Year,2022-07-01,Phone,Credit Card,Due on Receipt,3.2,6,Sarah Kim
+SC-CL1000657,Customer_27,South Carolina,Charleston,32.7765,-79.9311,32.596304,-79.922706,Y,SMB,Nonprofit,Multi-Year,2022-08-01,Phone,Credit Card,Net 60,3.4,2,Emily Rodriguez
+SC-CL1000663,Customer_28,South Carolina,Charleston,32.7765,-79.9311,32.785041,-79.760908,Y,Mid-Market,Legal Services,Multi-Year,2018-03-01,Online Portal,ACH Transfer,Net 30,2.7,0,Sarah Kim
+SC-CL1000675,Customer_29,South Carolina,Columbia,34.0007,-81.0348,34.056149,-81.096874,Y,Mid-Market,Hospitality,Month-to-Month,2022-02-01,Phone,Credit Card,Net 60,4.1,6,Marcus Webb
+SC-CL1000676,Customer_30,South Carolina,Charleston,32.7765,-79.9311,32.50437,-79.857848,Y,SMB,Education,Multi-Year,2022-05-01,Sales Rep,Credit Card,Net 30,3.5,7,Emily Rodriguez
+SC-CL1000679,Customer_31,South Carolina,Columbia,34.0007,-81.0348,34.065227,-80.817382,Y,SMB,Nonprofit,Annual,2023-12-01,Online Portal,Check,Net 30,4.9,0,Sarah Kim
+SC-CL1000730,Customer_32,South Carolina,Columbia,34.0007,-81.0348,33.803014,-80.765088,Y,Mid-Market,Hospitality,Month-to-Month,2020-11-01,Phone,Credit Card,Due on Receipt,2.8,8,Marcus Webb
+SC-CL1000735,Customer_33,South Carolina,Charleston,32.7765,-79.9311,32.515531,-80.142856,Y,Enterprise,Education,Month-to-Month,2021-03-01,Sales Rep,Credit Card,Net 30,3.4,4,Marcus Webb
+SC-CL1000736,Customer_34,South Carolina,Columbia,34.0007,-81.0348,34.270031,-80.778847,N,SMB,Education,Annual,2023-05-01,Sales Rep,Check,Net 30,2.1,14,Emily Rodriguez
+SC-CL1000745,Customer_35,South Carolina,Charleston,32.7765,-79.9311,33.055879,-79.93583,Y,SMB,Logistics,Annual,2022-02-01,Sales Rep,ACH Transfer,Net 30,4.9,2,Emily Rodriguez
+SC-CL1000792,Customer_36,South Carolina,Charleston,32.7765,-79.9311,32.961538,-80.076153,Y,Enterprise,Construction,Multi-Year,2023-09-01,Online Portal,Check,Due on Receipt,4.7,4,David Chen
+SC-CL1000863,Customer_37,South Carolina,Columbia,34.0007,-81.0348,33.883468,-81.059319,Y,SMB,Healthcare,Multi-Year,2020-03-01,Sales Rep,Credit Card,Net 30,4.0,2,Sarah Kim
+SC-CL1000892,Customer_38,South Carolina,Greenville,34.8526,-82.394,34.611203,-82.10598,Y,Mid-Market,Healthcare,Annual,2018-10-01,Online Portal,Credit Card,Net 30,3.8,8,Emily Rodriguez
+SC-CL1000920,Customer_39,South Carolina,Columbia,34.0007,-81.0348,34.11124,-81.039229,Y,SMB,Manufacturing,Multi-Year,2018-06-01,Online Portal,Credit Card,Net 30,3.3,0,Marcus Webb
+SC-CL1000940,Customer_40,South Carolina,Charleston,32.7765,-79.9311,32.740591,-80.033849,Y,SMB,Government,Multi-Year,2019-01-01,Online Portal,Check,Net 60,4.7,4,Marcus Webb
+SC-CL1000990,Customer_41,South Carolina,Columbia,34.0007,-81.0348,33.773923,-80.954759,Y,SMB,Technology,Month-to-Month,2018-12-01,Sales Rep,Credit Card,Net 60,3.1,1,Emily Rodriguez
+SC-CL1001050,Customer_42,South Carolina,Columbia,34.0007,-81.0348,33.997806,-81.190713,Y,Mid-Market,Education,Multi-Year,2022-03-01,Phone,Credit Card,Net 30,3.7,1,Marcus Webb
+SC-CL1001058,Customer_43,South Carolina,Columbia,34.0007,-81.0348,33.721333,-81.289282,N,SMB,Hospitality,Month-to-Month,2022-03-01,Sales Rep,ACH Transfer,Net 60,1.3,10,Marcus Webb
+SC-CL1001123,Customer_44,South Carolina,Charleston,32.7765,-79.9311,33.022092,-80.153772,Y,SMB,Government,Month-to-Month,2019-09-01,Phone,Credit Card,Net 30,3.2,6,Emily Rodriguez
+SC-CL1001179,Customer_45,South Carolina,Columbia,34.0007,-81.0348,33.855968,-81.257972,Y,SMB,Manufacturing,Annual,2023-05-01,Phone,ACH Transfer,Net 30,4.4,3,Sarah Kim
+SC-CL1001180,Customer_46,South Carolina,Charleston,32.7765,-79.9311,32.874013,-80.139958,Y,SMB,Financial Services,Annual,2021-09-01,Sales Rep,Check,Due on Receipt,3.5,5,Marcus Webb
+SC-CL1001183,Customer_47,South Carolina,Columbia,34.0007,-81.0348,33.887727,-81.251504,Y,SMB,Real Estate,Multi-Year,2019-02-01,Phone,Credit Card,Net 30,3.6,3,David Chen
+SC-CL1001210,Customer_48,South Carolina,Charleston,32.7765,-79.9311,32.788541,-79.846575,Y,SMB,Nonprofit,Multi-Year,2019-10-01,Sales Rep,ACH Transfer,Net 30,3.3,8,James Carter
+SC-CL1001221,Customer_49,South Carolina,Greenville,34.8526,-82.394,34.880626,-82.584872,Y,Mid-Market,Technology,Month-to-Month,2023-11-01,Sales Rep,Check,Net 30,3.1,1,Sarah Kim
+SC-CL1001224,Customer_50,South Carolina,Columbia,34.0007,-81.0348,33.811613,-81.1274,Y,Mid-Market,Construction,Multi-Year,2018-06-01,Sales Rep,Check,Net 60,2.6,1,Emily Rodriguez
+SC-CL1001257,Customer_51,South Carolina,Charleston,32.7765,-79.9311,33.058251,-79.693027,N,Mid-Market,Government,Month-to-Month,2020-11-01,Online Portal,Credit Card,Net 30,1.2,6,James Carter
+SC-CL1001315,Customer_52,South Carolina,Greenville,34.8526,-82.394,35.01768,-82.409623,Y,Enterprise,Government,Multi-Year,2019-12-01,Sales Rep,Check,Net 30,3.7,8,Sarah Kim
+SC-CL1001318,Customer_53,South Carolina,Columbia,34.0007,-81.0348,34.264399,-80.934265,Y,Mid-Market,Healthcare,Annual,2019-08-01,Phone,Check,Net 60,4.8,7,James Carter
+SC-CL1001337,Customer_54,South Carolina,Greenville,34.8526,-82.394,35.089496,-82.590608,Y,Mid-Market,Construction,Multi-Year,2018-02-01,Online Portal,Credit Card,Net 30,4.5,3,James Carter
+SC-CL1001395,Customer_55,South Carolina,Greenville,34.8526,-82.394,34.91134,-82.578627,Y,SMB,Government,Month-to-Month,2021-07-01,Phone,Credit Card,Net 30,4.1,5,Marcus Webb
+SC-CL1001429,Customer_56,South Carolina,Columbia,34.0007,-81.0348,34.253825,-81.310279,Y,SMB,Retail,Month-to-Month,2023-11-01,Sales Rep,ACH Transfer,Net 30,3.7,0,James Carter
+SC-CL1001517,Customer_57,South Carolina,Charleston,32.7765,-79.9311,32.529596,-80.129739,Y,Enterprise,Technology,Month-to-Month,2018-07-01,Sales Rep,Credit Card,Net 30,5.0,1,Emily Rodriguez
+SC-CL1001546,Customer_58,South Carolina,Columbia,34.0007,-81.0348,33.81829,-81.167646,Y,SMB,Logistics,Annual,2019-04-01,Online Portal,ACH Transfer,Net 30,4.3,1,David Chen
+SC-CL1001548,Customer_59,South Carolina,Charleston,32.7765,-79.9311,32.503636,-80.124894,Y,Mid-Market,Construction,Month-to-Month,2019-07-01,Online Portal,Check,Due on Receipt,3.0,7,Sarah Kim
+SC-CL1001577,Customer_60,South Carolina,Columbia,34.0007,-81.0348,33.895898,-81.281578,Y,SMB,Nonprofit,Annual,2019-02-01,Online Portal,Check,Net 60,3.0,7,Emily Rodriguez
+SC-CL1001619,Customer_61,South Carolina,Columbia,34.0007,-81.0348,33.933906,-81.262418,N,SMB,Government,Month-to-Month,2018-01-01,Phone,Check,Net 30,2.1,11,James Carter
+SC-CL1001638,Customer_62,South Carolina,Greenville,34.8526,-82.394,34.715409,-82.417533,Y,Mid-Market,Retail,Month-to-Month,2018-02-01,Phone,Credit Card,Net 60,4.1,8,Emily Rodriguez
+SC-CL1001673,Customer_63,South Carolina,Greenville,34.8526,-82.394,35.049843,-82.5702,Y,Enterprise,Healthcare,Annual,2019-07-01,Online Portal,Check,Net 30,4.8,3,David Chen
+SC-CL1001678,Customer_64,South Carolina,Columbia,34.0007,-81.0348,33.914752,-81.116238,Y,Mid-Market,Healthcare,Multi-Year,2021-01-01,Phone,Check,Net 30,3.7,3,Sarah Kim
+SC-CL1001690,Customer_65,South Carolina,Charleston,32.7765,-79.9311,32.645061,-79.92905,N,SMB,Construction,Month-to-Month,2021-05-01,Phone,Credit Card,Net 30,1.4,3,Sarah Kim
+SC-CL1001699,Customer_66,South Carolina,Columbia,34.0007,-81.0348,34.026318,-80.920563,Y,Mid-Market,Education,Month-to-Month,2020-07-01,Sales Rep,Credit Card,Net 30,4.8,7,Emily Rodriguez
+SC-CL1001781,Customer_67,South Carolina,Charleston,32.7765,-79.9311,32.561055,-80.207513,Y,Mid-Market,Nonprofit,Month-to-Month,2023-12-01,Sales Rep,ACH Transfer,Due on Receipt,4.2,8,Marcus Webb
+SC-CL1001858,Customer_68,South Carolina,Charleston,32.7765,-79.9311,32.957818,-79.751454,Y,Mid-Market,Education,Multi-Year,2020-04-01,Online Portal,ACH Transfer,Due on Receipt,3.7,3,James Carter
+SC-CL1001873,Customer_69,South Carolina,Charleston,32.7765,-79.9311,32.52123,-79.85436,Y,SMB,Nonprofit,Annual,2018-12-01,Online Portal,Credit Card,Net 30,4.9,8,Marcus Webb
+SC-CL1001886,Customer_70,South Carolina,Charleston,32.7765,-79.9311,33.068632,-80.182045,Y,SMB,Legal Services,Month-to-Month,2022-08-01,Phone,ACH Transfer,Net 60,3.3,0,Emily Rodriguez
+SC-CL1001907,Customer_71,South Carolina,Columbia,34.0007,-81.0348,34.164047,-80.810653,Y,Mid-Market,Healthcare,Annual,2019-01-01,Sales Rep,ACH Transfer,Due on Receipt,3.8,8,James Carter
+SC-CL1001918,Customer_72,South Carolina,Greenville,34.8526,-82.394,34.671829,-82.141477,Y,SMB,Financial Services,Multi-Year,2019-02-01,Online Portal,Credit Card,Due on Receipt,4.9,1,David Chen
+SC-CL1001971,Customer_73,South Carolina,Columbia,34.0007,-81.0348,33.704013,-81.298153,Y,Mid-Market,Real Estate,Annual,2021-02-01,Phone,Check,Net 30,4.0,3,Sarah Kim
+SC-CL1001973,Customer_74,South Carolina,Columbia,34.0007,-81.0348,34.189977,-81.168673,Y,Mid-Market,Logistics,Multi-Year,2022-10-01,Phone,Credit Card,Net 60,4.9,3,Sarah Kim
+SC-CL1001988,Customer_75,South Carolina,Greenville,34.8526,-82.394,34.976714,-82.210279,Y,Enterprise,Real Estate,Month-to-Month,2021-11-01,Phone,Check,Due on Receipt,2.6,1,Sarah Kim
+SC-CL1002020,Customer_76,South Carolina,Greenville,34.8526,-82.394,34.990004,-82.245044,Y,SMB,Nonprofit,Multi-Year,2020-05-01,Phone,Check,Net 30,4.0,8,Emily Rodriguez
+SC-CL1002113,Customer_77,South Carolina,Greenville,34.8526,-82.394,35.015362,-82.583287,Y,Enterprise,Real Estate,Month-to-Month,2019-05-01,Sales Rep,Check,Net 30,3.0,5,Marcus Webb
+SC-CL1002187,Customer_78,South Carolina,Charleston,32.7765,-79.9311,32.520927,-80.10549,Y,Mid-Market,Nonprofit,Annual,2021-06-01,Sales Rep,ACH Transfer,Net 30,3.5,4,Marcus Webb
+SC-CL1002215,Customer_79,South Carolina,Columbia,34.0007,-81.0348,33.915779,-81.112517,Y,SMB,Healthcare,Multi-Year,2018-08-01,Phone,Credit Card,Net 60,4.8,1,James Carter
+SC-CL1002232,Customer_80,South Carolina,Greenville,34.8526,-82.394,34.622121,-82.403286,Y,Mid-Market,Manufacturing,Annual,2018-09-01,Online Portal,ACH Transfer,Due on Receipt,4.1,1,Sarah Kim
+SC-CL1002234,Customer_81,South Carolina,Charleston,32.7765,-79.9311,32.994362,-79.860147,Y,SMB,Manufacturing,Annual,2019-06-01,Phone,Credit Card,Due on Receipt,3.0,4,David Chen
+SC-CL1002287,Customer_82,South Carolina,Charleston,32.7765,-79.9311,32.850479,-80.009752,Y,SMB,Legal Services,Multi-Year,2020-05-01,Phone,ACH Transfer,Net 60,4.7,3,Sarah Kim
+SC-CL1002305,Customer_83,South Carolina,Columbia,34.0007,-81.0348,33.899239,-81.057279,Y,SMB,Logistics,Multi-Year,2023-05-01,Online Portal,ACH Transfer,Net 30,2.9,8,James Carter
+SC-CL1002361,Customer_84,South Carolina,Columbia,34.0007,-81.0348,33.738835,-80.886317,Y,Mid-Market,Manufacturing,Multi-Year,2018-11-01,Sales Rep,ACH Transfer,Net 30,4.0,8,Sarah Kim
+SC-CL1002386,Customer_85,South Carolina,Greenville,34.8526,-82.394,34.739189,-82.67199,Y,SMB,Construction,Month-to-Month,2023-02-01,Phone,ACH Transfer,Net 30,4.5,4,Emily Rodriguez
+SC-CL1002411,Customer_86,South Carolina,Charleston,32.7765,-79.9311,32.67161,-80.079638,Y,Mid-Market,Manufacturing,Annual,2020-02-01,Online Portal,ACH Transfer,Due on Receipt,4.8,2,David Chen
+SC-CL1002419,Customer_87,South Carolina,Charleston,32.7765,-79.9311,32.914264,-79.80309,Y,SMB,Retail,Annual,2019-05-01,Sales Rep,Check,Due on Receipt,4.7,8,Emily Rodriguez
+SC-CL1002425,Customer_88,South Carolina,Columbia,34.0007,-81.0348,34.083234,-80.797676,Y,Mid-Market,Financial Services,Multi-Year,2023-06-01,Sales Rep,Check,Net 30,3.2,3,David Chen
+SC-CL1002455,Customer_89,South Carolina,Columbia,34.0007,-81.0348,34.233028,-81.027794,Y,Mid-Market,Nonprofit,Annual,2022-08-01,Phone,ACH Transfer,Due on Receipt,3.0,4,Marcus Webb
+SC-CL1002523,Customer_90,South Carolina,Columbia,34.0007,-81.0348,33.984029,-81.015532,Y,SMB,Legal Services,Multi-Year,2018-11-01,Sales Rep,Check,Net 30,3.1,0,James Carter
+SC-CL1002608,Customer_91,South Carolina,Columbia,34.0007,-81.0348,33.772457,-81.270497,N,SMB,Government,Month-to-Month,2018-01-01,Phone,Credit Card,Net 60,2.1,7,Sarah Kim
+SC-CL1002624,Customer_92,South Carolina,Greenville,34.8526,-82.394,34.980547,-82.425553,Y,Mid-Market,Construction,Multi-Year,2023-05-01,Phone,ACH Transfer,Due on Receipt,3.3,2,David Chen
+SC-CL1002639,Customer_93,South Carolina,Columbia,34.0007,-81.0348,34.157171,-81.01523,Y,Enterprise,Real Estate,Annual,2022-12-01,Phone,Check,Net 30,2.9,7,Emily Rodriguez
+SC-CL1002657,Customer_94,South Carolina,Columbia,34.0007,-81.0348,34.037466,-81.189318,Y,Mid-Market,Retail,Annual,2018-02-01,Online Portal,ACH Transfer,Net 30,3.6,0,Emily Rodriguez
+SC-CL1002667,Customer_95,South Carolina,Charleston,32.7765,-79.9311,32.93908,-80.069554,Y,SMB,Healthcare,Annual,2022-01-01,Sales Rep,ACH Transfer,Net 60,4.9,2,Emily Rodriguez
+SC-CL1002672,Customer_96,South Carolina,Charleston,32.7765,-79.9311,32.772777,-80.00473,Y,SMB,Legal Services,Annual,2019-07-01,Phone,Credit Card,Net 60,4.6,8,Emily Rodriguez
+SC-CL1002719,Customer_97,South Carolina,Charleston,32.7765,-79.9311,32.79014,-80.219057,Y,Mid-Market,Logistics,Month-to-Month,2020-01-01,Phone,ACH Transfer,Due on Receipt,2.8,4,Emily Rodriguez
+SC-CL1002766,Customer_98,South Carolina,Greenville,34.8526,-82.394,34.809125,-82.500753,Y,Mid-Market,Technology,Month-to-Month,2023-04-01,Phone,Check,Net 30,4.7,3,Emily Rodriguez
+SC-CL1002781,Customer_99,South Carolina,Charleston,32.7765,-79.9311,32.491751,-80.104231,Y,SMB,Legal Services,Month-to-Month,2022-07-01,Sales Rep,Credit Card,Net 60,4.2,5,Emily Rodriguez
+SC-CL1002791,Customer_100,South Carolina,Charleston,32.7765,-79.9311,32.541235,-80.034602,Y,Mid-Market,Logistics,Month-to-Month,2019-03-01,Phone,ACH Transfer,Due on Receipt,4.9,2,David Chen
+SC-CL1002829,Customer_101,South Carolina,Columbia,34.0007,-81.0348,33.719558,-81.262943,Y,Mid-Market,Nonprofit,Annual,2021-01-01,Online Portal,Credit Card,Due on Receipt,4.9,2,Sarah Kim
+SC-CL1002908,Customer_102,South Carolina,Greenville,34.8526,-82.394,34.934446,-82.159684,Y,SMB,Education,Multi-Year,2021-11-01,Sales Rep,Credit Card,Net 60,2.9,5,James Carter
+SC-CL1002923,Customer_103,South Carolina,Columbia,34.0007,-81.0348,33.889314,-80.978645,Y,Mid-Market,Legal Services,Annual,2020-03-01,Phone,Credit Card,Net 30,4.7,3,Emily Rodriguez
+SC-CL1002936,Customer_104,South Carolina,Charleston,32.7765,-79.9311,32.781642,-79.823639,Y,SMB,Construction,Month-to-Month,2021-01-01,Sales Rep,ACH Transfer,Net 60,4.5,1,Emily Rodriguez
+SC-CL1002942,Customer_105,South Carolina,Charleston,32.7765,-79.9311,33.02104,-79.757597,Y,Enterprise,Logistics,Annual,2019-08-01,Phone,Check,Net 30,4.6,3,James Carter
+SC-CL1002967,Customer_106,South Carolina,Greenville,34.8526,-82.394,34.702175,-82.394935,Y,Mid-Market,Real Estate,Annual,2019-01-01,Phone,Check,Due on Receipt,3.4,3,David Chen
+SC-CL1003029,Customer_107,South Carolina,Columbia,34.0007,-81.0348,33.94693,-81.282648,Y,SMB,Retail,Month-to-Month,2020-05-01,Sales Rep,Credit Card,Net 60,4.2,6,Marcus Webb
+SC-CL1003105,Customer_108,South Carolina,Greenville,34.8526,-82.394,35.005931,-82.371736,N,SMB,Manufacturing,Month-to-Month,2020-06-01,Online Portal,Credit Card,Net 30,3.2,15,David Chen
+SC-CL1003111,Customer_109,South Carolina,Columbia,34.0007,-81.0348,33.837979,-80.982695,Y,Mid-Market,Financial Services,Annual,2023-09-01,Online Portal,Credit Card,Net 60,4.1,6,David Chen
+SC-CL1003265,Customer_110,South Carolina,Columbia,34.0007,-81.0348,33.746888,-80.887536,Y,SMB,Legal Services,Annual,2018-05-01,Phone,Check,Due on Receipt,3.3,0,Marcus Webb
+SC-CL1003289,Customer_111,South Carolina,Charleston,32.7765,-79.9311,32.650351,-79.972104,Y,SMB,Logistics,Annual,2018-02-01,Phone,Check,Net 60,2.9,4,Marcus Webb
+SC-CL1003414,Customer_112,South Carolina,Greenville,34.8526,-82.394,34.649333,-82.617452,Y,SMB,Education,Annual,2023-06-01,Phone,ACH Transfer,Net 60,4.0,5,Sarah Kim
+SC-CL1003433,Customer_113,South Carolina,Charleston,32.7765,-79.9311,33.034319,-80.060834,N,SMB,Manufacturing,Month-to-Month,2018-07-01,Online Portal,Credit Card,Net 30,2.1,11,Sarah Kim
+SC-CL1003460,Customer_114,South Carolina,Charleston,32.7765,-79.9311,32.961372,-80.013251,Y,Mid-Market,Legal Services,Multi-Year,2020-01-01,Phone,Check,Net 60,4.7,3,Sarah Kim
+SC-CL1003527,Customer_115,South Carolina,Greenville,34.8526,-82.394,34.932642,-82.30645,Y,SMB,Education,Annual,2022-09-01,Online Portal,Credit Card,Net 30,4.3,0,Marcus Webb
+SC-CL1003535,Customer_116,South Carolina,Charleston,32.7765,-79.9311,32.999376,-79.888633,N,SMB,Nonprofit,Month-to-Month,2023-11-01,Phone,ACH Transfer,Net 60,2.7,14,Marcus Webb
+SC-CL1003552,Customer_117,South Carolina,Columbia,34.0007,-81.0348,34.182903,-81.121142,Y,Mid-Market,Legal Services,Multi-Year,2018-11-01,Phone,Check,Net 60,3.0,6,James Carter
+SC-CL1003564,Customer_118,South Carolina,Columbia,34.0007,-81.0348,33.812642,-80.742891,Y,Enterprise,Manufacturing,Multi-Year,2023-02-01,Phone,ACH Transfer,Net 30,4.8,5,Sarah Kim
+SC-CL1003568,Customer_119,South Carolina,Charleston,32.7765,-79.9311,33.012035,-79.867635,Y,Mid-Market,Nonprofit,Annual,2022-05-01,Phone,ACH Transfer,Due on Receipt,4.3,4,David Chen
+SC-CL1003585,Customer_120,South Carolina,Charleston,32.7765,-79.9311,32.800105,-80.088764,Y,SMB,Real Estate,Annual,2021-12-01,Online Portal,Credit Card,Net 60,4.2,5,David Chen
+SC-CL1003586,Customer_121,South Carolina,Greenville,34.8526,-82.394,35.037064,-82.632931,Y,SMB,Healthcare,Multi-Year,2019-07-01,Phone,Check,Net 30,3.2,2,James Carter
+SC-CL1003592,Customer_122,South Carolina,Charleston,32.7765,-79.9311,33.014155,-80.139385,N,SMB,Nonprofit,Month-to-Month,2023-12-01,Sales Rep,Check,Net 30,2.7,9,Sarah Kim
+SC-CL1003615,Customer_123,South Carolina,Charleston,32.7765,-79.9311,32.667302,-80.083525,Y,SMB,Healthcare,Month-to-Month,2021-09-01,Phone,ACH Transfer,Net 30,4.8,4,Emily Rodriguez
+SC-CL1003657,Customer_124,South Carolina,Columbia,34.0007,-81.0348,33.766731,-81.238391,Y,SMB,Government,Annual,2020-04-01,Sales Rep,ACH Transfer,Net 30,4.6,4,Sarah Kim
+SC-CL1003675,Customer_125,South Carolina,Greenville,34.8526,-82.394,34.689361,-82.58206,Y,Mid-Market,Retail,Multi-Year,2021-08-01,Sales Rep,Check,Net 60,3.6,5,James Carter
+SC-CL1003679,Customer_126,South Carolina,Greenville,34.8526,-82.394,34.808865,-82.522943,Y,SMB,Retail,Multi-Year,2022-08-01,Sales Rep,Credit Card,Due on Receipt,3.6,3,Emily Rodriguez
+SC-CL1003726,Customer_127,South Carolina,Columbia,34.0007,-81.0348,34.191509,-81.230776,Y,Mid-Market,Nonprofit,Multi-Year,2023-02-01,Online Portal,Credit Card,Due on Receipt,4.5,2,James Carter
+SC-CL1003743,Customer_128,South Carolina,Greenville,34.8526,-82.394,35.069038,-82.155941,Y,Enterprise,Financial Services,Month-to-Month,2018-04-01,Phone,ACH Transfer,Due on Receipt,3.2,5,Marcus Webb
+SC-CL1003785,Customer_129,South Carolina,Charleston,32.7765,-79.9311,32.480671,-80.18296,Y,SMB,Manufacturing,Month-to-Month,2019-03-01,Phone,ACH Transfer,Due on Receipt,4.2,3,Emily Rodriguez
+SC-CL1003793,Customer_130,South Carolina,Columbia,34.0007,-81.0348,34.007148,-81.020093,Y,SMB,Real Estate,Annual,2021-10-01,Phone,Credit Card,Net 30,2.6,3,Emily Rodriguez
+SC-CL1003802,Customer_131,South Carolina,Columbia,34.0007,-81.0348,33.951147,-81.088562,Y,SMB,Nonprofit,Annual,2021-07-01,Online Portal,ACH Transfer,Due on Receipt,4.6,1,Marcus Webb
+SC-CL1003824,Customer_132,South Carolina,Greenville,34.8526,-82.394,34.685865,-82.104573,Y,Mid-Market,Retail,Multi-Year,2023-12-01,Online Portal,ACH Transfer,Due on Receipt,4.7,3,Emily Rodriguez
+SC-CL1003834,Customer_133,South Carolina,Charleston,32.7765,-79.9311,32.548419,-80.163877,Y,Enterprise,Manufacturing,Multi-Year,2019-03-01,Phone,ACH Transfer,Net 30,3.5,6,Marcus Webb
+SC-CL1003866,Customer_134,South Carolina,Charleston,32.7765,-79.9311,32.679069,-79.992387,Y,Enterprise,Technology,Annual,2018-07-01,Sales Rep,Credit Card,Due on Receipt,4.1,0,David Chen
+SC-CL1003884,Customer_135,South Carolina,Columbia,34.0007,-81.0348,34.266446,-80.753118,Y,SMB,Manufacturing,Multi-Year,2021-01-01,Online Portal,Check,Due on Receipt,3.0,8,Emily Rodriguez
+SC-CL1003905,Customer_136,South Carolina,Greenville,34.8526,-82.394,34.746522,-82.174696,Y,Mid-Market,Manufacturing,Annual,2021-03-01,Sales Rep,ACH Transfer,Net 60,3.9,1,James Carter
+SC-CL1003957,Customer_137,South Carolina,Charleston,32.7765,-79.9311,32.787774,-79.740857,Y,SMB,Construction,Annual,2022-10-01,Phone,Credit Card,Net 60,4.5,8,David Chen
+SC-CL1004021,Customer_138,South Carolina,Columbia,34.0007,-81.0348,34.122511,-81.180058,Y,Enterprise,Education,Annual,2022-12-01,Online Portal,Credit Card,Net 60,3.3,7,David Chen
+SC-CL1004024,Customer_139,South Carolina,Greenville,34.8526,-82.394,34.770778,-82.591467,N,SMB,Education,Month-to-Month,2022-08-01,Sales Rep,ACH Transfer,Net 60,3.2,9,Sarah Kim
+SC-CL1004085,Customer_140,South Carolina,Columbia,34.0007,-81.0348,34.283769,-80.933614,Y,SMB,Manufacturing,Month-to-Month,2021-05-01,Online Portal,Credit Card,Net 30,4.7,7,Sarah Kim
+SC-CL1004099,Customer_141,South Carolina,Columbia,34.0007,-81.0348,34.278168,-80.777174,Y,Mid-Market,Nonprofit,Month-to-Month,2022-08-01,Sales Rep,Check,Net 30,4.4,4,James Carter
+SC-CL1004179,Customer_142,South Carolina,Charleston,32.7765,-79.9311,32.627569,-79.897042,Y,SMB,Legal Services,Annual,2021-02-01,Sales Rep,ACH Transfer,Net 30,4.1,4,Sarah Kim
+SC-CL1004205,Customer_143,South Carolina,Greenville,34.8526,-82.394,34.850949,-82.351032,Y,Enterprise,Nonprofit,Multi-Year,2020-06-01,Sales Rep,ACH Transfer,Net 60,4.3,3,David Chen
+SC-CL1004258,Customer_144,South Carolina,Greenville,34.8526,-82.394,34.733127,-82.526013,Y,Mid-Market,Healthcare,Month-to-Month,2018-03-01,Phone,Credit Card,Due on Receipt,3.3,8,James Carter
+SC-CL1004293,Customer_145,South Carolina,Charleston,32.7765,-79.9311,32.647404,-79.769404,Y,SMB,Construction,Month-to-Month,2023-03-01,Phone,Check,Net 30,2.9,6,Sarah Kim
+SC-CL1004323,Customer_146,South Carolina,Charleston,32.7765,-79.9311,32.498632,-80.118874,Y,Mid-Market,Government,Month-to-Month,2021-07-01,Online Portal,Check,Net 30,4.3,1,James Carter
+SC-CL1004452,Customer_147,South Carolina,Greenville,34.8526,-82.394,34.918339,-82.499792,Y,Mid-Market,Healthcare,Multi-Year,2021-01-01,Phone,Check,Net 60,3.3,7,Marcus Webb
+SC-CL1004485,Customer_148,South Carolina,Charleston,32.7765,-79.9311,32.778107,-79.975838,Y,Mid-Market,Nonprofit,Month-to-Month,2021-10-01,Sales Rep,ACH Transfer,Due on Receipt,3.0,6,James Carter
+SC-CL1004519,Customer_149,South Carolina,Greenville,34.8526,-82.394,34.583487,-82.389434,Y,Enterprise,Education,Annual,2022-07-01,Online Portal,ACH Transfer,Net 30,4.9,0,James Carter
+SC-CL1004533,Customer_150,South Carolina,Charleston,32.7765,-79.9311,32.643688,-80.085654,N,Mid-Market,Financial Services,Month-to-Month,2020-07-01,Sales Rep,Check,Net 30,2.2,8,Marcus Webb
+SC-CL1004574,Customer_151,South Carolina,Charleston,32.7765,-79.9311,33.02146,-80.162198,Y,SMB,Financial Services,Multi-Year,2022-12-01,Phone,Credit Card,Net 30,4.6,6,Marcus Webb
+SC-CL1004578,Customer_152,South Carolina,Columbia,34.0007,-81.0348,33.844437,-80.968428,Y,Mid-Market,Logistics,Annual,2021-04-01,Sales Rep,ACH Transfer,Net 60,4.3,3,Emily Rodriguez
+SC-CL1004613,Customer_153,South Carolina,Charleston,32.7765,-79.9311,32.563437,-80.057922,Y,Mid-Market,Healthcare,Month-to-Month,2018-07-01,Phone,Check,Net 60,3.2,7,Emily Rodriguez
+SC-CL1004618,Customer_154,South Carolina,Charleston,32.7765,-79.9311,32.770172,-79.882357,N,SMB,Construction,Annual,2021-12-01,Online Portal,Credit Card,Net 60,1.8,13,James Carter
+SC-CL1004636,Customer_155,South Carolina,Greenville,34.8526,-82.394,35.14399,-82.601382,Y,Enterprise,Logistics,Annual,2019-10-01,Online Portal,Check,Net 30,2.9,7,David Chen
+SC-CL1004646,Customer_156,South Carolina,Charleston,32.7765,-79.9311,32.621733,-79.942416,Y,Enterprise,Construction,Month-to-Month,2022-10-01,Online Portal,Credit Card,Due on Receipt,3.8,6,Marcus Webb
+SC-CL1004785,Customer_157,South Carolina,Charleston,32.7765,-79.9311,32.879781,-79.911546,Y,SMB,Real Estate,Month-to-Month,2023-07-01,Online Portal,ACH Transfer,Net 30,4.2,1,Marcus Webb
+SC-CL1004794,Customer_158,South Carolina,Greenville,34.8526,-82.394,35.009572,-82.662906,Y,Enterprise,Legal Services,Annual,2019-01-01,Online Portal,ACH Transfer,Net 60,2.8,7,James Carter
+SC-CL1004817,Customer_159,South Carolina,Greenville,34.8526,-82.394,34.695183,-82.492037,Y,Enterprise,Construction,Multi-Year,2019-08-01,Online Portal,Check,Net 60,3.2,5,Emily Rodriguez
+SC-CL1004839,Customer_160,South Carolina,Greenville,34.8526,-82.394,34.98953,-82.613351,Y,Mid-Market,Nonprofit,Multi-Year,2020-07-01,Sales Rep,Check,Due on Receipt,3.3,6,Emily Rodriguez
+SC-CL1004878,Customer_161,South Carolina,Charleston,32.7765,-79.9311,32.69717,-80.193075,N,Mid-Market,Retail,Annual,2021-01-01,Sales Rep,ACH Transfer,Net 30,1.6,4,Marcus Webb
+SC-CL1004888,Customer_162,South Carolina,Greenville,34.8526,-82.394,34.931983,-82.100024,Y,SMB,Logistics,Month-to-Month,2020-04-01,Phone,Credit Card,Net 30,4.4,0,David Chen
+SC-CL1004900,Customer_163,South Carolina,Charleston,32.7765,-79.9311,32.856618,-80.037688,Y,SMB,Education,Annual,2018-04-01,Phone,ACH Transfer,Due on Receipt,4.1,0,David Chen
+SC-CL1004906,Customer_164,South Carolina,Greenville,34.8526,-82.394,34.874065,-82.208075,Y,Mid-Market,Retail,Month-to-Month,2022-03-01,Phone,Credit Card,Due on Receipt,3.0,0,Sarah Kim
+SC-CL1004994,Customer_165,South Carolina,Columbia,34.0007,-81.0348,33.754874,-81.182016,N,SMB,Manufacturing,Month-to-Month,2023-02-01,Online Portal,Credit Card,Net 30,1.6,10,David Chen
+SC-CL1004999,Customer_166,South Carolina,Columbia,34.0007,-81.0348,34.201881,-80.925898,Y,Mid-Market,Healthcare,Month-to-Month,2021-12-01,Phone,Credit Card,Net 60,3.9,3,Emily Rodriguez
+SC-CL1005017,Customer_167,South Carolina,Charleston,32.7765,-79.9311,32.668968,-79.774963,Y,SMB,Education,Annual,2019-10-01,Online Portal,ACH Transfer,Net 60,3.1,5,Sarah Kim
+SC-CL1005040,Customer_168,South Carolina,Charleston,32.7765,-79.9311,32.588411,-79.873717,Y,SMB,Legal Services,Multi-Year,2019-05-01,Online Portal,ACH Transfer,Net 30,4.0,1,David Chen
+SC-CL1005085,Customer_169,South Carolina,Greenville,34.8526,-82.394,34.577065,-82.411054,Y,SMB,Education,Annual,2020-10-01,Sales Rep,Check,Net 60,2.8,0,David Chen
+SC-CL1005106,Customer_170,South Carolina,Columbia,34.0007,-81.0348,34.055236,-81.087695,Y,Enterprise,Construction,Annual,2021-12-01,Online Portal,Credit Card,Net 30,4.2,6,Sarah Kim
+SC-CL1005127,Customer_171,South Carolina,Columbia,34.0007,-81.0348,34.107239,-81.125479,Y,Mid-Market,Construction,Annual,2018-12-01,Phone,ACH Transfer,Net 60,3.0,3,James Carter
+SC-CL1005259,Customer_172,South Carolina,Charleston,32.7765,-79.9311,32.486453,-79.673383,Y,Mid-Market,Government,Multi-Year,2022-01-01,Online Portal,Credit Card,Net 60,4.4,1,Emily Rodriguez
+SC-CL1005304,Customer_173,South Carolina,Charleston,32.7765,-79.9311,32.783756,-79.732728,Y,Enterprise,Education,Month-to-Month,2023-06-01,Online Portal,Check,Net 60,3.4,6,Emily Rodriguez
+SC-CL1005315,Customer_174,South Carolina,Columbia,34.0007,-81.0348,33.836597,-80.755784,Y,Mid-Market,Logistics,Month-to-Month,2018-07-01,Phone,ACH Transfer,Due on Receipt,2.7,5,James Carter
+SC-CL1005351,Customer_175,South Carolina,Columbia,34.0007,-81.0348,34.087804,-81.260222,Y,Enterprise,Government,Multi-Year,2021-06-01,Phone,ACH Transfer,Net 30,4.6,1,Sarah Kim
+SC-CL1005401,Customer_176,South Carolina,Columbia,34.0007,-81.0348,33.80532,-80.89628,Y,SMB,Technology,Annual,2023-03-01,Phone,Credit Card,Due on Receipt,4.1,7,David Chen
+SC-CL1005435,Customer_177,South Carolina,Charleston,32.7765,-79.9311,32.891063,-79.668096,Y,Mid-Market,Hospitality,Multi-Year,2023-05-01,Sales Rep,Check,Net 30,3.6,8,Emily Rodriguez
+SC-CL1005444,Customer_178,South Carolina,Charleston,32.7765,-79.9311,32.708541,-80.12236,Y,SMB,Real Estate,Month-to-Month,2021-08-01,Online Portal,Credit Card,Net 60,4.0,8,David Chen
+SC-CL1005568,Customer_179,South Carolina,Charleston,32.7765,-79.9311,33.038538,-80.191202,Y,Mid-Market,Manufacturing,Month-to-Month,2020-04-01,Online Portal,Credit Card,Net 30,3.6,4,Emily Rodriguez
+SC-CL1005605,Customer_180,South Carolina,Greenville,34.8526,-82.394,34.635113,-82.249328,Y,Mid-Market,Construction,Multi-Year,2020-08-01,Phone,Check,Net 60,4.6,1,Sarah Kim
+SC-CL1005621,Customer_181,South Carolina,Greenville,34.8526,-82.394,34.75724,-82.349316,Y,SMB,Financial Services,Month-to-Month,2022-10-01,Online Portal,ACH Transfer,Net 60,3.1,7,Emily Rodriguez
+SC-CL1005652,Customer_182,South Carolina,Charleston,32.7765,-79.9311,32.544584,-79.726003,Y,SMB,Legal Services,Multi-Year,2018-08-01,Sales Rep,ACH Transfer,Net 60,4.2,5,Emily Rodriguez
+SC-CL1005700,Customer_183,South Carolina,Greenville,34.8526,-82.394,35.107416,-82.610137,Y,Mid-Market,Technology,Multi-Year,2021-04-01,Phone,Check,Net 60,4.6,2,Emily Rodriguez
+SC-CL1005808,Customer_184,South Carolina,Greenville,34.8526,-82.394,35.079004,-82.21684,N,Enterprise,Real Estate,Annual,2020-05-01,Sales Rep,Check,Net 30,1.9,7,Emily Rodriguez
+SC-CL1005810,Customer_185,South Carolina,Columbia,34.0007,-81.0348,33.855465,-81.213824,Y,SMB,Education,Month-to-Month,2022-01-01,Phone,Check,Due on Receipt,4.7,4,Marcus Webb
+SC-CL1005813,Customer_186,South Carolina,Columbia,34.0007,-81.0348,34.09669,-81.236606,Y,Mid-Market,Retail,Multi-Year,2018-04-01,Online Portal,Credit Card,Net 30,3.8,3,James Carter
+SC-CL1005887,Customer_187,South Carolina,Columbia,34.0007,-81.0348,34.191033,-81.236241,Y,Mid-Market,Manufacturing,Month-to-Month,2022-04-01,Phone,ACH Transfer,Net 60,4.3,7,Marcus Webb
+SC-CL1005931,Customer_188,South Carolina,Charleston,32.7765,-79.9311,32.80962,-79.742355,N,Enterprise,Hospitality,Month-to-Month,2023-08-01,Online Portal,Check,Net 30,2.7,13,Emily Rodriguez
+SC-CL1005934,Customer_189,South Carolina,Charleston,32.7765,-79.9311,32.79429,-79.831982,Y,SMB,Logistics,Annual,2018-05-01,Sales Rep,Check,Net 60,3.6,0,James Carter
+SC-CL1005971,Customer_190,South Carolina,Columbia,34.0007,-81.0348,33.845811,-81.020961,Y,Enterprise,Government,Multi-Year,2020-11-01,Online Portal,Check,Due on Receipt,3.1,3,Marcus Webb
+SC-CL1005974,Customer_191,South Carolina,Columbia,34.0007,-81.0348,33.756562,-81.119502,Y,Enterprise,Education,Multi-Year,2022-09-01,Online Portal,Credit Card,Net 30,4.0,7,Emily Rodriguez
+SC-CL1006029,Customer_192,South Carolina,Greenville,34.8526,-82.394,35.090929,-82.16768,Y,SMB,Logistics,Multi-Year,2020-06-01,Phone,Credit Card,Due on Receipt,3.4,8,Emily Rodriguez
+SC-CL1006062,Customer_193,South Carolina,Greenville,34.8526,-82.394,35.092851,-82.458533,Y,SMB,Logistics,Month-to-Month,2020-05-01,Sales Rep,Check,Due on Receipt,4.3,4,James Carter
+SC-CL1006063,Customer_194,South Carolina,Greenville,34.8526,-82.394,34.932461,-82.20404,Y,Enterprise,Education,Annual,2020-02-01,Phone,Credit Card,Net 60,3.1,3,Sarah Kim
+SC-CL1006069,Customer_195,South Carolina,Charleston,32.7765,-79.9311,32.679918,-79.967619,Y,Enterprise,Government,Month-to-Month,2019-04-01,Phone,Check,Due on Receipt,4.4,2,James Carter
+SC-CL1006071,Customer_196,South Carolina,Charleston,32.7765,-79.9311,32.686026,-80.004933,Y,SMB,Government,Month-to-Month,2023-10-01,Online Portal,Credit Card,Net 60,4.3,4,Emily Rodriguez
+SC-CL1006103,Customer_197,South Carolina,Columbia,34.0007,-81.0348,34.136273,-81.057192,Y,SMB,Nonprofit,Multi-Year,2022-05-01,Phone,Check,Net 30,4.9,8,James Carter
+SC-CL1006251,Customer_198,South Carolina,Columbia,34.0007,-81.0348,34.238966,-81.153973,Y,SMB,Education,Month-to-Month,2020-04-01,Sales Rep,Check,Due on Receipt,5.0,3,Marcus Webb
+SC-CL1006252,Customer_199,South Carolina,Charleston,32.7765,-79.9311,33.008752,-79.782534,Y,Mid-Market,Real Estate,Multi-Year,2018-12-01,Online Portal,Credit Card,Net 30,3.4,4,James Carter
+SC-CL1006262,Customer_200,South Carolina,Charleston,32.7765,-79.9311,32.944425,-79.929468,Y,SMB,Financial Services,Multi-Year,2018-01-01,Phone,Credit Card,Net 30,3.8,4,David Chen
+SC-CL1006292,Customer_201,South Carolina,Charleston,32.7765,-79.9311,32.861719,-80.091772,Y,SMB,Legal Services,Annual,2023-08-01,Sales Rep,ACH Transfer,Net 30,3.9,2,Marcus Webb
+SC-CL1006342,Customer_202,South Carolina,Columbia,34.0007,-81.0348,33.751184,-80.795055,Y,Mid-Market,Financial Services,Multi-Year,2022-05-01,Online Portal,Check,Net 60,2.8,0,Emily Rodriguez
+SC-CL1006390,Customer_203,South Carolina,Columbia,34.0007,-81.0348,33.797677,-81.104465,Y,Mid-Market,Real Estate,Annual,2020-03-01,Online Portal,Check,Net 30,3.7,7,Marcus Webb
+SC-CL1006434,Customer_204,South Carolina,Charleston,32.7765,-79.9311,33.015633,-79.904968,Y,Mid-Market,Manufacturing,Multi-Year,2021-02-01,Sales Rep,Check,Due on Receipt,4.9,4,Marcus Webb
+SC-CL1006444,Customer_205,South Carolina,Columbia,34.0007,-81.0348,34.064557,-80.790917,Y,SMB,Financial Services,Month-to-Month,2021-02-01,Phone,ACH Transfer,Net 60,4.6,6,Marcus Webb
+SC-CL1006473,Customer_206,South Carolina,Greenville,34.8526,-82.394,34.558118,-82.319457,Y,Mid-Market,Government,Month-to-Month,2019-03-01,Sales Rep,Credit Card,Due on Receipt,3.9,0,Emily Rodriguez
+SC-CL1006515,Customer_207,South Carolina,Greenville,34.8526,-82.394,34.613483,-82.623861,N,Enterprise,Technology,Annual,2018-04-01,Sales Rep,ACH Transfer,Net 30,3.0,7,James Carter
+SC-CL1006563,Customer_208,South Carolina,Charleston,32.7765,-79.9311,32.874601,-79.667201,Y,SMB,Education,Multi-Year,2022-10-01,Phone,Credit Card,Due on Receipt,2.8,6,Emily Rodriguez
+SC-CL1006571,Customer_209,South Carolina,Columbia,34.0007,-81.0348,33.703737,-80.958175,N,SMB,Real Estate,Month-to-Month,2022-07-01,Sales Rep,Credit Card,Net 60,3.0,6,David Chen
+SC-CL1006586,Customer_210,South Carolina,Greenville,34.8526,-82.394,34.649085,-82.493057,Y,Enterprise,Real Estate,Multi-Year,2020-10-01,Phone,ACH Transfer,Net 60,3.6,7,Sarah Kim
+SC-CL1006595,Customer_211,South Carolina,Greenville,34.8526,-82.394,34.88184,-82.610437,Y,Mid-Market,Retail,Multi-Year,2022-10-01,Sales Rep,Credit Card,Net 60,5.0,4,Sarah Kim
+SC-CL1006605,Customer_212,South Carolina,Charleston,32.7765,-79.9311,32.891637,-79.754685,Y,Mid-Market,Construction,Month-to-Month,2019-11-01,Sales Rep,Check,Net 60,2.7,1,James Carter
+SC-CL1006615,Customer_213,South Carolina,Greenville,34.8526,-82.394,34.943777,-82.321956,Y,Enterprise,Education,Multi-Year,2019-04-01,Sales Rep,Check,Net 30,3.0,1,David Chen
+SC-CL1006617,Customer_214,South Carolina,Columbia,34.0007,-81.0348,33.835262,-81.014723,N,SMB,Logistics,Annual,2019-01-01,Online Portal,Credit Card,Net 60,1.4,4,David Chen
+SC-CL1006648,Customer_215,South Carolina,Columbia,34.0007,-81.0348,34.128008,-80.798464,Y,Mid-Market,Construction,Annual,2020-01-01,Phone,Check,Due on Receipt,3.5,7,Marcus Webb
+SC-CL1006653,Customer_216,South Carolina,Greenville,34.8526,-82.394,34.694949,-82.220842,Y,SMB,Financial Services,Annual,2023-08-01,Online Portal,ACH Transfer,Net 30,3.1,4,Emily Rodriguez
+SC-CL1006698,Customer_217,South Carolina,Columbia,34.0007,-81.0348,33.89594,-81.243795,Y,SMB,Manufacturing,Annual,2020-11-01,Sales Rep,ACH Transfer,Due on Receipt,2.7,3,Sarah Kim
+SC-CL1006791,Customer_218,South Carolina,Charleston,32.7765,-79.9311,32.924395,-80.044067,Y,SMB,Education,Annual,2021-02-01,Online Portal,ACH Transfer,Net 60,4.0,3,James Carter
+SC-CL1006795,Customer_219,South Carolina,Columbia,34.0007,-81.0348,34.09048,-81.185707,Y,Enterprise,Government,Annual,2020-03-01,Sales Rep,ACH Transfer,Net 60,3.9,2,Emily Rodriguez
+SC-CL1006817,Customer_220,South Carolina,Charleston,32.7765,-79.9311,32.986034,-79.784732,Y,SMB,Government,Annual,2020-10-01,Online Portal,Check,Net 60,2.7,2,Sarah Kim
+SC-CL1006822,Customer_221,South Carolina,Charleston,32.7765,-79.9311,32.871068,-80.210981,Y,SMB,Manufacturing,Month-to-Month,2021-02-01,Phone,Credit Card,Due on Receipt,4.4,4,Emily Rodriguez
+SC-CL1006828,Customer_222,South Carolina,Columbia,34.0007,-81.0348,34.041685,-80.992866,Y,Enterprise,Healthcare,Multi-Year,2023-07-01,Phone,Check,Due on Receipt,3.7,4,Marcus Webb
+SC-CL1006838,Customer_223,South Carolina,Charleston,32.7765,-79.9311,32.532705,-79.773625,Y,SMB,Logistics,Annual,2022-08-01,Sales Rep,Credit Card,Due on Receipt,4.9,8,James Carter
+SC-CL1006849,Customer_224,South Carolina,Columbia,34.0007,-81.0348,33.921329,-80.808741,Y,Enterprise,Legal Services,Annual,2021-12-01,Sales Rep,Check,Net 30,3.6,0,James Carter
+SC-CL1006850,Customer_225,South Carolina,Charleston,32.7765,-79.9311,32.635621,-80.025851,Y,Enterprise,Financial Services,Annual,2018-02-01,Sales Rep,Check,Net 60,3.3,4,Emily Rodriguez
+SC-CL1006862,Customer_226,South Carolina,Charleston,32.7765,-79.9311,32.622894,-79.738346,Y,SMB,Legal Services,Month-to-Month,2023-05-01,Phone,ACH Transfer,Due on Receipt,3.1,0,Sarah Kim
+SC-CL1006877,Customer_227,South Carolina,Charleston,32.7765,-79.9311,33.060306,-80.164721,Y,Mid-Market,Financial Services,Month-to-Month,2021-09-01,Sales Rep,Check,Net 60,3.9,2,Marcus Webb
+SC-CL1007013,Customer_228,South Carolina,Greenville,34.8526,-82.394,34.788459,-82.186129,N,SMB,Healthcare,Annual,2019-10-01,Sales Rep,Check,Net 60,2.6,7,Emily Rodriguez
+SC-CL1007021,Customer_229,South Carolina,Columbia,34.0007,-81.0348,34.235928,-81.258307,Y,Mid-Market,Nonprofit,Multi-Year,2018-08-01,Online Portal,Check,Net 60,3.6,7,James Carter
+SC-CL1007025,Customer_230,South Carolina,Greenville,34.8526,-82.394,34.931283,-82.455628,Y,Mid-Market,Education,Multi-Year,2020-11-01,Phone,Credit Card,Due on Receipt,3.4,5,Sarah Kim
+SC-CL1007047,Customer_231,South Carolina,Columbia,34.0007,-81.0348,34.177587,-80.856423,Y,SMB,Legal Services,Month-to-Month,2020-07-01,Phone,Check,Net 60,2.8,2,Emily Rodriguez
+SC-CL1007050,Customer_232,South Carolina,Greenville,34.8526,-82.394,34.854182,-82.60405,N,Mid-Market,Technology,Month-to-Month,2023-07-01,Sales Rep,ACH Transfer,Net 30,2.7,7,Emily Rodriguez
+SC-CL1007052,Customer_233,South Carolina,Charleston,32.7765,-79.9311,32.822642,-80.093549,Y,Mid-Market,Legal Services,Multi-Year,2018-08-01,Sales Rep,Check,Due on Receipt,4.5,8,Sarah Kim
+SC-CL1007081,Customer_234,South Carolina,Charleston,32.7765,-79.9311,32.772011,-79.797748,Y,SMB,Manufacturing,Multi-Year,2020-02-01,Online Portal,Check,Net 60,2.7,4,Sarah Kim
+SC-CL1007097,Customer_235,South Carolina,Columbia,34.0007,-81.0348,33.817846,-80.902778,Y,SMB,Manufacturing,Month-to-Month,2022-01-01,Sales Rep,Check,Due on Receipt,4.9,6,Marcus Webb
+SC-CL1007130,Customer_236,South Carolina,Greenville,34.8526,-82.394,34.986071,-82.309311,Y,Mid-Market,Hospitality,Multi-Year,2021-07-01,Online Portal,Check,Due on Receipt,4.1,8,Sarah Kim
+SC-CL1007134,Customer_237,South Carolina,Charleston,32.7765,-79.9311,32.644963,-79.814731,Y,SMB,Nonprofit,Month-to-Month,2020-10-01,Phone,Credit Card,Net 30,2.6,8,Sarah Kim
+SC-CL1007146,Customer_238,South Carolina,Greenville,34.8526,-82.394,34.56719,-82.368365,Y,SMB,Government,Annual,2018-04-01,Sales Rep,Check,Net 60,4.4,7,James Carter
+SC-CL1007150,Customer_239,South Carolina,Columbia,34.0007,-81.0348,34.087983,-81.183721,Y,Mid-Market,Manufacturing,Annual,2020-08-01,Sales Rep,ACH Transfer,Due on Receipt,3.2,2,James Carter
+SC-CL1007195,Customer_240,South Carolina,Charleston,32.7765,-79.9311,32.582766,-80.023682,Y,Mid-Market,Retail,Annual,2018-01-01,Sales Rep,ACH Transfer,Due on Receipt,4.7,7,Emily Rodriguez
+SC-CL1007238,Customer_241,South Carolina,Columbia,34.0007,-81.0348,34.264975,-81.225841,Y,Mid-Market,Education,Annual,2023-03-01,Online Portal,Check,Due on Receipt,4.9,3,James Carter
+SC-CL1007249,Customer_242,South Carolina,Columbia,34.0007,-81.0348,34.273057,-80.78973,Y,Mid-Market,Construction,Month-to-Month,2022-07-01,Phone,Check,Net 60,3.3,0,Emily Rodriguez
+SC-CL1007261,Customer_243,South Carolina,Greenville,34.8526,-82.394,35.101519,-82.343965,Y,Mid-Market,Legal Services,Annual,2021-02-01,Phone,Credit Card,Due on Receipt,2.7,1,James Carter
+SC-CL1007263,Customer_244,South Carolina,Columbia,34.0007,-81.0348,33.922795,-81.094289,Y,SMB,Retail,Multi-Year,2021-12-01,Phone,Check,Due on Receipt,4.1,2,James Carter
+SC-CL1007278,Customer_245,South Carolina,Charleston,32.7765,-79.9311,32.485774,-79.953897,Y,SMB,Real Estate,Multi-Year,2021-08-01,Online Portal,Check,Due on Receipt,3.2,4,Emily Rodriguez
+SC-CL1007326,Customer_246,South Carolina,Charleston,32.7765,-79.9311,33.033491,-79.66273,Y,SMB,Legal Services,Multi-Year,2021-09-01,Online Portal,Check,Net 60,5.0,3,Sarah Kim
+SC-CL1007332,Customer_247,South Carolina,Columbia,34.0007,-81.0348,33.95761,-81.242789,Y,Mid-Market,Legal Services,Multi-Year,2022-09-01,Online Portal,Check,Net 30,2.9,3,Sarah Kim
+SC-CL1007373,Customer_248,South Carolina,Greenville,34.8526,-82.394,35.132593,-82.342262,Y,Enterprise,Legal Services,Month-to-Month,2018-05-01,Phone,ACH Transfer,Net 30,4.4,2,Emily Rodriguez
+SC-CL1007374,Customer_249,South Carolina,Charleston,32.7765,-79.9311,33.054672,-79.927567,Y,SMB,Manufacturing,Multi-Year,2020-09-01,Phone,Credit Card,Net 60,4.4,6,David Chen
+SC-CL1007392,Customer_250,South Carolina,Charleston,32.7765,-79.9311,32.988306,-79.864227,Y,Mid-Market,Nonprofit,Annual,2020-12-01,Online Portal,Credit Card,Net 30,3.2,0,Emily Rodriguez
+SC-CL1007413,Customer_251,South Carolina,Charleston,32.7765,-79.9311,32.653169,-80.220234,Y,Enterprise,Healthcare,Month-to-Month,2019-08-01,Online Portal,Check,Net 30,3.2,7,Sarah Kim
+SC-CL1007501,Customer_252,South Carolina,Charleston,32.7765,-79.9311,32.707559,-79.707826,N,Mid-Market,Nonprofit,Month-to-Month,2020-09-01,Sales Rep,ACH Transfer,Net 60,2.3,8,Marcus Webb
+SC-CL1007534,Customer_253,South Carolina,Columbia,34.0007,-81.0348,34.211382,-80.775529,Y,Mid-Market,Financial Services,Month-to-Month,2021-06-01,Online Portal,Credit Card,Net 30,4.4,6,Emily Rodriguez
+SC-CL1007540,Customer_254,South Carolina,Charleston,32.7765,-79.9311,32.666653,-79.89202,Y,Mid-Market,Education,Annual,2022-07-01,Sales Rep,ACH Transfer,Net 30,4.7,3,David Chen
+SC-CL1007623,Customer_255,South Carolina,Columbia,34.0007,-81.0348,33.802396,-80.91681,Y,Enterprise,Hospitality,Annual,2018-06-01,Phone,Check,Net 30,3.1,6,Marcus Webb
+SC-CL1007669,Customer_256,South Carolina,Greenville,34.8526,-82.394,34.886681,-82.1405,Y,Mid-Market,Hospitality,Annual,2021-11-01,Sales Rep,ACH Transfer,Net 60,4.4,6,Sarah Kim
+SC-CL1007749,Customer_257,South Carolina,Columbia,34.0007,-81.0348,34.262393,-80.910457,Y,SMB,Manufacturing,Multi-Year,2021-01-01,Online Portal,Check,Due on Receipt,4.5,2,Emily Rodriguez
+SC-CL1007785,Customer_258,South Carolina,Charleston,32.7765,-79.9311,32.894118,-80.139577,N,Mid-Market,Logistics,Month-to-Month,2020-02-01,Phone,Credit Card,Net 60,1.3,12,Emily Rodriguez
+SC-CL1007797,Customer_259,South Carolina,Charleston,32.7765,-79.9311,32.818537,-79.885327,Y,SMB,Logistics,Multi-Year,2018-09-01,Online Portal,ACH Transfer,Due on Receipt,4.7,7,James Carter
+SC-CL1007798,Customer_260,South Carolina,Charleston,32.7765,-79.9311,32.534806,-79.867071,Y,Enterprise,Construction,Annual,2023-03-01,Phone,Credit Card,Net 30,4.8,0,Sarah Kim
+SC-CL1007803,Customer_261,South Carolina,Charleston,32.7765,-79.9311,32.845504,-79.976622,Y,SMB,Manufacturing,Annual,2018-08-01,Phone,Credit Card,Net 30,3.5,2,James Carter
+SC-CL1007804,Customer_262,South Carolina,Columbia,34.0007,-81.0348,34.294732,-80.892933,Y,Mid-Market,Financial Services,Multi-Year,2020-10-01,Phone,Credit Card,Net 30,4.5,4,Marcus Webb
+SC-CL1007831,Customer_263,South Carolina,Greenville,34.8526,-82.394,34.63665,-82.13338,Y,SMB,Healthcare,Annual,2020-11-01,Phone,Credit Card,Net 30,4.2,1,Sarah Kim
+SC-CL1007834,Customer_264,South Carolina,Columbia,34.0007,-81.0348,34.011698,-80.779459,Y,SMB,Nonprofit,Month-to-Month,2020-11-01,Phone,Credit Card,Due on Receipt,4.6,6,David Chen
+SC-CL1007852,Customer_265,South Carolina,Columbia,34.0007,-81.0348,34.227124,-81.064296,Y,Enterprise,Government,Multi-Year,2022-01-01,Phone,Check,Net 30,4.3,7,David Chen
+SC-CL1007910,Customer_266,South Carolina,Columbia,34.0007,-81.0348,34.145161,-81.266857,Y,SMB,Logistics,Multi-Year,2023-11-01,Online Portal,Check,Net 30,4.0,3,Marcus Webb
+SC-CL1007913,Customer_267,South Carolina,Greenville,34.8526,-82.394,34.970809,-82.103095,Y,Mid-Market,Government,Annual,2023-02-01,Phone,ACH Transfer,Net 30,4.8,3,James Carter
+SC-CL1007931,Customer_268,South Carolina,Charleston,32.7765,-79.9311,32.89799,-79.727761,Y,Enterprise,Logistics,Month-to-Month,2023-12-01,Phone,Credit Card,Net 30,3.6,1,Emily Rodriguez
+SC-CL1007972,Customer_269,South Carolina,Columbia,34.0007,-81.0348,33.916395,-81.260002,N,SMB,Hospitality,Month-to-Month,2019-12-01,Online Portal,ACH Transfer,Net 30,3.2,10,David Chen
+SC-CL1008007,Customer_270,South Carolina,Columbia,34.0007,-81.0348,33.876855,-80.782295,Y,Mid-Market,Real Estate,Month-to-Month,2018-06-01,Phone,Credit Card,Net 60,3.2,0,David Chen
+SC-CL1008037,Customer_271,South Carolina,Greenville,34.8526,-82.394,35.038217,-82.172062,Y,SMB,Nonprofit,Multi-Year,2020-06-01,Online Portal,ACH Transfer,Due on Receipt,4.5,4,David Chen
+SC-CL1008085,Customer_272,South Carolina,Charleston,32.7765,-79.9311,32.962568,-79.919797,Y,Mid-Market,Logistics,Month-to-Month,2022-07-01,Sales Rep,Credit Card,Due on Receipt,3.6,3,Sarah Kim
+SC-CL1008185,Customer_273,South Carolina,Charleston,32.7765,-79.9311,32.996743,-79.876335,Y,Mid-Market,Technology,Annual,2019-03-01,Online Portal,Credit Card,Net 30,3.9,2,Marcus Webb
+SC-CL1008202,Customer_274,South Carolina,Greenville,34.8526,-82.394,35.100544,-82.454598,Y,SMB,Government,Annual,2022-11-01,Online Portal,Check,Net 30,2.7,6,James Carter
+SC-CL1008240,Customer_275,South Carolina,Charleston,32.7765,-79.9311,32.783305,-80.198243,Y,Mid-Market,Financial Services,Month-to-Month,2019-08-01,Phone,Credit Card,Net 60,3.1,2,David Chen
+SC-CL1008284,Customer_276,South Carolina,Greenville,34.8526,-82.394,34.85351,-82.492882,Y,SMB,Construction,Annual,2020-11-01,Online Portal,Credit Card,Net 60,4.1,7,Marcus Webb
+SC-CL1008456,Customer_277,South Carolina,Columbia,34.0007,-81.0348,34.179677,-80.853088,Y,Enterprise,Logistics,Annual,2020-11-01,Sales Rep,ACH Transfer,Net 60,2.5,7,David Chen
+SC-CL1008510,Customer_278,South Carolina,Columbia,34.0007,-81.0348,34.090678,-81.332021,Y,SMB,Education,Month-to-Month,2021-06-01,Online Portal,Check,Net 30,3.9,1,Marcus Webb
+SC-CL1008518,Customer_279,South Carolina,Greenville,34.8526,-82.394,34.97378,-82.4939,Y,Mid-Market,Financial Services,Annual,2023-07-01,Phone,Credit Card,Due on Receipt,5.0,4,David Chen
+SC-CL1008598,Customer_280,South Carolina,Greenville,34.8526,-82.394,35.030076,-82.455099,Y,Enterprise,Government,Annual,2020-04-01,Phone,Credit Card,Net 60,4.2,7,Emily Rodriguez
+SC-CL1008599,Customer_281,South Carolina,Charleston,32.7765,-79.9311,33.010503,-79.908663,Y,SMB,Legal Services,Multi-Year,2018-04-01,Sales Rep,ACH Transfer,Net 60,5.0,7,David Chen
+SC-CL1008610,Customer_282,South Carolina,Greenville,34.8526,-82.394,34.755397,-82.142087,Y,SMB,Technology,Annual,2022-05-01,Phone,Credit Card,Net 60,3.5,5,Sarah Kim
+SC-CL1008694,Customer_283,South Carolina,Charleston,32.7765,-79.9311,32.70185,-80.023292,Y,SMB,Financial Services,Month-to-Month,2018-11-01,Online Portal,Check,Net 30,5.0,4,Marcus Webb
+SC-CL1008751,Customer_284,South Carolina,Columbia,34.0007,-81.0348,33.757089,-81.126628,Y,SMB,Technology,Multi-Year,2022-11-01,Sales Rep,Credit Card,Due on Receipt,3.5,0,James Carter
+SC-CL1008780,Customer_285,South Carolina,Greenville,34.8526,-82.394,34.899568,-82.251499,Y,SMB,Hospitality,Annual,2022-12-01,Online Portal,Check,Due on Receipt,4.4,0,Sarah Kim
+SC-CL1008790,Customer_286,South Carolina,Charleston,32.7765,-79.9311,32.498065,-79.959769,Y,SMB,Financial Services,Annual,2019-10-01,Phone,Check,Net 60,3.7,4,Marcus Webb
+SC-CL1008801,Customer_287,South Carolina,Greenville,34.8526,-82.394,34.831959,-82.559237,Y,SMB,Retail,Annual,2023-04-01,Online Portal,Check,Net 30,4.5,3,James Carter
+SC-CL1008821,Customer_288,South Carolina,Charleston,32.7765,-79.9311,32.802087,-79.959636,Y,SMB,Education,Month-to-Month,2023-02-01,Online Portal,Credit Card,Due on Receipt,4.1,2,Emily Rodriguez
+SC-CL1008824,Customer_289,South Carolina,Columbia,34.0007,-81.0348,33.872625,-81.250286,N,Enterprise,Manufacturing,Month-to-Month,2018-05-01,Sales Rep,Credit Card,Net 30,3.3,13,James Carter
+SC-CL1008874,Customer_290,South Carolina,Charleston,32.7765,-79.9311,32.831,-80.125268,Y,Enterprise,Logistics,Month-to-Month,2022-06-01,Sales Rep,Check,Net 60,4.5,0,Sarah Kim
+SC-CL1008906,Customer_291,South Carolina,Columbia,34.0007,-81.0348,33.719,-81.035779,Y,Mid-Market,Hospitality,Annual,2020-06-01,Online Portal,ACH Transfer,Due on Receipt,4.3,1,David Chen
+SC-CL1008922,Customer_292,South Carolina,Charleston,32.7765,-79.9311,32.498909,-79.979745,N,Mid-Market,Nonprofit,Month-to-Month,2019-03-01,Sales Rep,ACH Transfer,Net 30,2.9,5,Sarah Kim
+SC-CL1008955,Customer_293,South Carolina,Greenville,34.8526,-82.394,35.04616,-82.145092,Y,Mid-Market,Legal Services,Multi-Year,2022-09-01,Phone,Credit Card,Due on Receipt,4.5,5,James Carter
+SC-CL1008957,Customer_294,South Carolina,Greenville,34.8526,-82.394,34.768714,-82.476564,Y,SMB,Legal Services,Month-to-Month,2020-08-01,Sales Rep,ACH Transfer,Due on Receipt,4.8,2,Marcus Webb
+SC-CL1009000,Customer_295,South Carolina,Columbia,34.0007,-81.0348,33.776936,-80.986447,Y,SMB,Technology,Multi-Year,2023-06-01,Phone,Check,Net 30,4.9,4,James Carter
+SC-CL1009021,Customer_296,South Carolina,Greenville,34.8526,-82.394,34.865946,-82.314641,Y,SMB,Nonprofit,Month-to-Month,2018-03-01,Sales Rep,ACH Transfer,Net 60,4.5,7,Sarah Kim
+SC-CL1009070,Customer_297,South Carolina,Charleston,32.7765,-79.9311,32.938496,-80.223243,Y,Enterprise,Manufacturing,Annual,2023-12-01,Sales Rep,Credit Card,Net 30,4.4,3,James Carter
+SC-CL1009077,Customer_298,South Carolina,Greenville,34.8526,-82.394,34.682093,-82.295878,Y,Enterprise,Construction,Annual,2022-06-01,Phone,Check,Net 30,4.2,6,Sarah Kim
+SC-CL1009116,Customer_299,South Carolina,Greenville,34.8526,-82.394,34.926334,-82.587178,Y,SMB,Nonprofit,Month-to-Month,2018-05-01,Phone,Credit Card,Net 30,2.7,6,James Carter
+SC-CL1009126,Customer_300,South Carolina,Greenville,34.8526,-82.394,34.603808,-82.117358,Y,SMB,Legal Services,Annual,2020-11-01,Sales Rep,ACH Transfer,Net 30,3.8,7,Emily Rodriguez
+SC-CL1009130,Customer_301,South Carolina,Columbia,34.0007,-81.0348,33.731709,-81.245602,Y,Mid-Market,Healthcare,Multi-Year,2022-07-01,Online Portal,Credit Card,Due on Receipt,4.4,4,Emily Rodriguez
+SC-CL1009153,Customer_302,South Carolina,Charleston,32.7765,-79.9311,32.795313,-79.982326,N,Mid-Market,Nonprofit,Month-to-Month,2018-11-01,Phone,ACH Transfer,Net 30,3.1,8,Sarah Kim
+SC-CL1009163,Customer_303,South Carolina,Greenville,34.8526,-82.394,34.876981,-82.64279,Y,Enterprise,Legal Services,Annual,2022-09-01,Online Portal,ACH Transfer,Due on Receipt,3.1,0,Sarah Kim
+SC-CL1009165,Customer_304,South Carolina,Greenville,34.8526,-82.394,34.935058,-82.095875,Y,SMB,Education,Multi-Year,2023-02-01,Sales Rep,Credit Card,Net 60,3.3,3,Emily Rodriguez
+SC-CL1009178,Customer_305,South Carolina,Columbia,34.0007,-81.0348,34.136355,-81.033483,Y,Mid-Market,Technology,Month-to-Month,2023-05-01,Online Portal,Credit Card,Net 60,4.1,7,Emily Rodriguez
+SC-CL1009208,Customer_306,South Carolina,Columbia,34.0007,-81.0348,34.286211,-80.977569,Y,Enterprise,Nonprofit,Month-to-Month,2019-01-01,Phone,Credit Card,Net 60,4.1,1,David Chen
+SC-CL1009223,Customer_307,South Carolina,Columbia,34.0007,-81.0348,34.01048,-81.294554,Y,SMB,Nonprofit,Multi-Year,2021-02-01,Sales Rep,Credit Card,Due on Receipt,4.9,4,Emily Rodriguez
+SC-CL1009238,Customer_308,South Carolina,Greenville,34.8526,-82.394,34.746374,-82.244024,Y,Mid-Market,Healthcare,Annual,2019-07-01,Online Portal,Credit Card,Net 30,2.7,8,Emily Rodriguez
+SC-CL1009276,Customer_309,South Carolina,Columbia,34.0007,-81.0348,34.177812,-81.208857,N,SMB,Healthcare,Annual,2023-12-01,Phone,ACH Transfer,Net 60,2.1,13,Marcus Webb
+SC-CL1009283,Customer_310,South Carolina,Charleston,32.7765,-79.9311,32.638999,-79.692267,N,Mid-Market,Nonprofit,Month-to-Month,2022-12-01,Sales Rep,ACH Transfer,Net 30,3.4,9,David Chen
+SC-CL1009286,Customer_311,South Carolina,Greenville,34.8526,-82.394,34.815983,-82.570916,Y,Mid-Market,Construction,Multi-Year,2023-02-01,Online Portal,ACH Transfer,Net 60,4.3,6,Emily Rodriguez
+SC-CL1009354,Customer_312,South Carolina,Greenville,34.8526,-82.394,34.599674,-82.579587,Y,SMB,Manufacturing,Multi-Year,2020-01-01,Sales Rep,Credit Card,Net 60,4.6,6,David Chen
+SC-CL1009365,Customer_313,South Carolina,Columbia,34.0007,-81.0348,33.71591,-81.31287,Y,SMB,Government,Month-to-Month,2021-08-01,Phone,ACH Transfer,Net 30,4.2,3,Emily Rodriguez
+SC-CL1009455,Customer_314,South Carolina,Columbia,34.0007,-81.0348,34.278289,-81.05156,Y,Mid-Market,Healthcare,Annual,2018-11-01,Sales Rep,Check,Due on Receipt,4.9,5,James Carter
+SC-CL1009487,Customer_315,South Carolina,Charleston,32.7765,-79.9311,32.978088,-79.892195,Y,SMB,Financial Services,Annual,2018-07-01,Phone,ACH Transfer,Due on Receipt,3.4,5,Emily Rodriguez
+SC-CL1009563,Customer_316,South Carolina,Greenville,34.8526,-82.394,34.970185,-82.654575,Y,SMB,Healthcare,Month-to-Month,2021-02-01,Sales Rep,Check,Net 30,3.2,1,James Carter
+SC-CL1009589,Customer_317,South Carolina,Greenville,34.8526,-82.394,34.797972,-82.228683,N,SMB,Healthcare,Month-to-Month,2023-10-01,Phone,ACH Transfer,Net 30,2.7,13,James Carter
+SC-CL1009604,Customer_318,South Carolina,Charleston,32.7765,-79.9311,32.580477,-79.959127,Y,SMB,Nonprofit,Month-to-Month,2020-04-01,Sales Rep,ACH Transfer,Due on Receipt,4.9,0,James Carter
+SC-CL1009650,Customer_319,South Carolina,Charleston,32.7765,-79.9311,32.570362,-79.916466,Y,Mid-Market,Government,Annual,2018-09-01,Sales Rep,ACH Transfer,Net 60,5.0,3,Sarah Kim
+SC-CL1009664,Customer_320,South Carolina,Charleston,32.7765,-79.9311,32.626646,-79.966642,Y,Mid-Market,Construction,Month-to-Month,2019-06-01,Phone,Credit Card,Due on Receipt,3.0,3,Marcus Webb
+SC-CL1009714,Customer_321,South Carolina,Charleston,32.7765,-79.9311,32.806036,-79.990642,Y,Enterprise,Hospitality,Annual,2020-03-01,Phone,Credit Card,Net 60,4.4,0,Sarah Kim
+SC-CL1009749,Customer_322,South Carolina,Charleston,32.7765,-79.9311,32.905258,-79.895316,Y,SMB,Retail,Month-to-Month,2020-03-01,Sales Rep,Credit Card,Due on Receipt,5.0,8,Emily Rodriguez
+SC-CL1009778,Customer_323,South Carolina,Charleston,32.7765,-79.9311,32.872618,-80.137956,Y,SMB,Logistics,Annual,2019-01-01,Online Portal,ACH Transfer,Net 30,2.8,0,Sarah Kim
+SC-CL1009779,Customer_324,South Carolina,Charleston,32.7765,-79.9311,32.64446,-80.121943,Y,SMB,Technology,Month-to-Month,2022-06-01,Phone,Check,Net 60,3.4,3,Sarah Kim
+SC-CL1009838,Customer_325,South Carolina,Columbia,34.0007,-81.0348,34.273619,-80.817729,N,SMB,Education,Month-to-Month,2018-03-01,Sales Rep,Check,Net 30,1.0,7,Marcus Webb
+SC-CL1009845,Customer_326,South Carolina,Greenville,34.8526,-82.394,34.995338,-82.126331,N,Mid-Market,Technology,Month-to-Month,2018-12-01,Phone,Check,Net 30,2.9,11,David Chen
+SC-CL1009851,Customer_327,South Carolina,Columbia,34.0007,-81.0348,34.033312,-81.110814,Y,SMB,Real Estate,Month-to-Month,2020-09-01,Sales Rep,Credit Card,Net 60,2.7,7,Emily Rodriguez
+SC-CL1009910,Customer_328,South Carolina,Greenville,34.8526,-82.394,34.919632,-82.531553,Y,SMB,Healthcare,Annual,2022-04-01,Sales Rep,Check,Net 60,4.0,7,David Chen
+SC-CL1010041,Customer_329,South Carolina,Columbia,34.0007,-81.0348,33.95246,-80.9484,N,SMB,Legal Services,Month-to-Month,2023-11-01,Sales Rep,ACH Transfer,Net 60,3.4,3,David Chen
+SC-CL1010058,Customer_330,South Carolina,Charleston,32.7765,-79.9311,32.625139,-79.985859,Y,SMB,Construction,Multi-Year,2023-01-01,Phone,ACH Transfer,Net 30,3.8,7,David Chen
+SC-CL1010117,Customer_331,South Carolina,Columbia,34.0007,-81.0348,33.914284,-81.319568,Y,SMB,Logistics,Month-to-Month,2021-07-01,Sales Rep,ACH Transfer,Net 30,2.7,7,Sarah Kim
+SC-CL1010141,Customer_332,South Carolina,Columbia,34.0007,-81.0348,34.155408,-81.241108,Y,Mid-Market,Retail,Month-to-Month,2023-08-01,Sales Rep,Check,Net 30,4.2,7,James Carter
+SC-CL1010159,Customer_333,South Carolina,Columbia,34.0007,-81.0348,33.709336,-80.905217,Y,SMB,Nonprofit,Multi-Year,2020-10-01,Sales Rep,Credit Card,Net 30,2.7,1,Marcus Webb
+SC-CL1010160,Customer_334,South Carolina,Charleston,32.7765,-79.9311,32.546144,-79.835746,Y,Mid-Market,Retail,Multi-Year,2020-10-01,Online Portal,Check,Net 60,2.9,2,Sarah Kim
+SC-CL1010185,Customer_335,South Carolina,Columbia,34.0007,-81.0348,33.728302,-81.318542,Y,Enterprise,Healthcare,Month-to-Month,2023-06-01,Phone,ACH Transfer,Due on Receipt,4.1,8,Emily Rodriguez
+SC-CL1010249,Customer_336,South Carolina,Charleston,32.7765,-79.9311,32.500937,-80.097917,Y,Enterprise,Manufacturing,Annual,2020-08-01,Online Portal,Check,Net 30,3.5,8,David Chen
+SC-CL1010278,Customer_337,South Carolina,Columbia,34.0007,-81.0348,34.213976,-81.196155,Y,Enterprise,Retail,Month-to-Month,2018-12-01,Phone,ACH Transfer,Net 60,3.8,6,James Carter
+SC-CL1010286,Customer_338,South Carolina,Charleston,32.7765,-79.9311,32.898695,-79.827964,Y,Mid-Market,Healthcare,Multi-Year,2023-04-01,Sales Rep,Check,Net 30,2.8,8,Marcus Webb
+SC-CL1010335,Customer_339,South Carolina,Charleston,32.7765,-79.9311,32.761004,-80.219274,Y,SMB,Retail,Annual,2021-06-01,Phone,ACH Transfer,Net 60,3.6,3,James Carter
+SC-CL1010375,Customer_340,South Carolina,Greenville,34.8526,-82.394,34.6113,-82.631535,Y,Mid-Market,Construction,Month-to-Month,2021-12-01,Sales Rep,Check,Net 30,4.6,6,David Chen
+SC-CL1010377,Customer_341,South Carolina,Greenville,34.8526,-82.394,34.84757,-82.21405,Y,Mid-Market,Hospitality,Annual,2020-11-01,Sales Rep,Credit Card,Net 30,2.7,6,Sarah Kim
+SC-CL1010411,Customer_342,South Carolina,Greenville,34.8526,-82.394,34.836683,-82.586873,N,Mid-Market,Legal Services,Annual,2023-08-01,Sales Rep,ACH Transfer,Net 30,1.6,5,Sarah Kim
+SC-CL1010416,Customer_343,South Carolina,Columbia,34.0007,-81.0348,33.804621,-80.943152,Y,SMB,Technology,Multi-Year,2018-07-01,Online Portal,Credit Card,Net 30,2.7,1,James Carter
+SC-CL1010424,Customer_344,South Carolina,Columbia,34.0007,-81.0348,33.961011,-81.19189,N,SMB,Real Estate,Month-to-Month,2020-03-01,Phone,ACH Transfer,Net 60,1.2,14,James Carter
+SC-CL1010457,Customer_345,South Carolina,Columbia,34.0007,-81.0348,33.939803,-81.275135,Y,Mid-Market,Construction,Annual,2022-06-01,Sales Rep,Credit Card,Net 30,3.9,8,Sarah Kim
+SC-CL1010478,Customer_346,South Carolina,Columbia,34.0007,-81.0348,34.07021,-81.188897,Y,Mid-Market,Real Estate,Multi-Year,2020-11-01,Online Portal,Credit Card,Net 60,4.2,6,Emily Rodriguez
+SC-CL1010488,Customer_347,South Carolina,Columbia,34.0007,-81.0348,34.081756,-80.90144,Y,Mid-Market,Financial Services,Multi-Year,2023-01-01,Online Portal,Credit Card,Net 60,4.9,6,David Chen
+SC-CL1010532,Customer_348,South Carolina,Columbia,34.0007,-81.0348,33.727882,-80.821382,N,SMB,Retail,Annual,2020-06-01,Sales Rep,Credit Card,Net 30,3.4,12,James Carter
+SC-CL1010596,Customer_349,South Carolina,Charleston,32.7765,-79.9311,32.701268,-79.732968,Y,SMB,Legal Services,Annual,2019-03-01,Online Portal,ACH Transfer,Due on Receipt,2.8,8,James Carter
+SC-CL1010616,Customer_350,South Carolina,Charleston,32.7765,-79.9311,32.852016,-79.99279,Y,Mid-Market,Financial Services,Annual,2018-06-01,Sales Rep,Check,Net 60,4.1,3,David Chen
+SC-CL1010617,Customer_351,South Carolina,Charleston,32.7765,-79.9311,32.778382,-79.830249,Y,SMB,Construction,Annual,2018-05-01,Phone,Check,Due on Receipt,4.6,5,Marcus Webb
+SC-CL1010626,Customer_352,South Carolina,Greenville,34.8526,-82.394,35.066494,-82.571009,Y,SMB,Nonprofit,Month-to-Month,2022-10-01,Sales Rep,ACH Transfer,Due on Receipt,3.9,6,David Chen
+SC-CL1010646,Customer_353,South Carolina,Greenville,34.8526,-82.394,34.947816,-82.518111,Y,Mid-Market,Manufacturing,Multi-Year,2018-10-01,Online Portal,Check,Due on Receipt,4.0,8,Emily Rodriguez
+SC-CL1010725,Customer_354,South Carolina,Columbia,34.0007,-81.0348,33.798461,-80.796999,Y,SMB,Retail,Annual,2018-03-01,Online Portal,Check,Due on Receipt,4.8,4,David Chen
+SC-CL1010778,Customer_355,South Carolina,Greenville,34.8526,-82.394,34.594941,-82.686199,Y,Enterprise,Healthcare,Multi-Year,2020-06-01,Phone,ACH Transfer,Due on Receipt,3.2,4,Marcus Webb
+SC-CL1010786,Customer_356,South Carolina,Columbia,34.0007,-81.0348,34.086152,-81.283495,Y,Enterprise,Manufacturing,Multi-Year,2022-11-01,Online Portal,ACH Transfer,Due on Receipt,2.5,2,Sarah Kim
+SC-CL1010806,Customer_357,South Carolina,Columbia,34.0007,-81.0348,33.716607,-81.210068,Y,SMB,Hospitality,Annual,2023-11-01,Online Portal,Credit Card,Due on Receipt,3.5,2,James Carter
+SC-CL1010895,Customer_358,South Carolina,Columbia,34.0007,-81.0348,34.052165,-81.318881,Y,SMB,Education,Annual,2023-09-01,Sales Rep,Credit Card,Net 60,4.9,1,Marcus Webb
+SC-CL1010937,Customer_359,South Carolina,Charleston,32.7765,-79.9311,33.040638,-80.122239,Y,Mid-Market,Government,Month-to-Month,2021-06-01,Sales Rep,Check,Net 30,3.0,6,James Carter
+SC-CL1010944,Customer_360,South Carolina,Charleston,32.7765,-79.9311,32.821785,-79.881275,Y,SMB,Legal Services,Month-to-Month,2023-06-01,Sales Rep,Credit Card,Net 30,2.9,4,Sarah Kim
+SC-CL1010982,Customer_361,South Carolina,Charleston,32.7765,-79.9311,32.709402,-79.978245,N,Mid-Market,Education,Month-to-Month,2022-02-01,Phone,ACH Transfer,Net 60,2.9,12,James Carter
+SC-CL1011133,Customer_362,South Carolina,Columbia,34.0007,-81.0348,34.086673,-80.799197,Y,Mid-Market,Hospitality,Multi-Year,2019-10-01,Sales Rep,ACH Transfer,Due on Receipt,4.7,2,Marcus Webb
+SC-CL1011153,Customer_363,South Carolina,Charleston,32.7765,-79.9311,32.751452,-79.740634,Y,SMB,Construction,Month-to-Month,2020-08-01,Sales Rep,ACH Transfer,Net 60,2.6,1,Marcus Webb
+SC-CL1011189,Customer_364,South Carolina,Columbia,34.0007,-81.0348,34.02807,-81.12971,N,Mid-Market,Education,Month-to-Month,2022-08-01,Phone,Credit Card,Net 30,2.7,10,Marcus Webb
+SC-CL1011212,Customer_365,South Carolina,Columbia,34.0007,-81.0348,34.265579,-81.179146,Y,SMB,Real Estate,Multi-Year,2022-02-01,Phone,ACH Transfer,Net 30,3.5,3,James Carter
+SC-CL1011237,Customer_366,South Carolina,Greenville,34.8526,-82.394,34.784262,-82.466185,Y,Enterprise,Logistics,Month-to-Month,2020-11-01,Online Portal,Check,Net 30,3.4,1,Marcus Webb
+SC-CL1011249,Customer_367,South Carolina,Charleston,32.7765,-79.9311,33.053214,-79.876923,Y,Mid-Market,Nonprofit,Multi-Year,2022-11-01,Sales Rep,Credit Card,Net 60,4.2,7,Sarah Kim
+SC-CL1011322,Customer_368,South Carolina,Charleston,32.7765,-79.9311,33.01971,-80.070262,Y,SMB,Construction,Multi-Year,2021-10-01,Online Portal,Credit Card,Due on Receipt,3.3,3,David Chen
+SC-CL1011328,Customer_369,South Carolina,Charleston,32.7765,-79.9311,32.593975,-79.856611,Y,SMB,Healthcare,Multi-Year,2020-04-01,Online Portal,ACH Transfer,Net 30,2.6,3,Sarah Kim
+SC-CL1011339,Customer_370,South Carolina,Charleston,32.7765,-79.9311,32.518117,-79.985453,Y,Enterprise,Retail,Multi-Year,2020-06-01,Online Portal,ACH Transfer,Due on Receipt,4.4,4,Emily Rodriguez
+SC-CL1011392,Customer_371,South Carolina,Greenville,34.8526,-82.394,34.613067,-82.362772,N,SMB,Financial Services,Month-to-Month,2023-07-01,Phone,ACH Transfer,Net 60,1.3,10,David Chen
+SC-CL1011404,Customer_372,South Carolina,Greenville,34.8526,-82.394,34.563533,-82.432324,Y,Enterprise,Manufacturing,Multi-Year,2022-12-01,Phone,Credit Card,Net 30,2.9,6,Marcus Webb
+SC-CL1011435,Customer_373,South Carolina,Greenville,34.8526,-82.394,34.609266,-82.517321,Y,Enterprise,Real Estate,Month-to-Month,2023-06-01,Phone,ACH Transfer,Net 30,3.1,8,Marcus Webb
+SC-CL1011436,Customer_374,South Carolina,Charleston,32.7765,-79.9311,32.886304,-79.662028,Y,SMB,Legal Services,Multi-Year,2021-01-01,Phone,Check,Net 30,2.7,0,Emily Rodriguez
+SC-CL1011480,Customer_375,South Carolina,Charleston,32.7765,-79.9311,32.519213,-79.772937,Y,SMB,Government,Multi-Year,2020-10-01,Phone,ACH Transfer,Due on Receipt,3.6,1,David Chen
+SC-CL1011533,Customer_376,South Carolina,Charleston,32.7765,-79.9311,32.667885,-80.147032,N,SMB,Legal Services,Annual,2023-11-01,Online Portal,ACH Transfer,Net 60,2.1,9,Sarah Kim
+SC-CL1011589,Customer_377,South Carolina,Greenville,34.8526,-82.394,35.059525,-82.172919,N,Mid-Market,Financial Services,Month-to-Month,2021-01-01,Sales Rep,Check,Net 30,2.0,4,James Carter
+SC-CL1011599,Customer_378,South Carolina,Charleston,32.7765,-79.9311,32.490463,-79.938641,Y,Enterprise,Government,Month-to-Month,2022-08-01,Phone,Check,Net 30,4.9,2,Sarah Kim
+SC-CL1011643,Customer_379,South Carolina,Columbia,34.0007,-81.0348,34.189381,-80.798069,Y,Enterprise,Education,Multi-Year,2018-07-01,Online Portal,ACH Transfer,Due on Receipt,4.6,5,James Carter
+SC-CL1011770,Customer_380,South Carolina,Charleston,32.7765,-79.9311,32.645613,-79.751187,Y,SMB,Government,Month-to-Month,2021-10-01,Phone,ACH Transfer,Due on Receipt,4.6,3,David Chen
+SC-CL1011820,Customer_381,South Carolina,Columbia,34.0007,-81.0348,33.771599,-81.079672,Y,SMB,Technology,Month-to-Month,2021-05-01,Sales Rep,Credit Card,Net 60,3.5,1,James Carter
+SC-CL1011821,Customer_382,South Carolina,Charleston,32.7765,-79.9311,32.894542,-80.217618,N,SMB,Legal Services,Month-to-Month,2020-03-01,Sales Rep,Credit Card,Net 30,2.9,6,Emily Rodriguez
+SC-CL1011871,Customer_383,South Carolina,Greenville,34.8526,-82.394,34.929966,-82.532794,Y,SMB,Construction,Annual,2022-09-01,Online Portal,Credit Card,Due on Receipt,2.7,1,Emily Rodriguez
+SC-CL1011875,Customer_384,South Carolina,Columbia,34.0007,-81.0348,34.227183,-81.009819,Y,SMB,Construction,Annual,2020-12-01,Sales Rep,ACH Transfer,Net 60,3.0,5,Emily Rodriguez
+SC-CL1011879,Customer_385,South Carolina,Charleston,32.7765,-79.9311,32.917543,-79.851013,Y,Enterprise,Nonprofit,Month-to-Month,2019-02-01,Phone,ACH Transfer,Due on Receipt,4.9,2,Marcus Webb
+SC-CL1011885,Customer_386,South Carolina,Columbia,34.0007,-81.0348,34.182789,-81.180067,Y,SMB,Healthcare,Month-to-Month,2019-10-01,Sales Rep,Credit Card,Net 60,2.9,3,James Carter
+SC-CL1011886,Customer_387,South Carolina,Greenville,34.8526,-82.394,34.721821,-82.610386,Y,Enterprise,Legal Services,Multi-Year,2019-11-01,Sales Rep,Check,Net 30,2.9,1,Marcus Webb
+SC-CL1011905,Customer_388,South Carolina,Columbia,34.0007,-81.0348,33.807164,-80.833842,N,Mid-Market,Logistics,Month-to-Month,2022-10-01,Sales Rep,ACH Transfer,Net 30,2.2,15,Marcus Webb
+SC-CL1011983,Customer_389,South Carolina,Greenville,34.8526,-82.394,35.002969,-82.103359,Y,SMB,Education,Month-to-Month,2023-06-01,Phone,ACH Transfer,Due on Receipt,3.6,5,James Carter
+SC-CL1011985,Customer_390,South Carolina,Columbia,34.0007,-81.0348,34.184801,-81.019386,Y,SMB,Government,Annual,2021-08-01,Online Portal,Credit Card,Due on Receipt,2.9,1,David Chen
+SC-CL1012032,Customer_391,South Carolina,Charleston,32.7765,-79.9311,33.070803,-80.128092,Y,Enterprise,Hospitality,Month-to-Month,2022-01-01,Phone,Check,Net 60,4.1,4,David Chen
+SC-CL1012094,Customer_392,South Carolina,Columbia,34.0007,-81.0348,33.948271,-81.171416,Y,SMB,Retail,Multi-Year,2020-08-01,Online Portal,Credit Card,Net 30,3.4,1,Marcus Webb
+SC-CL1012099,Customer_393,South Carolina,Columbia,34.0007,-81.0348,33.923911,-81.323766,Y,Mid-Market,Retail,Annual,2020-05-01,Phone,ACH Transfer,Due on Receipt,3.6,0,Marcus Webb
+SC-CL1012169,Customer_394,South Carolina,Charleston,32.7765,-79.9311,32.942348,-79.682521,Y,Mid-Market,Healthcare,Multi-Year,2022-10-01,Sales Rep,Credit Card,Net 60,2.7,1,Marcus Webb
+SC-CL1012228,Customer_395,South Carolina,Charleston,32.7765,-79.9311,32.680982,-80.160449,Y,Mid-Market,Legal Services,Month-to-Month,2022-09-01,Online Portal,Credit Card,Net 60,3.8,7,James Carter
+SC-CL1012232,Customer_396,South Carolina,Charleston,32.7765,-79.9311,33.034954,-79.88519,Y,Mid-Market,Healthcare,Annual,2021-10-01,Online Portal,ACH Transfer,Due on Receipt,4.9,0,James Carter
+SC-CL1012233,Customer_397,South Carolina,Columbia,34.0007,-81.0348,34.215748,-81.170367,Y,SMB,Financial Services,Annual,2022-08-01,Phone,ACH Transfer,Net 60,4.1,5,Emily Rodriguez
+SC-CL1012250,Customer_398,South Carolina,Greenville,34.8526,-82.394,34.809996,-82.361493,Y,SMB,Hospitality,Month-to-Month,2021-02-01,Sales Rep,Credit Card,Net 60,3.8,0,David Chen
+SC-CL1012251,Customer_399,South Carolina,Charleston,32.7765,-79.9311,32.927023,-79.840248,Y,Enterprise,Nonprofit,Multi-Year,2023-02-01,Sales Rep,ACH Transfer,Net 60,4.5,5,Emily Rodriguez
+SC-CL1012259,Customer_400,South Carolina,Greenville,34.8526,-82.394,35.005326,-82.196155,Y,Enterprise,Legal Services,Multi-Year,2018-04-01,Phone,ACH Transfer,Net 60,3.8,2,James Carter
+SC-CL1012273,Customer_401,South Carolina,Charleston,32.7765,-79.9311,32.538374,-80.107247,Y,Mid-Market,Education,Month-to-Month,2022-09-01,Sales Rep,Check,Net 60,4.3,7,David Chen
+SC-CL1012385,Customer_402,South Carolina,Columbia,34.0007,-81.0348,34.242232,-81.328203,Y,Enterprise,Nonprofit,Annual,2020-05-01,Phone,Credit Card,Due on Receipt,4.0,5,David Chen
+SC-CL1012400,Customer_403,South Carolina,Columbia,34.0007,-81.0348,34.003851,-81.252669,Y,SMB,Nonprofit,Multi-Year,2023-10-01,Phone,ACH Transfer,Net 60,3.5,5,Marcus Webb
+SC-CL1012403,Customer_404,South Carolina,Charleston,32.7765,-79.9311,32.972374,-79.691089,N,SMB,Retail,Month-to-Month,2023-06-01,Online Portal,ACH Transfer,Net 30,1.1,13,David Chen
+SC-CL1012491,Customer_405,South Carolina,Greenville,34.8526,-82.394,34.74463,-82.169666,Y,Enterprise,Construction,Annual,2022-11-01,Sales Rep,Credit Card,Net 30,2.7,1,Emily Rodriguez
+SC-CL1012548,Customer_406,South Carolina,Greenville,34.8526,-82.394,35.089914,-82.335552,Y,SMB,Real Estate,Month-to-Month,2023-11-01,Sales Rep,Credit Card,Net 30,3.5,4,Sarah Kim
+SC-CL1012735,Customer_407,South Carolina,Charleston,32.7765,-79.9311,32.710021,-79.87079,Y,Enterprise,Technology,Month-to-Month,2020-02-01,Phone,ACH Transfer,Net 60,4.9,2,Emily Rodriguez
+SC-CL1012816,Customer_408,South Carolina,Charleston,32.7765,-79.9311,32.483003,-79.832078,Y,SMB,Construction,Multi-Year,2020-05-01,Online Portal,ACH Transfer,Net 30,4.0,2,David Chen
+SC-CL1012849,Customer_409,South Carolina,Columbia,34.0007,-81.0348,34.243929,-81.229577,N,SMB,Retail,Month-to-Month,2023-07-01,Phone,ACH Transfer,Net 30,3.4,14,Marcus Webb
+SC-CL1012855,Customer_410,South Carolina,Charleston,32.7765,-79.9311,32.531272,-79.682453,Y,SMB,Healthcare,Multi-Year,2020-09-01,Online Portal,Check,Net 30,2.8,1,David Chen
+SC-CL1012878,Customer_411,South Carolina,Greenville,34.8526,-82.394,34.744188,-82.442738,Y,Mid-Market,Government,Annual,2019-11-01,Phone,ACH Transfer,Net 30,3.4,5,James Carter
+SC-CL1012879,Customer_412,South Carolina,Charleston,32.7765,-79.9311,33.046537,-80.001217,Y,SMB,Legal Services,Annual,2018-11-01,Online Portal,Credit Card,Net 30,4.3,8,David Chen
+SC-CL1012888,Customer_413,South Carolina,Greenville,34.8526,-82.394,35.122964,-82.382649,Y,Enterprise,Hospitality,Month-to-Month,2020-01-01,Phone,ACH Transfer,Net 60,4.2,8,Sarah Kim
+SC-CL1012891,Customer_414,South Carolina,Charleston,32.7765,-79.9311,32.820563,-80.20292,Y,Mid-Market,Hospitality,Multi-Year,2019-06-01,Phone,Credit Card,Net 60,3.4,2,David Chen
+SC-CL1012940,Customer_415,South Carolina,Columbia,34.0007,-81.0348,34.079802,-81.23503,Y,Mid-Market,Real Estate,Month-to-Month,2019-04-01,Online Portal,Credit Card,Net 30,4.9,7,Marcus Webb
+SC-CL1012962,Customer_416,South Carolina,Charleston,32.7765,-79.9311,32.745567,-79.78828,Y,SMB,Manufacturing,Annual,2018-05-01,Phone,Credit Card,Due on Receipt,5.0,2,David Chen
+SC-CL1012967,Customer_417,South Carolina,Greenville,34.8526,-82.394,34.728526,-82.644321,Y,SMB,Construction,Multi-Year,2022-09-01,Sales Rep,Check,Net 60,4.6,1,James Carter
+SC-CL1012981,Customer_418,South Carolina,Greenville,34.8526,-82.394,34.749799,-82.332109,Y,Mid-Market,Education,Month-to-Month,2018-11-01,Sales Rep,Check,Net 30,4.6,8,Emily Rodriguez
+SC-CL1013021,Customer_419,South Carolina,Columbia,34.0007,-81.0348,34.104211,-81.187591,Y,SMB,Hospitality,Month-to-Month,2022-07-01,Sales Rep,ACH Transfer,Net 60,3.3,2,Emily Rodriguez
+SC-CL1013040,Customer_420,South Carolina,Greenville,34.8526,-82.394,35.004025,-82.460423,Y,SMB,Legal Services,Annual,2023-10-01,Online Portal,ACH Transfer,Net 30,2.9,2,James Carter
+SC-CL1013041,Customer_421,South Carolina,Columbia,34.0007,-81.0348,34.175647,-81.161584,Y,Mid-Market,Construction,Annual,2023-08-01,Online Portal,Credit Card,Net 30,4.5,2,Marcus Webb
+SC-CL1013061,Customer_422,South Carolina,Greenville,34.8526,-82.394,35.026371,-82.480596,Y,SMB,Manufacturing,Month-to-Month,2023-12-01,Phone,Check,Net 60,2.6,5,James Carter
+SC-CL1013087,Customer_423,South Carolina,Columbia,34.0007,-81.0348,33.755424,-80.903372,N,SMB,Real Estate,Month-to-Month,2022-05-01,Phone,ACH Transfer,Net 60,1.6,10,Marcus Webb
+SC-CL1013124,Customer_424,South Carolina,Charleston,32.7765,-79.9311,32.773152,-80.052827,N,SMB,Technology,Annual,2021-04-01,Online Portal,ACH Transfer,Net 30,2.9,15,David Chen
+SC-CL1013139,Customer_425,South Carolina,Columbia,34.0007,-81.0348,33.735235,-80.994957,Y,SMB,Hospitality,Month-to-Month,2021-04-01,Sales Rep,Check,Due on Receipt,3.8,4,Marcus Webb
+SC-CL1013149,Customer_426,South Carolina,Charleston,32.7765,-79.9311,32.806217,-79.94547,Y,Mid-Market,Financial Services,Month-to-Month,2021-05-01,Phone,Credit Card,Net 60,3.4,7,James Carter
+SC-CL1013191,Customer_427,South Carolina,Columbia,34.0007,-81.0348,33.965618,-80.936597,Y,SMB,Financial Services,Month-to-Month,2022-07-01,Online Portal,ACH Transfer,Net 30,4.4,8,Marcus Webb
+SC-CL1013209,Customer_428,South Carolina,Charleston,32.7765,-79.9311,33.009123,-79.669002,Y,SMB,Retail,Annual,2022-03-01,Sales Rep,Check,Due on Receipt,4.9,3,Marcus Webb
+SC-CL1013283,Customer_429,South Carolina,Charleston,32.7765,-79.9311,32.687049,-79.791557,Y,Enterprise,Construction,Month-to-Month,2023-08-01,Online Portal,Check,Net 60,4.7,0,Marcus Webb
+SC-CL1013285,Customer_430,South Carolina,Charleston,32.7765,-79.9311,32.54674,-80.102136,N,SMB,Construction,Month-to-Month,2018-12-01,Online Portal,Credit Card,Net 30,3.2,11,Sarah Kim
+SC-CL1013286,Customer_431,South Carolina,Columbia,34.0007,-81.0348,33.786495,-81.31609,Y,Mid-Market,Logistics,Multi-Year,2020-02-01,Phone,Credit Card,Due on Receipt,4.6,1,Sarah Kim
+SC-CL1013305,Customer_432,South Carolina,Charleston,32.7765,-79.9311,32.933406,-80.073742,N,Enterprise,Legal Services,Month-to-Month,2021-09-01,Phone,ACH Transfer,Net 60,2.9,7,Marcus Webb
+SC-CL1013324,Customer_433,South Carolina,Greenville,34.8526,-82.394,34.923531,-82.336953,Y,Mid-Market,Legal Services,Annual,2018-04-01,Sales Rep,Credit Card,Due on Receipt,2.9,6,Sarah Kim
+SC-CL1013335,Customer_434,South Carolina,Columbia,34.0007,-81.0348,33.761374,-81.303945,Y,SMB,Nonprofit,Annual,2018-07-01,Phone,ACH Transfer,Net 30,4.5,5,Emily Rodriguez
+SC-CL1013361,Customer_435,South Carolina,Greenville,34.8526,-82.394,34.603064,-82.39618,Y,Enterprise,Real Estate,Annual,2020-04-01,Online Portal,ACH Transfer,Net 60,2.6,8,David Chen
+SC-CL1013381,Customer_436,South Carolina,Columbia,34.0007,-81.0348,34.121281,-80.976694,Y,Enterprise,Healthcare,Multi-Year,2020-04-01,Online Portal,Credit Card,Due on Receipt,3.5,1,Emily Rodriguez
+SC-CL1013410,Customer_437,South Carolina,Greenville,34.8526,-82.394,34.596258,-82.493454,Y,Enterprise,Healthcare,Annual,2023-11-01,Sales Rep,ACH Transfer,Due on Receipt,2.6,1,Emily Rodriguez
+SC-CL1013504,Customer_438,South Carolina,Columbia,34.0007,-81.0348,34.193816,-80.872253,Y,Mid-Market,Technology,Multi-Year,2019-01-01,Sales Rep,ACH Transfer,Net 60,3.3,2,Sarah Kim
+SC-CL1013519,Customer_439,South Carolina,Columbia,34.0007,-81.0348,34.124445,-81.270841,Y,SMB,Healthcare,Month-to-Month,2023-03-01,Online Portal,Check,Net 30,3.2,7,James Carter
+SC-CL1013532,Customer_440,South Carolina,Columbia,34.0007,-81.0348,33.749509,-81.289717,Y,SMB,Real Estate,Month-to-Month,2021-10-01,Online Portal,Credit Card,Due on Receipt,4.4,7,Emily Rodriguez
+SC-CL1013539,Customer_441,South Carolina,Columbia,34.0007,-81.0348,33.751603,-80.897887,Y,Mid-Market,Healthcare,Month-to-Month,2018-05-01,Online Portal,ACH Transfer,Due on Receipt,2.5,1,David Chen
+SC-CL1013643,Customer_442,South Carolina,Columbia,34.0007,-81.0348,34.292684,-81.037505,N,Mid-Market,Manufacturing,Month-to-Month,2022-12-01,Phone,Credit Card,Net 60,1.5,5,David Chen
+SC-CL1013646,Customer_443,South Carolina,Greenville,34.8526,-82.394,34.777162,-82.280959,Y,Enterprise,Financial Services,Multi-Year,2018-05-01,Sales Rep,ACH Transfer,Net 60,4.0,6,David Chen
+SC-CL1013657,Customer_444,South Carolina,Columbia,34.0007,-81.0348,33.923085,-81.073904,Y,Mid-Market,Nonprofit,Multi-Year,2018-04-01,Sales Rep,Credit Card,Due on Receipt,3.1,1,David Chen
+SC-CL1013658,Customer_445,South Carolina,Greenville,34.8526,-82.394,35.04028,-82.546159,Y,Mid-Market,Healthcare,Annual,2018-02-01,Sales Rep,ACH Transfer,Due on Receipt,3.5,7,Emily Rodriguez
+SC-CL1013714,Customer_446,South Carolina,Greenville,34.8526,-82.394,35.120949,-82.202539,Y,Enterprise,Construction,Multi-Year,2022-09-01,Sales Rep,Credit Card,Due on Receipt,4.6,7,David Chen
+SC-CL1013737,Customer_447,South Carolina,Charleston,32.7765,-79.9311,33.068101,-79.75145,Y,SMB,Construction,Annual,2022-04-01,Sales Rep,Credit Card,Net 60,2.5,8,James Carter
+SC-CL1013739,Customer_448,South Carolina,Greenville,34.8526,-82.394,35.004627,-82.277182,Y,SMB,Financial Services,Month-to-Month,2021-01-01,Online Portal,Credit Card,Net 30,4.3,4,Emily Rodriguez
+SC-CL1013762,Customer_449,South Carolina,Charleston,32.7765,-79.9311,32.702256,-80.067813,N,SMB,Legal Services,Annual,2022-07-01,Online Portal,Check,Net 60,2.5,6,Sarah Kim
+SC-CL1013779,Customer_450,South Carolina,Charleston,32.7765,-79.9311,32.5266,-79.876962,Y,SMB,Technology,Annual,2022-06-01,Online Portal,ACH Transfer,Net 60,3.0,1,Marcus Webb
+SC-CL1013827,Customer_451,South Carolina,Greenville,34.8526,-82.394,35.018888,-82.477416,Y,Enterprise,Healthcare,Annual,2022-09-01,Sales Rep,Credit Card,Net 30,2.7,8,Sarah Kim
+SC-CL1013831,Customer_452,South Carolina,Columbia,34.0007,-81.0348,34.035743,-81.279851,Y,SMB,Legal Services,Month-to-Month,2022-01-01,Phone,ACH Transfer,Net 30,4.5,8,Sarah Kim
+SC-CL1013832,Customer_453,South Carolina,Columbia,34.0007,-81.0348,33.955233,-80.784412,Y,SMB,Retail,Multi-Year,2018-11-01,Online Portal,Check,Due on Receipt,3.5,7,Sarah Kim
+SC-CL1013878,Customer_454,South Carolina,Greenville,34.8526,-82.394,35.096413,-82.611909,N,SMB,Healthcare,Annual,2020-12-01,Sales Rep,Credit Card,Net 60,2.0,8,David Chen
+SC-CL1013916,Customer_455,South Carolina,Greenville,34.8526,-82.394,34.619318,-82.123858,Y,Mid-Market,Healthcare,Annual,2020-04-01,Phone,Credit Card,Net 60,2.5,1,David Chen
+SC-CL1013954,Customer_456,South Carolina,Charleston,32.7765,-79.9311,32.772075,-79.963497,Y,SMB,Retail,Multi-Year,2022-12-01,Sales Rep,ACH Transfer,Net 60,4.3,1,Marcus Webb
+SC-CL1014007,Customer_457,South Carolina,Charleston,32.7765,-79.9311,32.483312,-80.12002,Y,Enterprise,Construction,Multi-Year,2018-06-01,Phone,Check,Net 60,4.4,2,James Carter
+SC-CL1014062,Customer_458,South Carolina,Columbia,34.0007,-81.0348,33.981896,-81.009659,Y,SMB,Financial Services,Annual,2023-08-01,Online Portal,Check,Net 30,3.9,2,Emily Rodriguez
+SC-CL1014087,Customer_459,South Carolina,Columbia,34.0007,-81.0348,33.734482,-80.811032,Y,Mid-Market,Logistics,Multi-Year,2023-03-01,Sales Rep,Credit Card,Net 60,5.0,7,Marcus Webb
+SC-CL1014129,Customer_460,South Carolina,Greenville,34.8526,-82.394,34.623891,-82.254665,N,SMB,Nonprofit,Month-to-Month,2023-08-01,Sales Rep,ACH Transfer,Net 30,3.0,4,Sarah Kim
+SC-CL1014150,Customer_461,South Carolina,Greenville,34.8526,-82.394,34.623116,-82.210063,N,SMB,Nonprofit,Month-to-Month,2018-04-01,Phone,Check,Net 30,1.1,6,David Chen
+SC-CL1014162,Customer_462,South Carolina,Charleston,32.7765,-79.9311,32.866026,-79.83583,Y,Mid-Market,Real Estate,Annual,2020-09-01,Sales Rep,ACH Transfer,Net 30,4.7,5,Emily Rodriguez
+SC-CL1014163,Customer_463,South Carolina,Greenville,34.8526,-82.394,35.000227,-82.278634,Y,SMB,Manufacturing,Month-to-Month,2021-05-01,Sales Rep,Credit Card,Due on Receipt,3.5,8,David Chen
+SC-CL1014187,Customer_464,South Carolina,Greenville,34.8526,-82.394,34.902621,-82.184483,Y,Mid-Market,Legal Services,Month-to-Month,2020-06-01,Sales Rep,Check,Net 30,2.6,3,David Chen
+SC-CL1014221,Customer_465,South Carolina,Columbia,34.0007,-81.0348,34.278004,-81.184999,Y,Mid-Market,Legal Services,Month-to-Month,2023-06-01,Sales Rep,Check,Due on Receipt,4.7,0,James Carter
+SC-CL1014275,Customer_466,South Carolina,Greenville,34.8526,-82.394,34.777522,-82.400345,Y,Enterprise,Logistics,Month-to-Month,2021-07-01,Sales Rep,Check,Net 30,3.2,5,David Chen
+SC-CL1014286,Customer_467,South Carolina,Greenville,34.8526,-82.394,34.724027,-82.561274,Y,SMB,Retail,Month-to-Month,2020-03-01,Sales Rep,Check,Net 30,4.4,6,David Chen
+SC-CL1014293,Customer_468,South Carolina,Charleston,32.7765,-79.9311,32.997659,-79.638499,Y,Enterprise,Government,Month-to-Month,2020-09-01,Phone,Check,Due on Receipt,3.7,7,David Chen
+SC-CL1014308,Customer_469,South Carolina,Charleston,32.7765,-79.9311,32.610658,-79.664664,Y,SMB,Technology,Annual,2023-07-01,Phone,ACH Transfer,Net 30,3.2,1,Sarah Kim
+SC-CL1014356,Customer_470,South Carolina,Columbia,34.0007,-81.0348,34.278634,-81.311144,Y,Enterprise,Nonprofit,Multi-Year,2022-05-01,Online Portal,Credit Card,Due on Receipt,2.7,2,Emily Rodriguez
+SC-CL1014364,Customer_471,South Carolina,Columbia,34.0007,-81.0348,33.707993,-80.911455,Y,SMB,Education,Annual,2020-11-01,Online Portal,Check,Net 60,3.3,1,David Chen
+SC-CL1014415,Customer_472,South Carolina,Columbia,34.0007,-81.0348,34.282627,-80.779651,Y,Mid-Market,Education,Annual,2022-12-01,Sales Rep,ACH Transfer,Net 30,3.2,7,Emily Rodriguez
+SC-CL1014438,Customer_473,South Carolina,Greenville,34.8526,-82.394,34.578496,-82.585655,Y,Mid-Market,Financial Services,Month-to-Month,2020-08-01,Sales Rep,ACH Transfer,Net 30,3.6,7,James Carter
+SC-CL1014449,Customer_474,South Carolina,Columbia,34.0007,-81.0348,34.235386,-80.994033,Y,SMB,Logistics,Annual,2022-07-01,Online Portal,Check,Net 60,2.6,5,David Chen
+SC-CL1014488,Customer_475,South Carolina,Columbia,34.0007,-81.0348,34.017321,-80.785507,Y,Enterprise,Education,Month-to-Month,2018-11-01,Phone,Check,Due on Receipt,3.2,0,Emily Rodriguez
+SC-CL1014501,Customer_476,South Carolina,Columbia,34.0007,-81.0348,34.296479,-81.314432,Y,SMB,Hospitality,Multi-Year,2022-12-01,Online Portal,Check,Due on Receipt,4.1,5,James Carter
+SC-CL1014563,Customer_477,South Carolina,Greenville,34.8526,-82.394,34.596878,-82.275548,Y,SMB,Education,Multi-Year,2019-10-01,Sales Rep,Check,Due on Receipt,4.2,0,James Carter
+SC-CL1014572,Customer_478,South Carolina,Charleston,32.7765,-79.9311,32.808813,-80.052691,N,Enterprise,Government,Month-to-Month,2018-03-01,Sales Rep,Credit Card,Net 30,2.7,10,David Chen
+SC-CL1014585,Customer_479,South Carolina,Columbia,34.0007,-81.0348,34.282282,-80.780162,Y,Mid-Market,Technology,Month-to-Month,2020-07-01,Online Portal,ACH Transfer,Net 60,2.7,5,James Carter
+SC-CL1014634,Customer_480,South Carolina,Columbia,34.0007,-81.0348,34.014559,-80.752165,Y,Mid-Market,Manufacturing,Annual,2022-03-01,Online Portal,ACH Transfer,Due on Receipt,4.9,0,David Chen
+SC-CL1014639,Customer_481,South Carolina,Charleston,32.7765,-79.9311,32.854139,-79.66454,Y,SMB,Manufacturing,Annual,2020-08-01,Sales Rep,ACH Transfer,Due on Receipt,4.2,5,James Carter
+SC-CL1014716,Customer_482,South Carolina,Columbia,34.0007,-81.0348,34.118149,-81.050271,Y,SMB,Logistics,Month-to-Month,2022-06-01,Phone,ACH Transfer,Net 30,4.4,2,Emily Rodriguez
+SC-CL1014732,Customer_483,South Carolina,Greenville,34.8526,-82.394,34.825325,-82.176774,Y,SMB,Legal Services,Multi-Year,2019-02-01,Phone,Credit Card,Net 60,3.5,4,Sarah Kim
+SC-CL1014740,Customer_484,South Carolina,Greenville,34.8526,-82.394,34.929135,-82.18727,Y,Mid-Market,Retail,Month-to-Month,2021-09-01,Online Portal,Credit Card,Net 30,2.6,2,Marcus Webb
+SC-CL1014749,Customer_485,South Carolina,Greenville,34.8526,-82.394,34.903189,-82.50254,Y,Mid-Market,Legal Services,Month-to-Month,2018-05-01,Online Portal,ACH Transfer,Net 30,3.5,8,Emily Rodriguez
+SC-CL1014751,Customer_486,South Carolina,Charleston,32.7765,-79.9311,33.017195,-79.733751,Y,Mid-Market,Financial Services,Multi-Year,2019-10-01,Sales Rep,Check,Due on Receipt,4.4,7,Marcus Webb
+SC-CL1014821,Customer_487,South Carolina,Greenville,34.8526,-82.394,34.579868,-82.671795,Y,SMB,Government,Month-to-Month,2019-02-01,Online Portal,Check,Net 60,3.2,7,James Carter
+SC-CL1014935,Customer_488,South Carolina,Charleston,32.7765,-79.9311,32.645078,-79.873338,Y,SMB,Real Estate,Annual,2021-03-01,Sales Rep,ACH Transfer,Net 30,2.8,1,Emily Rodriguez
+SC-CL1014942,Customer_489,South Carolina,Greenville,34.8526,-82.394,35.122847,-82.555995,Y,Mid-Market,Healthcare,Annual,2018-11-01,Phone,Check,Net 60,4.7,7,Emily Rodriguez
+SC-CL1015009,Customer_490,South Carolina,Greenville,34.8526,-82.394,35.086758,-82.62166,Y,SMB,Technology,Annual,2023-06-01,Sales Rep,ACH Transfer,Due on Receipt,4.9,5,Emily Rodriguez
+SC-CL1015026,Customer_491,South Carolina,Columbia,34.0007,-81.0348,33.974094,-81.288628,Y,Enterprise,Nonprofit,Annual,2022-05-01,Online Portal,Check,Due on Receipt,4.3,8,Emily Rodriguez
+SC-CL1015083,Customer_492,South Carolina,Greenville,34.8526,-82.394,34.92468,-82.276227,N,SMB,Hospitality,Annual,2023-12-01,Phone,Credit Card,Net 30,3.2,5,Emily Rodriguez
+SC-CL1015126,Customer_493,South Carolina,Columbia,34.0007,-81.0348,33.867129,-81.130875,Y,SMB,Healthcare,Multi-Year,2020-09-01,Phone,Credit Card,Net 30,4.8,2,Marcus Webb
+SC-CL1015132,Customer_494,South Carolina,Greenville,34.8526,-82.394,34.665473,-82.25914,Y,Enterprise,Hospitality,Annual,2019-04-01,Phone,ACH Transfer,Net 30,3.1,3,David Chen
+SC-CL1015204,Customer_495,South Carolina,Columbia,34.0007,-81.0348,33.978919,-81.295586,Y,SMB,Technology,Month-to-Month,2020-09-01,Phone,Credit Card,Net 30,4.5,0,David Chen
+SC-CL1015256,Customer_496,South Carolina,Greenville,34.8526,-82.394,34.764611,-82.504826,Y,Mid-Market,Legal Services,Month-to-Month,2022-03-01,Phone,ACH Transfer,Net 30,3.9,7,Marcus Webb
+SC-CL1015274,Customer_497,South Carolina,Greenville,34.8526,-82.394,34.902794,-82.370305,Y,SMB,Construction,Annual,2018-05-01,Phone,Check,Due on Receipt,4.0,1,Marcus Webb
+SC-CL1015353,Customer_498,South Carolina,Greenville,34.8526,-82.394,34.599241,-82.219566,Y,SMB,Retail,Multi-Year,2022-07-01,Online Portal,Check,Net 30,3.5,7,David Chen
+SC-CL1015359,Customer_499,South Carolina,Greenville,34.8526,-82.394,35.137237,-82.502748,N,Mid-Market,Logistics,Annual,2018-03-01,Phone,Check,Net 30,2.9,12,David Chen
+SC-CL1015364,Customer_500,South Carolina,Columbia,34.0007,-81.0348,34.292426,-80.959265,Y,Mid-Market,Nonprofit,Multi-Year,2021-08-01,Online Portal,Check,Net 60,4.9,1,David Chen
+SC-CL1015387,Customer_501,South Carolina,Greenville,34.8526,-82.394,34.971497,-82.162413,N,Enterprise,Retail,Month-to-Month,2019-09-01,Sales Rep,ACH Transfer,Net 30,2.7,8,David Chen
+SC-CL1015548,Customer_502,South Carolina,Charleston,32.7765,-79.9311,32.798158,-79.861582,Y,SMB,Nonprofit,Annual,2019-07-01,Online Portal,Credit Card,Net 30,4.1,2,Marcus Webb
+SC-CL1015556,Customer_503,South Carolina,Columbia,34.0007,-81.0348,33.886417,-81.195024,Y,Mid-Market,Real Estate,Annual,2018-09-01,Sales Rep,Check,Net 30,3.8,0,Marcus Webb
+SC-CL1015566,Customer_504,South Carolina,Greenville,34.8526,-82.394,35.040877,-82.67936,Y,Mid-Market,Nonprofit,Month-to-Month,2019-06-01,Online Portal,Check,Net 60,2.9,2,James Carter
+SC-CL1015590,Customer_505,South Carolina,Columbia,34.0007,-81.0348,34.111539,-80.812741,Y,SMB,Financial Services,Month-to-Month,2020-09-01,Sales Rep,ACH Transfer,Due on Receipt,4.8,3,Marcus Webb
+SC-CL1015627,Customer_506,South Carolina,Greenville,34.8526,-82.394,34.65017,-82.681238,Y,Enterprise,Real Estate,Month-to-Month,2020-04-01,Online Portal,Check,Net 60,4.7,1,Emily Rodriguez
+SC-CL1015636,Customer_507,South Carolina,Charleston,32.7765,-79.9311,33.023056,-79.706279,Y,SMB,Logistics,Annual,2020-03-01,Phone,Credit Card,Due on Receipt,4.1,8,David Chen
+SC-CL1015661,Customer_508,South Carolina,Greenville,34.8526,-82.394,35.046122,-82.376638,Y,Mid-Market,Retail,Annual,2018-09-01,Phone,Credit Card,Net 60,4.1,8,Emily Rodriguez
+SC-CL1015737,Customer_509,South Carolina,Greenville,34.8526,-82.394,35.12248,-82.130559,Y,SMB,Logistics,Month-to-Month,2019-11-01,Phone,ACH Transfer,Due on Receipt,4.1,2,James Carter
+SC-CL1015789,Customer_510,South Carolina,Charleston,32.7765,-79.9311,32.911932,-79.75183,Y,SMB,Logistics,Multi-Year,2022-01-01,Phone,Credit Card,Due on Receipt,4.1,5,Marcus Webb
+SC-CL1015792,Customer_511,South Carolina,Columbia,34.0007,-81.0348,34.068749,-80.73604,Y,SMB,Financial Services,Multi-Year,2018-01-01,Sales Rep,Credit Card,Due on Receipt,4.6,0,Sarah Kim
+SC-CL1015798,Customer_512,South Carolina,Charleston,32.7765,-79.9311,32.727446,-80.020673,Y,Enterprise,Manufacturing,Annual,2023-04-01,Phone,ACH Transfer,Due on Receipt,4.9,4,David Chen
+SC-CL1015835,Customer_513,South Carolina,Charleston,32.7765,-79.9311,33.036137,-79.770787,Y,SMB,Real Estate,Multi-Year,2022-11-01,Phone,Check,Due on Receipt,4.4,6,James Carter
+SC-CL1015842,Customer_514,South Carolina,Columbia,34.0007,-81.0348,34.220338,-81.093641,N,Mid-Market,Hospitality,Annual,2022-05-01,Phone,Credit Card,Net 30,1.1,13,James Carter
+SC-CL1015855,Customer_515,South Carolina,Charleston,32.7765,-79.9311,32.503631,-79.943175,Y,SMB,Healthcare,Month-to-Month,2021-04-01,Sales Rep,ACH Transfer,Net 30,4.1,4,Emily Rodriguez
+SC-CL1015861,Customer_516,South Carolina,Greenville,34.8526,-82.394,34.56842,-82.317497,Y,SMB,Education,Multi-Year,2020-08-01,Online Portal,Check,Net 30,4.5,6,James Carter
+SC-CL1015893,Customer_517,South Carolina,Columbia,34.0007,-81.0348,33.926578,-80.810594,Y,SMB,Government,Multi-Year,2019-08-01,Online Portal,ACH Transfer,Net 30,2.7,0,Sarah Kim
+SC-CL1015902,Customer_518,South Carolina,Charleston,32.7765,-79.9311,32.962832,-79.64065,Y,SMB,Financial Services,Month-to-Month,2019-06-01,Sales Rep,Check,Due on Receipt,3.5,7,Marcus Webb
+SC-CL1015936,Customer_519,South Carolina,Charleston,32.7765,-79.9311,33.068866,-79.770136,Y,Mid-Market,Logistics,Multi-Year,2023-06-01,Online Portal,ACH Transfer,Net 30,4.0,5,James Carter
+SC-CL1015955,Customer_520,South Carolina,Columbia,34.0007,-81.0348,33.79095,-81.08414,Y,Mid-Market,Education,Month-to-Month,2021-03-01,Phone,Check,Net 60,4.3,5,Marcus Webb
+SC-CL1015981,Customer_521,South Carolina,Charleston,32.7765,-79.9311,32.832978,-79.978286,Y,Mid-Market,Hospitality,Annual,2022-02-01,Sales Rep,Check,Due on Receipt,4.4,8,David Chen
+SC-CL1015987,Customer_522,South Carolina,Columbia,34.0007,-81.0348,33.929235,-80.892251,Y,Enterprise,Education,Annual,2018-05-01,Phone,ACH Transfer,Due on Receipt,3.3,7,Marcus Webb
+SC-CL1015995,Customer_523,South Carolina,Greenville,34.8526,-82.394,35.134549,-82.550734,Y,SMB,Manufacturing,Month-to-Month,2018-01-01,Phone,ACH Transfer,Net 60,3.6,2,James Carter
+SC-CL1016065,Customer_524,South Carolina,Charleston,32.7765,-79.9311,32.981771,-80.164816,Y,SMB,Education,Month-to-Month,2022-07-01,Sales Rep,Credit Card,Due on Receipt,3.2,6,Marcus Webb
+SC-CL1016127,Customer_525,South Carolina,Columbia,34.0007,-81.0348,34.203697,-81.122027,Y,SMB,Construction,Multi-Year,2020-10-01,Phone,Credit Card,Net 60,3.1,2,James Carter
+SC-CL1016128,Customer_526,South Carolina,Greenville,34.8526,-82.394,34.833816,-82.521657,Y,SMB,Nonprofit,Month-to-Month,2019-08-01,Phone,ACH Transfer,Net 30,4.3,3,Sarah Kim
+SC-CL1016178,Customer_527,South Carolina,Charleston,32.7765,-79.9311,32.725392,-80.053315,Y,Mid-Market,Technology,Month-to-Month,2021-05-01,Online Portal,Check,Net 60,5.0,7,Sarah Kim
+SC-CL1016190,Customer_528,South Carolina,Columbia,34.0007,-81.0348,33.864744,-81.194635,Y,Mid-Market,Financial Services,Month-to-Month,2021-09-01,Phone,ACH Transfer,Net 60,3.7,1,David Chen
+SC-CL1016194,Customer_529,South Carolina,Greenville,34.8526,-82.394,34.586425,-82.668744,Y,Mid-Market,Hospitality,Annual,2019-10-01,Online Portal,ACH Transfer,Due on Receipt,3.6,3,Marcus Webb
+SC-CL1016300,Customer_530,South Carolina,Columbia,34.0007,-81.0348,34.219533,-81.324076,Y,SMB,Education,Multi-Year,2020-08-01,Phone,Check,Net 30,3.4,0,Marcus Webb
+SC-CL1016327,Customer_531,South Carolina,Charleston,32.7765,-79.9311,32.964241,-79.638467,Y,Mid-Market,Hospitality,Multi-Year,2020-09-01,Sales Rep,Credit Card,Net 60,4.0,7,Sarah Kim
+SC-CL1016330,Customer_532,South Carolina,Columbia,34.0007,-81.0348,34.300531,-81.078136,Y,Mid-Market,Nonprofit,Annual,2021-03-01,Phone,ACH Transfer,Net 60,2.5,1,Sarah Kim
+SC-CL1016337,Customer_533,South Carolina,Charleston,32.7765,-79.9311,33.074482,-80.000504,N,Mid-Market,Technology,Month-to-Month,2020-07-01,Sales Rep,Check,Net 30,3.2,14,David Chen
+SC-CL1016338,Customer_534,South Carolina,Greenville,34.8526,-82.394,34.885859,-82.286212,Y,SMB,Hospitality,Multi-Year,2018-10-01,Online Portal,ACH Transfer,Net 30,3.4,6,Emily Rodriguez
+SC-CL1016347,Customer_535,South Carolina,Columbia,34.0007,-81.0348,34.162092,-81.203848,Y,Enterprise,Financial Services,Multi-Year,2022-05-01,Online Portal,ACH Transfer,Due on Receipt,3.9,5,Sarah Kim
+SC-CL1016507,Customer_536,South Carolina,Columbia,34.0007,-81.0348,34.267559,-80.764823,Y,SMB,Retail,Annual,2021-09-01,Sales Rep,ACH Transfer,Net 60,2.7,8,James Carter
+SC-CL1016518,Customer_537,South Carolina,Columbia,34.0007,-81.0348,34.210488,-80.862993,Y,SMB,Healthcare,Month-to-Month,2019-02-01,Sales Rep,Credit Card,Net 60,3.2,1,Marcus Webb
+SC-CL1016531,Customer_538,South Carolina,Columbia,34.0007,-81.0348,33.849109,-81.281153,Y,Mid-Market,Government,Multi-Year,2022-06-01,Phone,Credit Card,Net 60,3.5,5,Sarah Kim
+SC-CL1016564,Customer_539,South Carolina,Columbia,34.0007,-81.0348,33.971026,-81.084252,Y,Mid-Market,Construction,Month-to-Month,2022-09-01,Phone,Check,Due on Receipt,4.4,3,Marcus Webb
+SC-CL1016595,Customer_540,South Carolina,Columbia,34.0007,-81.0348,33.778196,-80.807329,Y,Mid-Market,Education,Annual,2018-01-01,Sales Rep,Check,Net 30,3.5,0,Emily Rodriguez
+SC-CL1016657,Customer_541,South Carolina,Greenville,34.8526,-82.394,35.125031,-82.127161,Y,Mid-Market,Construction,Annual,2021-09-01,Sales Rep,ACH Transfer,Due on Receipt,2.8,5,Sarah Kim
+SC-CL1016750,Customer_542,South Carolina,Columbia,34.0007,-81.0348,34.064405,-81.054359,Y,SMB,Government,Multi-Year,2019-06-01,Online Portal,ACH Transfer,Net 60,3.6,8,Emily Rodriguez
+SC-CL1016751,Customer_543,South Carolina,Greenville,34.8526,-82.394,34.689786,-82.325953,Y,Mid-Market,Technology,Annual,2019-07-01,Online Portal,ACH Transfer,Due on Receipt,4.8,5,Marcus Webb
+SC-CL1016773,Customer_544,South Carolina,Charleston,32.7765,-79.9311,32.87952,-80.13088,Y,Enterprise,Financial Services,Annual,2022-06-01,Sales Rep,Credit Card,Due on Receipt,5.0,4,Marcus Webb

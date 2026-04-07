@@ -1,0 +1,648 @@
+order_id,customer_id,order_date,product_id,product_name,product_category,unit_price,quantity,amount,order_channel,delivery_status
+ORD-20587,SC-CL1000028,2024-01-01,PRD-4002,USB-C Hub (7-port),IT Peripherals,64.99,2,129.98,Phone,Delivered
+ORD-20588,SC-CL1000028,2024-01-01,PRD-5001,First Aid Kit (Industrial),Safety Equipment,89.99,2,179.98,Phone,Delivered
+ORD-20589,SC-CL1000028,2024-01-01,PRD-4005,Monitor Stand (Adjustable),IT Peripherals,44.99,2,89.98,Phone,Delivered
+ORD-20590,SC-CL1000028,2024-06-01,PRD-4002,USB-C Hub (7-port),IT Peripherals,64.99,3,194.97,Phone,Delivered
+ORD-20591,SC-CL1000028,2024-06-01,PRD-4003,Webcam HD 1080p,IT Peripherals,79.99,3,239.97,Phone,Delivered
+ORD-20592,SC-CL1000028,2024-06-01,PRD-5002,Safety Goggles (12-pk),Safety Equipment,65.0,3,195.0,Phone,Delivered
+ORD-20593,SC-CL1000028,2024-12-01,PRD-5003,Hard Hats (Case 10),Safety Equipment,120.0,1,120.0,Phone,Delivered - Late
+ORD-20594,SC-CL1000028,2024-12-01,PRD-3004,Water Filters (6-pk),Breakroom,38.0,2,76.0,Phone,Delivered
+ORD-20595,SC-CL1000028,2024-02-01,PRD-3002,Disposable Cups (500-ct),Breakroom,29.5,4,118.0,Phone,Delivered
+ORD-20596,SC-CL1000028,2024-09-01,PRD-3001,Coffee K-Cups (Box 80),Breakroom,42.99,1,42.99,Phone,Partial Delivery
+ORD-20597,SC-CL1000028,2024-09-01,PRD-1007,Laminating Pouches (200-pk),Office Supplies,42.5,1,42.5,Phone,Delivered
+ORD-20598,SC-CL1000028,2024-09-01,PRD-5007,Ear Plugs (Box 200),Safety Equipment,28.99,1,28.99,Phone,Delivered
+ORD-20599,SC-CL1000028,2024-05-01,PRD-4003,Webcam HD 1080p,IT Peripherals,79.99,7,559.93,Phone,Partial Delivery
+ORD-20600,SC-CL1000028,2024-04-01,PRD-3002,Disposable Cups (500-ct),Breakroom,29.5,2,59.0,Phone,Delivered
+ORD-20601,SC-CL1000028,2024-04-01,PRD-1004,Manila Folders (Box 100),Office Supplies,24.75,2,49.5,Phone,Delivered
+ORD-20602,SC-CL1000028,2024-04-01,PRD-5006,Fire Extinguisher (ABC),Safety Equipment,110.0,3,330.0,Phone,Partial Delivery
+ORD-20603,SC-CL1000028,2024-02-01,PRD-1006,Whiteboard Markers (12-pk),Office Supplies,15.99,9,143.91,Phone,Delivered
+ORD-20604,SC-CL1000028,2024-04-01,PRD-5001,First Aid Kit (Industrial),Safety Equipment,89.99,1,89.99,Phone,Delivered - Late
+ORD-20605,SC-CL1000028,2024-04-01,PRD-4006,Surge Protector (8-outlet),IT Peripherals,32.5,1,32.5,Phone,Delivered
+ORD-20606,SC-CL1000255,2024-06-01,PRD-2002,Trash Bags (Case 200),Janitorial,52.0,1,52.0,Sales Rep,Delivered
+ORD-20607,SC-CL1000255,2024-06-01,PRD-5007,Ear Plugs (Box 200),Safety Equipment,28.99,1,28.99,Sales Rep,Delivered - Late
+ORD-20608,SC-CL1000255,2024-10-01,PRD-4005,Monitor Stand (Adjustable),IT Peripherals,44.99,2,89.98,Sales Rep,Delivered - Late
+ORD-20609,SC-CL1000255,2024-10-01,PRD-5004,Hi-Vis Vests (25-pk),Safety Equipment,95.5,2,191.0,Sales Rep,Delivered
+ORD-20610,SC-CL1000255,2024-06-01,PRD-4001,Wireless Mouse,IT Peripherals,24.99,2,49.98,Sales Rep,Delivered - Late
+ORD-20611,SC-CL1000255,2024-06-01,PRD-1007,Laminating Pouches (200-pk),Office Supplies,42.5,3,127.5,Sales Rep,Delivered - Late
+ORD-20612,SC-CL1000255,2024-06-01,PRD-1006,Whiteboard Markers (12-pk),Office Supplies,15.99,3,47.97,Sales Rep,Delivered
+ORD-20613,SC-CL1000255,2024-05-01,PRD-3002,Disposable Cups (500-ct),Breakroom,29.5,3,88.5,Sales Rep,Delivered
+ORD-20614,SC-CL1000255,2024-05-01,PRD-1005,Desk Organizer Set,Office Supplies,34.99,3,104.97,Sales Rep,Delivered
+ORD-20615,SC-CL1000255,2024-05-01,PRD-5004,Hi-Vis Vests (25-pk),Safety Equipment,95.5,3,286.5,Sales Rep,Delivered
+ORD-20616,SC-CL1000563,2024-03-01,PRD-5002,Safety Goggles (12-pk),Safety Equipment,65.0,5,325.0,Online Portal,Delivered - Late
+ORD-20617,SC-CL1000563,2024-02-01,PRD-3001,Coffee K-Cups (Box 80),Breakroom,42.99,4,171.96,Online Portal,Delivered
+ORD-20618,SC-CL1000563,2024-02-01,PRD-1005,Desk Organizer Set,Office Supplies,34.99,5,174.95,Online Portal,Partial Delivery
+ORD-20619,SC-CL1000563,2024-03-01,PRD-2005,Disinfectant Wipes (Case 12),Janitorial,55.75,9,501.75,Online Portal,Delivered
+ORD-20620,SC-CL1000563,2024-04-01,PRD-5006,Fire Extinguisher (ABC),Safety Equipment,110.0,2,220.0,Online Portal,Delivered
+ORD-20621,SC-CL1000563,2024-06-01,PRD-2005,Disinfectant Wipes (Case 12),Janitorial,55.75,2,111.5,Online Portal,Delivered
+ORD-20622,SC-CL1000563,2024-06-01,PRD-5004,Hi-Vis Vests (25-pk),Safety Equipment,95.5,2,191.0,Online Portal,Partial Delivery
+ORD-20623,SC-CL1000563,2024-06-01,PRD-3001,Coffee K-Cups (Box 80),Breakroom,42.99,3,128.97,Online Portal,Delivered
+ORD-20624,SC-CL1000563,2024-05-01,PRD-1006,Whiteboard Markers (12-pk),Office Supplies,15.99,2,31.98,Online Portal,Delivered
+ORD-20625,SC-CL1000563,2024-05-01,PRD-1006,Whiteboard Markers (12-pk),Office Supplies,15.99,3,47.97,Online Portal,Delivered
+ORD-20626,SC-CL1000563,2024-05-01,PRD-1001,Copy Paper (Case),Office Supplies,45.99,3,137.97,Online Portal,Delivered
+ORD-20627,SC-CL1000563,2024-07-01,PRD-1006,Whiteboard Markers (12-pk),Office Supplies,15.99,2,31.98,Online Portal,Delivered
+ORD-20628,SC-CL1000563,2024-07-01,PRD-5002,Safety Goggles (12-pk),Safety Equipment,65.0,3,195.0,Online Portal,Delivered
+ORD-20629,SC-CL1000563,2024-07-01,PRD-1006,Whiteboard Markers (12-pk),Office Supplies,15.99,3,47.97,Online Portal,Delivered
+ORD-20630,SC-CL1000563,2024-12-01,PRD-1006,Whiteboard Markers (12-pk),Office Supplies,15.99,1,15.99,Online Portal,Delivered - Late
+ORD-20631,SC-CL1000563,2024-12-01,PRD-3002,Disposable Cups (500-ct),Breakroom,29.5,2,59.0,Online Portal,Delivered
+ORD-20632,SC-CL1000626,2024-12-01,PRD-5003,Hard Hats (Case 10),Safety Equipment,120.0,1,120.0,Phone,Delivered
+ORD-20633,SC-CL1000626,2024-12-01,PRD-5007,Ear Plugs (Box 200),Safety Equipment,28.99,1,28.99,Phone,Delivered
+ORD-20634,SC-CL1000626,2024-12-01,PRD-4005,Monitor Stand (Adjustable),IT Peripherals,44.99,2,89.98,Phone,Delivered
+ORD-20635,SC-CL1000626,2024-08-01,PRD-5006,Fire Extinguisher (ABC),Safety Equipment,110.0,7,770.0,Phone,Delivered
+ORD-20636,SC-CL1000626,2024-09-01,PRD-2001,Industrial Floor Cleaner (5gal),Janitorial,67.99,4,271.96,Phone,Delivered
+ORD-20637,SC-CL1000736,2024-05-01,PRD-2003,Hand Sanitizer Bulk (4gal),Janitorial,78.5,7,549.5,Sales Rep,Partial Delivery
+ORD-20638,SC-CL1000736,2024-03-01,PRD-1006,Whiteboard Markers (12-pk),Office Supplies,15.99,3,47.97,Sales Rep,Partial Delivery
+ORD-20639,SC-CL1000736,2024-03-01,PRD-1001,Copy Paper (Case),Office Supplies,45.99,3,137.97,Sales Rep,Delivered
+ORD-20640,SC-CL1000736,2024-03-01,PRD-4004,Keyboard (Ergonomic),IT Peripherals,59.99,3,179.97,Sales Rep,Delivered
+ORD-20641,SC-CL1000736,2024-08-01,PRD-1006,Whiteboard Markers (12-pk),Office Supplies,15.99,1,15.99,Sales Rep,Delivered
+ORD-20642,SC-CL1000736,2024-12-01,PRD-1005,Desk Organizer Set,Office Supplies,34.99,8,279.92,Sales Rep,Delivered
+ORD-20643,SC-CL1000736,2024-03-01,PRD-1001,Copy Paper (Case),Office Supplies,45.99,3,137.97,Sales Rep,Delivered
+ORD-20644,SC-CL1000736,2024-03-01,PRD-5005,Nitrile Gloves (Case 1000),Safety Equipment,74.99,3,224.97,Sales Rep,Delivered
+ORD-20645,SC-CL1000736,2024-11-01,PRD-4003,Webcam HD 1080p,IT Peripherals,79.99,8,639.92,Sales Rep,Delivered
+ORD-20646,SC-CL1000736,2024-01-01,PRD-1007,Laminating Pouches (200-pk),Office Supplies,42.5,1,42.5,Sales Rep,Delivered
+ORD-20647,SC-CL1001058,2024-03-01,PRD-3004,Water Filters (6-pk),Breakroom,38.0,2,76.0,Sales Rep,Delivered
+ORD-20648,SC-CL1001058,2024-06-01,PRD-1002,Ballpoint Pens (Box 50),Office Supplies,18.5,2,37.0,Sales Rep,Delivered
+ORD-20649,SC-CL1001058,2024-06-01,PRD-5001,First Aid Kit (Industrial),Safety Equipment,89.99,2,179.98,Sales Rep,Delivered
+ORD-20650,SC-CL1001058,2024-06-01,PRD-4004,Keyboard (Ergonomic),IT Peripherals,59.99,2,119.98,Sales Rep,Delivered
+ORD-20651,SC-CL1001058,2024-04-01,PRD-5002,Safety Goggles (12-pk),Safety Equipment,65.0,4,260.0,Sales Rep,Delivered
+ORD-20652,SC-CL1001058,2024-11-01,PRD-2001,Industrial Floor Cleaner (5gal),Janitorial,67.99,2,135.98,Sales Rep,Delivered
+ORD-20653,SC-CL1001058,2024-11-01,PRD-2005,Disinfectant Wipes (Case 12),Janitorial,55.75,3,167.25,Sales Rep,Delivered
+ORD-20654,SC-CL1001058,2024-11-01,PRD-4002,USB-C Hub (7-port),IT Peripherals,64.99,3,194.97,Sales Rep,Partial Delivery
+ORD-20655,SC-CL1001058,2024-04-01,PRD-1005,Desk Organizer Set,Office Supplies,34.99,6,209.94,Sales Rep,Delivered
+ORD-20656,SC-CL1001058,2024-09-01,PRD-5005,Nitrile Gloves (Case 1000),Safety Equipment,74.99,2,149.98,Sales Rep,Delivered
+ORD-20657,SC-CL1001058,2024-09-01,PRD-1003,Printer Toner Cartridge,Office Supplies,89.99,2,179.98,Sales Rep,Delivered
+ORD-20658,SC-CL1001058,2024-01-01,PRD-2001,Industrial Floor Cleaner (5gal),Janitorial,67.99,2,135.98,Sales Rep,Delivered
+ORD-20659,SC-CL1001058,2024-01-01,PRD-5006,Fire Extinguisher (ABC),Safety Equipment,110.0,2,220.0,Sales Rep,Delivered
+ORD-20660,SC-CL1001058,2024-01-01,PRD-5001,First Aid Kit (Industrial),Safety Equipment,89.99,2,179.98,Sales Rep,Delivered
+ORD-20661,SC-CL1001058,2024-10-01,PRD-1001,Copy Paper (Case),Office Supplies,45.99,1,45.99,Sales Rep,Delivered - Late
+ORD-20662,SC-CL1001257,2024-08-01,PRD-3003,Snack Variety Box (48-ct),Breakroom,56.99,9,512.91,Online Portal,Delivered
+ORD-20663,SC-CL1001257,2024-02-01,PRD-1002,Ballpoint Pens (Box 50),Office Supplies,18.5,2,37.0,Online Portal,Delivered
+ORD-20664,SC-CL1001257,2024-02-01,PRD-3001,Coffee K-Cups (Box 80),Breakroom,42.99,2,85.98,Online Portal,Delivered
+ORD-20665,SC-CL1001257,2024-02-01,PRD-3001,Coffee K-Cups (Box 80),Breakroom,42.99,3,128.97,Online Portal,Delivered
+ORD-20666,SC-CL1001257,2024-05-01,PRD-5002,Safety Goggles (12-pk),Safety Equipment,65.0,1,65.0,Online Portal,Delivered
+ORD-20667,SC-CL1001257,2024-05-01,PRD-5005,Nitrile Gloves (Case 1000),Safety Equipment,74.99,1,74.99,Online Portal,Delivered
+ORD-20668,SC-CL1001257,2024-05-01,PRD-3004,Water Filters (6-pk),Breakroom,38.0,1,38.0,Online Portal,Delivered
+ORD-20669,SC-CL1001619,2024-05-01,PRD-3001,Coffee K-Cups (Box 80),Breakroom,42.99,1,42.99,Phone,Delivered
+ORD-20670,SC-CL1001619,2024-02-01,PRD-5001,First Aid Kit (Industrial),Safety Equipment,89.99,1,89.99,Phone,Delivered - Late
+ORD-20671,SC-CL1001619,2024-03-01,PRD-2005,Disinfectant Wipes (Case 12),Janitorial,55.75,2,111.5,Phone,Delivered
+ORD-20672,SC-CL1001619,2024-03-01,PRD-1001,Copy Paper (Case),Office Supplies,45.99,2,91.98,Phone,Partial Delivery
+ORD-20673,SC-CL1001619,2024-03-01,PRD-2004,Paper Towel Rolls (Case 30),Janitorial,48.99,2,97.98,Phone,Delivered
+ORD-20674,SC-CL1001619,2024-07-01,PRD-1006,Whiteboard Markers (12-pk),Office Supplies,15.99,1,15.99,Phone,Delivered
+ORD-20675,SC-CL1001619,2024-07-01,PRD-2002,Trash Bags (Case 200),Janitorial,52.0,2,104.0,Phone,Delivered
+ORD-20676,SC-CL1001619,2024-06-01,PRD-3003,Snack Variety Box (48-ct),Breakroom,56.99,9,512.91,Phone,Delivered
+ORD-20677,SC-CL1001619,2024-11-01,PRD-5006,Fire Extinguisher (ABC),Safety Equipment,110.0,2,220.0,Phone,Delivered
+ORD-20678,SC-CL1001619,2024-03-01,PRD-1007,Laminating Pouches (200-pk),Office Supplies,42.5,2,85.0,Phone,Delivered
+ORD-20679,SC-CL1001619,2024-08-01,PRD-1004,Manila Folders (Box 100),Office Supplies,24.75,1,24.75,Phone,Delivered
+ORD-20680,SC-CL1001619,2024-08-01,PRD-4005,Monitor Stand (Adjustable),IT Peripherals,44.99,2,89.98,Phone,Partial Delivery
+ORD-20681,SC-CL1001619,2024-10-01,PRD-2003,Hand Sanitizer Bulk (4gal),Janitorial,78.5,4,314.0,Phone,Delivered
+ORD-20682,SC-CL1001619,2024-10-01,PRD-3002,Disposable Cups (500-ct),Breakroom,29.5,5,147.5,Phone,Delivered
+ORD-20683,SC-CL1001690,2024-06-01,PRD-1007,Laminating Pouches (200-pk),Office Supplies,42.5,3,127.5,Phone,Delivered
+ORD-20684,SC-CL1001690,2024-10-01,PRD-2005,Disinfectant Wipes (Case 12),Janitorial,55.75,1,55.75,Phone,Delivered
+ORD-20685,SC-CL1001690,2024-10-01,PRD-5007,Ear Plugs (Box 200),Safety Equipment,28.99,1,28.99,Phone,Delivered
+ORD-20686,SC-CL1001690,2024-02-01,PRD-5002,Safety Goggles (12-pk),Safety Equipment,65.0,1,65.0,Phone,Delivered
+ORD-20687,SC-CL1001690,2024-03-01,PRD-1006,Whiteboard Markers (12-pk),Office Supplies,15.99,1,15.99,Phone,Delivered
+ORD-20688,SC-CL1001690,2024-09-01,PRD-4006,Surge Protector (8-outlet),IT Peripherals,32.5,1,32.5,Phone,Delivered
+ORD-20689,SC-CL1001690,2024-09-01,PRD-4001,Wireless Mouse,IT Peripherals,24.99,2,49.98,Phone,Delivered
+ORD-20690,SC-CL1001690,2024-01-01,PRD-3002,Disposable Cups (500-ct),Breakroom,29.5,1,29.5,Phone,Delivered
+ORD-20691,SC-CL1002608,2024-02-01,PRD-5006,Fire Extinguisher (ABC),Safety Equipment,110.0,1,110.0,Phone,Delivered
+ORD-20692,SC-CL1002608,2024-02-01,PRD-5004,Hi-Vis Vests (25-pk),Safety Equipment,95.5,1,95.5,Phone,Delivered
+ORD-20693,SC-CL1002608,2024-07-01,PRD-2003,Hand Sanitizer Bulk (4gal),Janitorial,78.5,2,157.0,Phone,Delivered
+ORD-20694,SC-CL1002608,2024-07-01,PRD-4004,Keyboard (Ergonomic),IT Peripherals,59.99,2,119.98,Phone,Delivered
+ORD-20695,SC-CL1002608,2024-07-01,PRD-5005,Nitrile Gloves (Case 1000),Safety Equipment,74.99,2,149.98,Phone,Delivered
+ORD-20696,SC-CL1002608,2024-10-01,PRD-5004,Hi-Vis Vests (25-pk),Safety Equipment,95.5,4,382.0,Phone,Delivered
+ORD-20697,SC-CL1002608,2024-10-01,PRD-3004,Water Filters (6-pk),Breakroom,38.0,4,152.0,Phone,Delivered
+ORD-20698,SC-CL1003105,2024-04-01,PRD-1004,Manila Folders (Box 100),Office Supplies,24.75,4,99.0,Online Portal,Delivered - Late
+ORD-20699,SC-CL1003105,2024-04-01,PRD-4002,USB-C Hub (7-port),IT Peripherals,64.99,4,259.96,Online Portal,Delivered
+ORD-20700,SC-CL1003105,2024-04-01,PRD-1003,Printer Toner Cartridge,Office Supplies,89.99,7,629.93,Online Portal,Delivered
+ORD-20701,SC-CL1003105,2024-05-01,PRD-4004,Keyboard (Ergonomic),IT Peripherals,59.99,1,59.99,Online Portal,Partial Delivery
+ORD-20702,SC-CL1003105,2024-05-01,PRD-1007,Laminating Pouches (200-pk),Office Supplies,42.5,1,42.5,Online Portal,Delivered
+ORD-20703,SC-CL1003105,2024-05-01,PRD-2003,Hand Sanitizer Bulk (4gal),Janitorial,78.5,2,157.0,Online Portal,Delivered
+ORD-20704,SC-CL1003105,2024-01-01,PRD-5007,Ear Plugs (Box 200),Safety Equipment,28.99,3,86.97,Online Portal,Delivered
+ORD-20705,SC-CL1003105,2024-03-01,PRD-4002,USB-C Hub (7-port),IT Peripherals,64.99,1,64.99,Online Portal,Delivered
+ORD-20706,SC-CL1003105,2024-03-01,PRD-3003,Snack Variety Box (48-ct),Breakroom,56.99,1,56.99,Online Portal,Delivered
+ORD-20707,SC-CL1003105,2024-05-01,PRD-5003,Hard Hats (Case 10),Safety Equipment,120.0,3,360.0,Online Portal,Delivered
+ORD-20708,SC-CL1003105,2024-05-01,PRD-1003,Printer Toner Cartridge,Office Supplies,89.99,4,359.96,Online Portal,Delivered
+ORD-20709,SC-CL1003105,2024-09-01,PRD-2001,Industrial Floor Cleaner (5gal),Janitorial,67.99,3,203.97,Online Portal,Delivered
+ORD-20710,SC-CL1003105,2024-08-01,PRD-3002,Disposable Cups (500-ct),Breakroom,29.5,3,88.5,Online Portal,Delivered
+ORD-20711,SC-CL1003105,2024-08-01,PRD-5004,Hi-Vis Vests (25-pk),Safety Equipment,95.5,3,286.5,Online Portal,Delivered
+ORD-20712,SC-CL1003433,2024-09-01,PRD-5005,Nitrile Gloves (Case 1000),Safety Equipment,74.99,1,74.99,Online Portal,Delivered
+ORD-20713,SC-CL1003433,2024-09-01,PRD-4003,Webcam HD 1080p,IT Peripherals,79.99,1,79.99,Online Portal,Delivered
+ORD-20714,SC-CL1003433,2024-09-01,PRD-3003,Snack Variety Box (48-ct),Breakroom,56.99,1,56.99,Online Portal,Partial Delivery
+ORD-20715,SC-CL1003433,2024-02-01,PRD-1006,Whiteboard Markers (12-pk),Office Supplies,15.99,4,63.96,Online Portal,Delivered
+ORD-20716,SC-CL1003433,2024-03-01,PRD-5003,Hard Hats (Case 10),Safety Equipment,120.0,1,120.0,Online Portal,Delivered - Late
+ORD-20717,SC-CL1003433,2024-03-01,PRD-2005,Disinfectant Wipes (Case 12),Janitorial,55.75,1,55.75,Online Portal,Delivered
+ORD-20718,SC-CL1003433,2024-06-01,PRD-5005,Nitrile Gloves (Case 1000),Safety Equipment,74.99,1,74.99,Online Portal,Delivered
+ORD-20719,SC-CL1003433,2024-06-01,PRD-3002,Disposable Cups (500-ct),Breakroom,29.5,2,59.0,Online Portal,Delivered - Late
+ORD-20720,SC-CL1003535,2024-04-01,PRD-1002,Ballpoint Pens (Box 50),Office Supplies,18.5,1,18.5,Phone,Delivered
+ORD-20721,SC-CL1003535,2024-04-01,PRD-5001,First Aid Kit (Industrial),Safety Equipment,89.99,1,89.99,Phone,Delivered
+ORD-20722,SC-CL1003535,2024-04-01,PRD-1006,Whiteboard Markers (12-pk),Office Supplies,15.99,1,15.99,Phone,Delivered
+ORD-20723,SC-CL1003535,2024-03-01,PRD-3002,Disposable Cups (500-ct),Breakroom,29.5,1,29.5,Phone,Delivered
+ORD-20724,SC-CL1003535,2024-03-01,PRD-1003,Printer Toner Cartridge,Office Supplies,89.99,1,89.99,Phone,Delivered
+ORD-20725,SC-CL1003535,2024-03-01,PRD-1001,Copy Paper (Case),Office Supplies,45.99,1,45.99,Phone,Partial Delivery
+ORD-20726,SC-CL1003535,2024-04-01,PRD-2001,Industrial Floor Cleaner (5gal),Janitorial,67.99,4,271.96,Phone,Delivered - Late
+ORD-20727,SC-CL1003535,2024-04-01,PRD-5006,Fire Extinguisher (ABC),Safety Equipment,110.0,5,550.0,Phone,Delivered
+ORD-20728,SC-CL1003592,2024-06-01,PRD-5007,Ear Plugs (Box 200),Safety Equipment,28.99,1,28.99,Sales Rep,Delivered
+ORD-20729,SC-CL1003592,2024-06-01,PRD-3004,Water Filters (6-pk),Breakroom,38.0,1,38.0,Sales Rep,Delivered
+ORD-20730,SC-CL1003592,2024-06-01,PRD-1006,Whiteboard Markers (12-pk),Office Supplies,15.99,1,15.99,Sales Rep,Delivered
+ORD-20731,SC-CL1003592,2024-08-01,PRD-5002,Safety Goggles (12-pk),Safety Equipment,65.0,1,65.0,Sales Rep,Delivered
+ORD-20732,SC-CL1003592,2024-02-01,PRD-2004,Paper Towel Rolls (Case 30),Janitorial,48.99,4,195.96,Sales Rep,Partial Delivery
+ORD-20733,SC-CL1003592,2024-03-01,PRD-1001,Copy Paper (Case),Office Supplies,45.99,2,91.98,Sales Rep,Delivered
+ORD-20734,SC-CL1003592,2024-03-01,PRD-4003,Webcam HD 1080p,IT Peripherals,79.99,2,159.98,Sales Rep,Delivered
+ORD-20735,SC-CL1003592,2024-03-01,PRD-3004,Water Filters (6-pk),Breakroom,38.0,3,114.0,Sales Rep,Delivered - Late
+ORD-20736,SC-CL1003592,2024-09-01,PRD-2002,Trash Bags (Case 200),Janitorial,52.0,4,208.0,Sales Rep,Delivered
+ORD-20737,SC-CL1003592,2024-04-01,PRD-2003,Hand Sanitizer Bulk (4gal),Janitorial,78.5,2,157.0,Sales Rep,Delivered
+ORD-20738,SC-CL1003592,2024-01-01,PRD-5002,Safety Goggles (12-pk),Safety Equipment,65.0,1,65.0,Sales Rep,Delivered
+ORD-20739,SC-CL1004024,2024-07-01,PRD-2001,Industrial Floor Cleaner (5gal),Janitorial,67.99,3,203.97,Sales Rep,Delivered
+ORD-20740,SC-CL1004024,2024-07-01,PRD-4001,Wireless Mouse,IT Peripherals,24.99,4,99.96,Sales Rep,Delivered - Late
+ORD-20741,SC-CL1004024,2024-05-01,PRD-2002,Trash Bags (Case 200),Janitorial,52.0,2,104.0,Sales Rep,Delivered
+ORD-20742,SC-CL1004024,2024-05-01,PRD-3003,Snack Variety Box (48-ct),Breakroom,56.99,3,170.97,Sales Rep,Delivered
+ORD-20743,SC-CL1004024,2024-06-01,PRD-5002,Safety Goggles (12-pk),Safety Equipment,65.0,4,260.0,Sales Rep,Delivered
+ORD-20744,SC-CL1004024,2024-06-01,PRD-1003,Printer Toner Cartridge,Office Supplies,89.99,4,359.96,Sales Rep,Delivered - Late
+ORD-20745,SC-CL1004533,2024-03-01,PRD-5005,Nitrile Gloves (Case 1000),Safety Equipment,74.99,1,74.99,Sales Rep,Delivered
+ORD-20746,SC-CL1004533,2024-11-01,PRD-2002,Trash Bags (Case 200),Janitorial,52.0,2,104.0,Sales Rep,Delivered
+ORD-20747,SC-CL1004533,2024-11-01,PRD-5006,Fire Extinguisher (ABC),Safety Equipment,110.0,2,220.0,Sales Rep,Delivered
+ORD-20748,SC-CL1004533,2024-02-01,PRD-4006,Surge Protector (8-outlet),IT Peripherals,32.5,6,195.0,Sales Rep,Delivered
+ORD-20749,SC-CL1004533,2024-05-01,PRD-3001,Coffee K-Cups (Box 80),Breakroom,42.99,3,128.97,Sales Rep,Delivered - Late
+ORD-20750,SC-CL1004533,2024-04-01,PRD-2005,Disinfectant Wipes (Case 12),Janitorial,55.75,9,501.75,Sales Rep,Delivered
+ORD-20751,SC-CL1004533,2024-06-01,PRD-1003,Printer Toner Cartridge,Office Supplies,89.99,3,269.97,Sales Rep,Delivered - Late
+ORD-20752,SC-CL1004533,2024-06-01,PRD-2005,Disinfectant Wipes (Case 12),Janitorial,55.75,3,167.25,Sales Rep,Delivered - Late
+ORD-20753,SC-CL1004533,2024-06-01,PRD-5002,Safety Goggles (12-pk),Safety Equipment,65.0,3,195.0,Sales Rep,Partial Delivery
+ORD-20754,SC-CL1004618,2024-08-01,PRD-1002,Ballpoint Pens (Box 50),Office Supplies,18.5,2,37.0,Online Portal,Delivered
+ORD-20755,SC-CL1004618,2024-08-01,PRD-1005,Desk Organizer Set,Office Supplies,34.99,2,69.98,Online Portal,Delivered
+ORD-20756,SC-CL1004618,2024-08-01,PRD-3004,Water Filters (6-pk),Breakroom,38.0,3,114.0,Online Portal,Delivered
+ORD-20757,SC-CL1004618,2024-01-01,PRD-1001,Copy Paper (Case),Office Supplies,45.99,2,91.98,Online Portal,Delivered - Late
+ORD-20758,SC-CL1004618,2024-02-01,PRD-2004,Paper Towel Rolls (Case 30),Janitorial,48.99,4,195.96,Online Portal,Delivered
+ORD-20759,SC-CL1004618,2024-02-01,PRD-5001,First Aid Kit (Industrial),Safety Equipment,89.99,5,449.95,Online Portal,Delivered
+ORD-20760,SC-CL1004618,2024-06-01,PRD-1001,Copy Paper (Case),Office Supplies,45.99,1,45.99,Online Portal,Delivered
+ORD-20761,SC-CL1004618,2024-07-01,PRD-2005,Disinfectant Wipes (Case 12),Janitorial,55.75,7,390.25,Online Portal,Delivered
+ORD-20762,SC-CL1004618,2024-01-01,PRD-1002,Ballpoint Pens (Box 50),Office Supplies,18.5,4,74.0,Online Portal,Delivered
+ORD-20763,SC-CL1004618,2024-01-01,PRD-5007,Ear Plugs (Box 200),Safety Equipment,28.99,4,115.96,Online Portal,Delivered
+ORD-20764,SC-CL1004618,2024-11-01,PRD-5001,First Aid Kit (Industrial),Safety Equipment,89.99,2,179.98,Online Portal,Delivered
+ORD-20765,SC-CL1004618,2024-10-01,PRD-2002,Trash Bags (Case 200),Janitorial,52.0,1,52.0,Online Portal,Delivered
+ORD-20766,SC-CL1004618,2024-10-01,PRD-4003,Webcam HD 1080p,IT Peripherals,79.99,1,79.99,Online Portal,Delivered - Late
+ORD-20767,SC-CL1004618,2024-06-01,PRD-1007,Laminating Pouches (200-pk),Office Supplies,42.5,5,212.5,Online Portal,Delivered
+ORD-20768,SC-CL1004878,2024-05-01,PRD-3004,Water Filters (6-pk),Breakroom,38.0,1,38.0,Sales Rep,Delivered
+ORD-20769,SC-CL1004878,2024-05-01,PRD-4006,Surge Protector (8-outlet),IT Peripherals,32.5,2,65.0,Sales Rep,Delivered
+ORD-20770,SC-CL1004878,2024-11-01,PRD-5005,Nitrile Gloves (Case 1000),Safety Equipment,74.99,2,149.98,Sales Rep,Delivered
+ORD-20771,SC-CL1004878,2024-02-01,PRD-5001,First Aid Kit (Industrial),Safety Equipment,89.99,2,179.98,Sales Rep,Delivered
+ORD-20772,SC-CL1004878,2024-02-01,PRD-4002,USB-C Hub (7-port),IT Peripherals,64.99,2,129.98,Sales Rep,Delivered
+ORD-20773,SC-CL1004878,2024-12-01,PRD-5002,Safety Goggles (12-pk),Safety Equipment,65.0,9,585.0,Sales Rep,Delivered
+ORD-20774,SC-CL1004878,2024-03-01,PRD-3002,Disposable Cups (500-ct),Breakroom,29.5,1,29.5,Sales Rep,Delivered
+ORD-20775,SC-CL1004878,2024-03-01,PRD-4003,Webcam HD 1080p,IT Peripherals,79.99,2,159.98,Sales Rep,Delivered
+ORD-20776,SC-CL1004878,2024-06-01,PRD-4004,Keyboard (Ergonomic),IT Peripherals,59.99,9,539.91,Sales Rep,Delivered
+ORD-20777,SC-CL1004878,2024-02-01,PRD-4001,Wireless Mouse,IT Peripherals,24.99,1,24.99,Sales Rep,Delivered - Late
+ORD-20778,SC-CL1004878,2024-10-01,PRD-2004,Paper Towel Rolls (Case 30),Janitorial,48.99,1,48.99,Sales Rep,Delivered
+ORD-20779,SC-CL1004994,2024-05-01,PRD-5003,Hard Hats (Case 10),Safety Equipment,120.0,2,240.0,Online Portal,Delivered
+ORD-20780,SC-CL1004994,2024-05-01,PRD-4006,Surge Protector (8-outlet),IT Peripherals,32.5,2,65.0,Online Portal,Partial Delivery
+ORD-20781,SC-CL1004994,2024-05-01,PRD-5004,Hi-Vis Vests (25-pk),Safety Equipment,95.5,2,191.0,Online Portal,Delivered
+ORD-20782,SC-CL1004994,2024-10-01,PRD-3004,Water Filters (6-pk),Breakroom,38.0,3,114.0,Online Portal,Delivered
+ORD-20783,SC-CL1004994,2024-10-01,PRD-4003,Webcam HD 1080p,IT Peripherals,79.99,4,319.96,Online Portal,Delivered
+ORD-20784,SC-CL1004994,2024-07-01,PRD-2003,Hand Sanitizer Bulk (4gal),Janitorial,78.5,8,628.0,Online Portal,Delivered
+ORD-20785,SC-CL1004994,2024-02-01,PRD-4001,Wireless Mouse,IT Peripherals,24.99,2,49.98,Online Portal,Partial Delivery
+ORD-20786,SC-CL1004994,2024-02-01,PRD-5006,Fire Extinguisher (ABC),Safety Equipment,110.0,3,330.0,Online Portal,Delivered - Late
+ORD-20787,SC-CL1004994,2024-02-01,PRD-5003,Hard Hats (Case 10),Safety Equipment,120.0,3,360.0,Online Portal,Delivered
+ORD-20788,SC-CL1004994,2024-01-01,PRD-1001,Copy Paper (Case),Office Supplies,45.99,4,183.96,Online Portal,Delivered
+ORD-20789,SC-CL1004994,2024-01-01,PRD-5004,Hi-Vis Vests (25-pk),Safety Equipment,95.5,4,382.0,Online Portal,Delivered
+ORD-20790,SC-CL1004994,2024-09-01,PRD-5006,Fire Extinguisher (ABC),Safety Equipment,110.0,4,440.0,Online Portal,Delivered
+ORD-20791,SC-CL1004994,2024-08-01,PRD-1005,Desk Organizer Set,Office Supplies,34.99,2,69.98,Online Portal,Delivered
+ORD-20792,SC-CL1004994,2024-03-01,PRD-3003,Snack Variety Box (48-ct),Breakroom,56.99,1,56.99,Online Portal,Delivered
+ORD-20793,SC-CL1004994,2024-03-01,PRD-2002,Trash Bags (Case 200),Janitorial,52.0,2,104.0,Online Portal,Delivered - Late
+ORD-20794,SC-CL1004994,2024-03-01,PRD-3002,Disposable Cups (500-ct),Breakroom,29.5,2,59.0,Online Portal,Delivered
+ORD-20795,SC-CL1005808,2024-10-01,PRD-5006,Fire Extinguisher (ABC),Safety Equipment,110.0,2,220.0,Sales Rep,Delivered
+ORD-20796,SC-CL1005808,2024-10-01,PRD-4006,Surge Protector (8-outlet),IT Peripherals,32.5,2,65.0,Sales Rep,Delivered
+ORD-20797,SC-CL1005808,2024-10-01,PRD-1001,Copy Paper (Case),Office Supplies,45.99,2,91.98,Sales Rep,Delivered
+ORD-20798,SC-CL1005808,2024-08-01,PRD-1007,Laminating Pouches (200-pk),Office Supplies,42.5,1,42.5,Sales Rep,Delivered
+ORD-20799,SC-CL1005808,2024-01-01,PRD-5003,Hard Hats (Case 10),Safety Equipment,120.0,9,1080.0,Sales Rep,Delivered
+ORD-20800,SC-CL1005931,2024-08-01,PRD-5003,Hard Hats (Case 10),Safety Equipment,120.0,1,120.0,Online Portal,Delivered
+ORD-20801,SC-CL1005931,2024-08-01,PRD-4003,Webcam HD 1080p,IT Peripherals,79.99,2,159.98,Online Portal,Delivered
+ORD-20802,SC-CL1005931,2024-10-01,PRD-1007,Laminating Pouches (200-pk),Office Supplies,42.5,4,170.0,Online Portal,Partial Delivery
+ORD-20803,SC-CL1005931,2024-10-01,PRD-4003,Webcam HD 1080p,IT Peripherals,79.99,5,399.95,Online Portal,Delivered
+ORD-20804,SC-CL1005931,2024-06-01,PRD-5005,Nitrile Gloves (Case 1000),Safety Equipment,74.99,1,74.99,Online Portal,Partial Delivery
+ORD-20805,SC-CL1005931,2024-06-01,PRD-1003,Printer Toner Cartridge,Office Supplies,89.99,1,89.99,Online Portal,Partial Delivery
+ORD-20806,SC-CL1005931,2024-06-01,PRD-5005,Nitrile Gloves (Case 1000),Safety Equipment,74.99,1,74.99,Online Portal,Delivered - Late
+ORD-20807,SC-CL1005931,2024-03-01,PRD-3004,Water Filters (6-pk),Breakroom,38.0,4,152.0,Online Portal,Delivered
+ORD-20808,SC-CL1005931,2024-02-01,PRD-3002,Disposable Cups (500-ct),Breakroom,29.5,1,29.5,Online Portal,Delivered
+ORD-20809,SC-CL1005931,2024-11-01,PRD-5003,Hard Hats (Case 10),Safety Equipment,120.0,2,240.0,Online Portal,Delivered
+ORD-20810,SC-CL1005931,2024-12-01,PRD-1003,Printer Toner Cartridge,Office Supplies,89.99,4,359.96,Online Portal,Delivered
+ORD-20811,SC-CL1005931,2024-12-01,PRD-5002,Safety Goggles (12-pk),Safety Equipment,65.0,4,260.0,Online Portal,Delivered
+ORD-20812,SC-CL1005931,2024-04-01,PRD-5005,Nitrile Gloves (Case 1000),Safety Equipment,74.99,1,74.99,Online Portal,Delivered
+ORD-20813,SC-CL1005931,2024-04-01,PRD-4004,Keyboard (Ergonomic),IT Peripherals,59.99,1,59.99,Online Portal,Delivered
+ORD-20814,SC-CL1006515,2024-03-01,PRD-3001,Coffee K-Cups (Box 80),Breakroom,42.99,2,85.98,Sales Rep,Partial Delivery
+ORD-20815,SC-CL1006515,2024-10-01,PRD-1006,Whiteboard Markers (12-pk),Office Supplies,15.99,1,15.99,Sales Rep,Delivered
+ORD-20816,SC-CL1006515,2024-10-01,PRD-1007,Laminating Pouches (200-pk),Office Supplies,42.5,2,85.0,Sales Rep,Partial Delivery
+ORD-20817,SC-CL1006515,2024-04-01,PRD-4006,Surge Protector (8-outlet),IT Peripherals,32.5,1,32.5,Sales Rep,Delivered
+ORD-20818,SC-CL1006515,2024-04-01,PRD-5007,Ear Plugs (Box 200),Safety Equipment,28.99,1,28.99,Sales Rep,Delivered
+ORD-20819,SC-CL1006515,2024-04-01,PRD-4006,Surge Protector (8-outlet),IT Peripherals,32.5,2,65.0,Sales Rep,Delivered
+ORD-20820,SC-CL1006515,2024-06-01,PRD-2003,Hand Sanitizer Bulk (4gal),Janitorial,78.5,1,78.5,Sales Rep,Partial Delivery
+ORD-20821,SC-CL1006515,2024-02-01,PRD-1001,Copy Paper (Case),Office Supplies,45.99,2,91.98,Sales Rep,Delivered
+ORD-20822,SC-CL1006515,2024-02-01,PRD-2003,Hand Sanitizer Bulk (4gal),Janitorial,78.5,2,157.0,Sales Rep,Delivered
+ORD-20823,SC-CL1006515,2024-02-01,PRD-5003,Hard Hats (Case 10),Safety Equipment,120.0,3,360.0,Sales Rep,Partial Delivery
+ORD-20824,SC-CL1006515,2024-08-01,PRD-3003,Snack Variety Box (48-ct),Breakroom,56.99,1,56.99,Sales Rep,Delivered
+ORD-20825,SC-CL1006515,2024-01-01,PRD-4004,Keyboard (Ergonomic),IT Peripherals,59.99,2,119.98,Sales Rep,Delivered
+ORD-20826,SC-CL1006515,2024-01-01,PRD-1003,Printer Toner Cartridge,Office Supplies,89.99,2,179.98,Sales Rep,Partial Delivery
+ORD-20827,SC-CL1006515,2024-02-01,PRD-5005,Nitrile Gloves (Case 1000),Safety Equipment,74.99,1,74.99,Sales Rep,Delivered - Late
+ORD-20828,SC-CL1006571,2024-01-01,PRD-1007,Laminating Pouches (200-pk),Office Supplies,42.5,1,42.5,Sales Rep,Delivered
+ORD-20829,SC-CL1006571,2024-01-01,PRD-2005,Disinfectant Wipes (Case 12),Janitorial,55.75,2,111.5,Sales Rep,Delivered
+ORD-20830,SC-CL1006571,2024-03-01,PRD-4001,Wireless Mouse,IT Peripherals,24.99,1,24.99,Sales Rep,Delivered
+ORD-20831,SC-CL1006571,2024-03-01,PRD-2002,Trash Bags (Case 200),Janitorial,52.0,2,104.0,Sales Rep,Delivered
+ORD-20832,SC-CL1006571,2024-03-01,PRD-4002,USB-C Hub (7-port),IT Peripherals,64.99,2,129.98,Sales Rep,Delivered - Late
+ORD-20833,SC-CL1006571,2024-01-01,PRD-5003,Hard Hats (Case 10),Safety Equipment,120.0,2,240.0,Sales Rep,Delivered
+ORD-20834,SC-CL1006571,2024-01-01,PRD-4006,Surge Protector (8-outlet),IT Peripherals,32.5,2,65.0,Sales Rep,Delivered
+ORD-20835,SC-CL1006571,2024-01-01,PRD-5004,Hi-Vis Vests (25-pk),Safety Equipment,95.5,2,191.0,Sales Rep,Delivered
+ORD-20836,SC-CL1006571,2024-02-01,PRD-5004,Hi-Vis Vests (25-pk),Safety Equipment,95.5,1,95.5,Sales Rep,Delivered
+ORD-20837,SC-CL1006617,2024-03-01,PRD-5002,Safety Goggles (12-pk),Safety Equipment,65.0,2,130.0,Online Portal,Delivered - Late
+ORD-20838,SC-CL1006617,2024-03-01,PRD-1004,Manila Folders (Box 100),Office Supplies,24.75,2,49.5,Online Portal,Delivered
+ORD-20839,SC-CL1006617,2024-04-01,PRD-4001,Wireless Mouse,IT Peripherals,24.99,4,99.96,Online Portal,Delivered
+ORD-20840,SC-CL1006617,2024-04-01,PRD-3001,Coffee K-Cups (Box 80),Breakroom,42.99,4,171.96,Online Portal,Delivered
+ORD-20841,SC-CL1006617,2024-08-01,PRD-2002,Trash Bags (Case 200),Janitorial,52.0,2,104.0,Online Portal,Delivered
+ORD-20842,SC-CL1006617,2024-08-01,PRD-4006,Surge Protector (8-outlet),IT Peripherals,32.5,2,65.0,Online Portal,Delivered
+ORD-20843,SC-CL1006617,2024-08-01,PRD-2004,Paper Towel Rolls (Case 30),Janitorial,48.99,3,146.97,Online Portal,Delivered - Late
+ORD-20844,SC-CL1006617,2024-05-01,PRD-1004,Manila Folders (Box 100),Office Supplies,24.75,2,49.5,Online Portal,Delivered
+ORD-20845,SC-CL1006617,2024-03-01,PRD-5006,Fire Extinguisher (ABC),Safety Equipment,110.0,2,220.0,Online Portal,Delivered
+ORD-20846,SC-CL1006617,2024-03-01,PRD-5007,Ear Plugs (Box 200),Safety Equipment,28.99,3,86.97,Online Portal,Partial Delivery
+ORD-20847,SC-CL1006617,2024-03-01,PRD-5002,Safety Goggles (12-pk),Safety Equipment,65.0,3,195.0,Online Portal,Delivered
+ORD-20848,SC-CL1006617,2024-06-01,PRD-4001,Wireless Mouse,IT Peripherals,24.99,1,24.99,Online Portal,Delivered
+ORD-20849,SC-CL1006617,2024-06-01,PRD-2004,Paper Towel Rolls (Case 30),Janitorial,48.99,1,48.99,Online Portal,Delivered
+ORD-20850,SC-CL1006617,2024-06-01,PRD-1007,Laminating Pouches (200-pk),Office Supplies,42.5,1,42.5,Online Portal,Delivered
+ORD-20851,SC-CL1006617,2024-01-01,PRD-1004,Manila Folders (Box 100),Office Supplies,24.75,2,49.5,Online Portal,Delivered
+ORD-20852,SC-CL1007013,2024-04-01,PRD-4004,Keyboard (Ergonomic),IT Peripherals,59.99,9,539.91,Sales Rep,Delivered
+ORD-20853,SC-CL1007013,2024-04-01,PRD-4005,Monitor Stand (Adjustable),IT Peripherals,44.99,2,89.98,Sales Rep,Delivered
+ORD-20854,SC-CL1007013,2024-04-01,PRD-1002,Ballpoint Pens (Box 50),Office Supplies,18.5,2,37.0,Sales Rep,Delivered
+ORD-20855,SC-CL1007013,2024-08-01,PRD-1007,Laminating Pouches (200-pk),Office Supplies,42.5,2,85.0,Sales Rep,Delivered
+ORD-20856,SC-CL1007013,2024-12-01,PRD-4005,Monitor Stand (Adjustable),IT Peripherals,44.99,2,89.98,Sales Rep,Delivered - Late
+ORD-20857,SC-CL1007013,2024-12-01,PRD-1002,Ballpoint Pens (Box 50),Office Supplies,18.5,3,55.5,Sales Rep,Delivered - Late
+ORD-20858,SC-CL1007013,2024-12-01,PRD-4005,Monitor Stand (Adjustable),IT Peripherals,44.99,3,134.97,Sales Rep,Delivered
+ORD-20859,SC-CL1007050,2024-03-01,PRD-1006,Whiteboard Markers (12-pk),Office Supplies,15.99,4,63.96,Sales Rep,Delivered
+ORD-20860,SC-CL1007050,2024-03-01,PRD-1005,Desk Organizer Set,Office Supplies,34.99,4,139.96,Sales Rep,Delivered - Late
+ORD-20861,SC-CL1007050,2024-01-01,PRD-4004,Keyboard (Ergonomic),IT Peripherals,59.99,7,419.93,Sales Rep,Delivered
+ORD-20862,SC-CL1007050,2024-04-01,PRD-1006,Whiteboard Markers (12-pk),Office Supplies,15.99,2,31.98,Sales Rep,Delivered
+ORD-20863,SC-CL1007050,2024-04-01,PRD-5005,Nitrile Gloves (Case 1000),Safety Equipment,74.99,3,224.97,Sales Rep,Delivered
+ORD-20864,SC-CL1007050,2024-04-01,PRD-5005,Nitrile Gloves (Case 1000),Safety Equipment,74.99,3,224.97,Sales Rep,Delivered - Late
+ORD-20865,SC-CL1007501,2024-02-01,PRD-5003,Hard Hats (Case 10),Safety Equipment,120.0,3,360.0,Sales Rep,Delivered
+ORD-20866,SC-CL1007501,2024-02-01,PRD-4006,Surge Protector (8-outlet),IT Peripherals,32.5,3,97.5,Sales Rep,Delivered
+ORD-20867,SC-CL1007501,2024-05-01,PRD-1005,Desk Organizer Set,Office Supplies,34.99,2,69.98,Sales Rep,Delivered - Late
+ORD-20868,SC-CL1007501,2024-05-01,PRD-4001,Wireless Mouse,IT Peripherals,24.99,2,49.98,Sales Rep,Partial Delivery
+ORD-20869,SC-CL1007501,2024-07-01,PRD-4003,Webcam HD 1080p,IT Peripherals,79.99,1,79.99,Sales Rep,Delivered
+ORD-20870,SC-CL1007501,2024-04-01,PRD-4005,Monitor Stand (Adjustable),IT Peripherals,44.99,1,44.99,Sales Rep,Delivered
+ORD-20871,SC-CL1007501,2024-09-01,PRD-1003,Printer Toner Cartridge,Office Supplies,89.99,6,539.94,Sales Rep,Delivered
+ORD-20872,SC-CL1007501,2024-03-01,PRD-1001,Copy Paper (Case),Office Supplies,45.99,1,45.99,Sales Rep,Delivered
+ORD-20873,SC-CL1007501,2024-03-01,PRD-4003,Webcam HD 1080p,IT Peripherals,79.99,1,79.99,Sales Rep,Delivered
+ORD-20874,SC-CL1007501,2024-03-01,PRD-5002,Safety Goggles (12-pk),Safety Equipment,65.0,2,130.0,Sales Rep,Partial Delivery
+ORD-20875,SC-CL1007501,2024-08-01,PRD-5006,Fire Extinguisher (ABC),Safety Equipment,110.0,1,110.0,Sales Rep,Delivered
+ORD-20876,SC-CL1007501,2024-08-01,PRD-1006,Whiteboard Markers (12-pk),Office Supplies,15.99,2,31.98,Sales Rep,Delivered
+ORD-20877,SC-CL1007785,2024-02-01,PRD-3001,Coffee K-Cups (Box 80),Breakroom,42.99,1,42.99,Phone,Delivered
+ORD-20878,SC-CL1007785,2024-03-01,PRD-4002,USB-C Hub (7-port),IT Peripherals,64.99,2,129.98,Phone,Delivered
+ORD-20879,SC-CL1007785,2024-09-01,PRD-1005,Desk Organizer Set,Office Supplies,34.99,2,69.98,Phone,Delivered
+ORD-20880,SC-CL1007785,2024-09-01,PRD-2001,Industrial Floor Cleaner (5gal),Janitorial,67.99,3,203.97,Phone,Partial Delivery
+ORD-20881,SC-CL1007785,2024-09-01,PRD-1004,Manila Folders (Box 100),Office Supplies,24.75,3,74.25,Phone,Delivered
+ORD-20882,SC-CL1007972,2024-05-01,PRD-4005,Monitor Stand (Adjustable),IT Peripherals,44.99,9,404.91,Online Portal,Delivered
+ORD-20883,SC-CL1007972,2024-10-01,PRD-1007,Laminating Pouches (200-pk),Office Supplies,42.5,4,170.0,Online Portal,Delivered
+ORD-20884,SC-CL1007972,2024-10-01,PRD-2002,Trash Bags (Case 200),Janitorial,52.0,5,260.0,Online Portal,Delivered
+ORD-20885,SC-CL1007972,2024-07-01,PRD-2004,Paper Towel Rolls (Case 30),Janitorial,48.99,8,391.92,Online Portal,Partial Delivery
+ORD-20886,SC-CL1007972,2024-01-01,PRD-4005,Monitor Stand (Adjustable),IT Peripherals,44.99,1,44.99,Online Portal,Delivered
+ORD-20887,SC-CL1007972,2024-01-01,PRD-4005,Monitor Stand (Adjustable),IT Peripherals,44.99,2,89.98,Online Portal,Delivered
+ORD-20888,SC-CL1007972,2024-02-01,PRD-4001,Wireless Mouse,IT Peripherals,24.99,1,24.99,Online Portal,Delivered
+ORD-20889,SC-CL1008824,2024-02-01,PRD-1003,Printer Toner Cartridge,Office Supplies,89.99,1,89.99,Sales Rep,Delivered
+ORD-20890,SC-CL1008824,2024-12-01,PRD-5002,Safety Goggles (12-pk),Safety Equipment,65.0,7,455.0,Sales Rep,Delivered
+ORD-20891,SC-CL1008824,2024-04-01,PRD-4006,Surge Protector (8-outlet),IT Peripherals,32.5,2,65.0,Sales Rep,Delivered
+ORD-20892,SC-CL1008824,2024-04-01,PRD-2003,Hand Sanitizer Bulk (4gal),Janitorial,78.5,2,157.0,Sales Rep,Delivered
+ORD-20893,SC-CL1008824,2024-04-01,PRD-4006,Surge Protector (8-outlet),IT Peripherals,32.5,2,65.0,Sales Rep,Delivered
+ORD-20894,SC-CL1008824,2024-11-01,PRD-3002,Disposable Cups (500-ct),Breakroom,29.5,5,147.5,Sales Rep,Partial Delivery
+ORD-20895,SC-CL1008824,2024-06-01,PRD-4003,Webcam HD 1080p,IT Peripherals,79.99,1,79.99,Sales Rep,Delivered
+ORD-20896,SC-CL1008824,2024-04-01,PRD-2001,Industrial Floor Cleaner (5gal),Janitorial,67.99,6,407.94,Sales Rep,Delivered
+ORD-20897,SC-CL1008824,2024-01-01,PRD-2001,Industrial Floor Cleaner (5gal),Janitorial,67.99,2,135.98,Sales Rep,Delivered
+ORD-20898,SC-CL1008824,2024-01-01,PRD-1006,Whiteboard Markers (12-pk),Office Supplies,15.99,3,47.97,Sales Rep,Delivered - Late
+ORD-20899,SC-CL1008824,2024-03-01,PRD-4003,Webcam HD 1080p,IT Peripherals,79.99,1,79.99,Sales Rep,Delivered
+ORD-20900,SC-CL1008824,2024-10-01,PRD-5005,Nitrile Gloves (Case 1000),Safety Equipment,74.99,2,149.98,Sales Rep,Delivered
+ORD-20901,SC-CL1008824,2024-10-01,PRD-2001,Industrial Floor Cleaner (5gal),Janitorial,67.99,2,135.98,Sales Rep,Partial Delivery
+ORD-20902,SC-CL1008922,2024-07-01,PRD-4005,Monitor Stand (Adjustable),IT Peripherals,44.99,4,179.96,Sales Rep,Delivered
+ORD-20903,SC-CL1008922,2024-07-01,PRD-1001,Copy Paper (Case),Office Supplies,45.99,4,183.96,Sales Rep,Delivered
+ORD-20904,SC-CL1008922,2024-06-01,PRD-2001,Industrial Floor Cleaner (5gal),Janitorial,67.99,4,271.96,Sales Rep,Delivered
+ORD-20905,SC-CL1008922,2024-06-01,PRD-2004,Paper Towel Rolls (Case 30),Janitorial,48.99,4,195.96,Sales Rep,Delivered
+ORD-20906,SC-CL1008922,2024-01-01,PRD-2003,Hand Sanitizer Bulk (4gal),Janitorial,78.5,3,235.5,Sales Rep,Delivered
+ORD-20907,SC-CL1008922,2024-01-01,PRD-2005,Disinfectant Wipes (Case 12),Janitorial,55.75,3,167.25,Sales Rep,Delivered
+ORD-20908,SC-CL1008922,2024-01-01,PRD-2001,Industrial Floor Cleaner (5gal),Janitorial,67.99,3,203.97,Sales Rep,Delivered
+ORD-20909,SC-CL1008922,2024-04-01,PRD-4001,Wireless Mouse,IT Peripherals,24.99,4,99.96,Sales Rep,Delivered
+ORD-20910,SC-CL1008922,2024-04-01,PRD-5001,First Aid Kit (Industrial),Safety Equipment,89.99,4,359.96,Sales Rep,Delivered - Late
+ORD-20911,SC-CL1008922,2024-09-01,PRD-5004,Hi-Vis Vests (25-pk),Safety Equipment,95.5,2,191.0,Sales Rep,Delivered
+ORD-20912,SC-CL1008922,2024-09-01,PRD-5003,Hard Hats (Case 10),Safety Equipment,120.0,2,240.0,Sales Rep,Delivered
+ORD-20913,SC-CL1008922,2024-06-01,PRD-1001,Copy Paper (Case),Office Supplies,45.99,1,45.99,Sales Rep,Delivered
+ORD-20914,SC-CL1008922,2024-06-01,PRD-5006,Fire Extinguisher (ABC),Safety Equipment,110.0,2,220.0,Sales Rep,Delivered
+ORD-20915,SC-CL1008922,2024-06-01,PRD-5005,Nitrile Gloves (Case 1000),Safety Equipment,74.99,2,149.98,Sales Rep,Delivered
+ORD-20916,SC-CL1008922,2024-05-01,PRD-4002,USB-C Hub (7-port),IT Peripherals,64.99,2,129.98,Sales Rep,Delivered
+ORD-20917,SC-CL1008922,2024-05-01,PRD-1004,Manila Folders (Box 100),Office Supplies,24.75,3,74.25,Sales Rep,Delivered
+ORD-20918,SC-CL1008922,2024-05-01,PRD-5006,Fire Extinguisher (ABC),Safety Equipment,110.0,3,330.0,Sales Rep,Partial Delivery
+ORD-20919,SC-CL1009153,2024-04-01,PRD-3004,Water Filters (6-pk),Breakroom,38.0,3,114.0,Phone,Delivered
+ORD-20920,SC-CL1009153,2024-04-01,PRD-4001,Wireless Mouse,IT Peripherals,24.99,3,74.97,Phone,Delivered
+ORD-20921,SC-CL1009153,2024-07-01,PRD-5001,First Aid Kit (Industrial),Safety Equipment,89.99,4,359.96,Phone,Delivered
+ORD-20922,SC-CL1009153,2024-07-01,PRD-3002,Disposable Cups (500-ct),Breakroom,29.5,4,118.0,Phone,Delivered
+ORD-20923,SC-CL1009153,2024-02-01,PRD-1005,Desk Organizer Set,Office Supplies,34.99,9,314.91,Phone,Delivered
+ORD-20924,SC-CL1009153,2024-02-01,PRD-1002,Ballpoint Pens (Box 50),Office Supplies,18.5,2,37.0,Phone,Delivered
+ORD-20925,SC-CL1009153,2024-02-01,PRD-3001,Coffee K-Cups (Box 80),Breakroom,42.99,2,85.98,Phone,Delivered
+ORD-20926,SC-CL1009153,2024-05-01,PRD-5003,Hard Hats (Case 10),Safety Equipment,120.0,3,360.0,Phone,Partial Delivery
+ORD-20927,SC-CL1009153,2024-05-01,PRD-4001,Wireless Mouse,IT Peripherals,24.99,3,74.97,Phone,Delivered
+ORD-20928,SC-CL1009153,2024-05-01,PRD-2003,Hand Sanitizer Bulk (4gal),Janitorial,78.5,3,235.5,Phone,Partial Delivery
+ORD-20929,SC-CL1009153,2024-01-01,PRD-1005,Desk Organizer Set,Office Supplies,34.99,4,139.96,Phone,Delivered
+ORD-20930,SC-CL1009153,2024-11-01,PRD-2003,Hand Sanitizer Bulk (4gal),Janitorial,78.5,2,157.0,Phone,Partial Delivery
+ORD-20931,SC-CL1009153,2024-11-01,PRD-5005,Nitrile Gloves (Case 1000),Safety Equipment,74.99,2,149.98,Phone,Delivered
+ORD-20932,SC-CL1009153,2024-11-01,PRD-5006,Fire Extinguisher (ABC),Safety Equipment,110.0,2,220.0,Phone,Delivered
+ORD-20933,SC-CL1009153,2024-04-01,PRD-5002,Safety Goggles (12-pk),Safety Equipment,65.0,2,130.0,Phone,Delivered
+ORD-20934,SC-CL1009153,2024-01-01,PRD-1006,Whiteboard Markers (12-pk),Office Supplies,15.99,1,15.99,Phone,Partial Delivery
+ORD-20935,SC-CL1009276,2024-03-01,PRD-1006,Whiteboard Markers (12-pk),Office Supplies,15.99,1,15.99,Phone,Delivered
+ORD-20936,SC-CL1009276,2024-09-01,PRD-4003,Webcam HD 1080p,IT Peripherals,79.99,3,239.97,Phone,Partial Delivery
+ORD-20937,SC-CL1009276,2024-09-01,PRD-1005,Desk Organizer Set,Office Supplies,34.99,4,139.96,Phone,Delivered
+ORD-20938,SC-CL1009276,2024-01-01,PRD-3002,Disposable Cups (500-ct),Breakroom,29.5,4,118.0,Phone,Delivered
+ORD-20939,SC-CL1009276,2024-01-01,PRD-1003,Printer Toner Cartridge,Office Supplies,89.99,4,359.96,Phone,Delivered
+ORD-20940,SC-CL1009276,2024-10-01,PRD-1006,Whiteboard Markers (12-pk),Office Supplies,15.99,1,15.99,Phone,Delivered
+ORD-20941,SC-CL1009276,2024-04-01,PRD-3001,Coffee K-Cups (Box 80),Breakroom,42.99,4,171.96,Phone,Partial Delivery
+ORD-20942,SC-CL1009276,2024-04-01,PRD-4003,Webcam HD 1080p,IT Peripherals,79.99,4,319.96,Phone,Partial Delivery
+ORD-20943,SC-CL1009283,2024-10-01,PRD-4003,Webcam HD 1080p,IT Peripherals,79.99,2,159.98,Sales Rep,Partial Delivery
+ORD-20944,SC-CL1009283,2024-08-01,PRD-4002,USB-C Hub (7-port),IT Peripherals,64.99,2,129.98,Sales Rep,Delivered
+ORD-20945,SC-CL1009283,2024-08-01,PRD-1007,Laminating Pouches (200-pk),Office Supplies,42.5,2,85.0,Sales Rep,Delivered
+ORD-20946,SC-CL1009283,2024-08-01,PRD-5003,Hard Hats (Case 10),Safety Equipment,120.0,3,360.0,Sales Rep,Delivered - Late
+ORD-20947,SC-CL1009283,2024-05-01,PRD-5006,Fire Extinguisher (ABC),Safety Equipment,110.0,1,110.0,Sales Rep,Delivered
+ORD-20948,SC-CL1009283,2024-05-01,PRD-4002,USB-C Hub (7-port),IT Peripherals,64.99,1,64.99,Sales Rep,Delivered - Late
+ORD-20949,SC-CL1009283,2024-09-01,PRD-5001,First Aid Kit (Industrial),Safety Equipment,89.99,4,359.96,Sales Rep,Delivered
+ORD-20950,SC-CL1009283,2024-09-01,PRD-3003,Snack Variety Box (48-ct),Breakroom,56.99,4,227.96,Sales Rep,Partial Delivery
+ORD-20951,SC-CL1009283,2024-11-01,PRD-2005,Disinfectant Wipes (Case 12),Janitorial,55.75,7,390.25,Sales Rep,Delivered
+ORD-20952,SC-CL1009589,2024-04-01,PRD-2003,Hand Sanitizer Bulk (4gal),Janitorial,78.5,7,549.5,Phone,Delivered
+ORD-20953,SC-CL1009589,2024-10-01,PRD-2002,Trash Bags (Case 200),Janitorial,52.0,1,52.0,Phone,Delivered - Late
+ORD-20954,SC-CL1009589,2024-01-01,PRD-1002,Ballpoint Pens (Box 50),Office Supplies,18.5,3,55.5,Phone,Delivered - Late
+ORD-20955,SC-CL1009589,2024-04-01,PRD-5007,Ear Plugs (Box 200),Safety Equipment,28.99,1,28.99,Phone,Partial Delivery
+ORD-20956,SC-CL1009589,2024-04-01,PRD-5005,Nitrile Gloves (Case 1000),Safety Equipment,74.99,2,149.98,Phone,Delivered
+ORD-20957,SC-CL1009589,2024-09-01,PRD-2004,Paper Towel Rolls (Case 30),Janitorial,48.99,2,97.98,Phone,Delivered
+ORD-20958,SC-CL1009838,2024-02-01,PRD-4001,Wireless Mouse,IT Peripherals,24.99,2,49.98,Sales Rep,Delivered
+ORD-20959,SC-CL1009838,2024-02-01,PRD-5003,Hard Hats (Case 10),Safety Equipment,120.0,2,240.0,Sales Rep,Partial Delivery
+ORD-20960,SC-CL1009838,2024-02-01,PRD-1003,Printer Toner Cartridge,Office Supplies,89.99,2,179.98,Sales Rep,Delivered
+ORD-20961,SC-CL1009838,2024-06-01,PRD-3001,Coffee K-Cups (Box 80),Breakroom,42.99,1,42.99,Sales Rep,Delivered
+ORD-20962,SC-CL1009838,2024-09-01,PRD-1001,Copy Paper (Case),Office Supplies,45.99,8,367.92,Sales Rep,Delivered
+ORD-20963,SC-CL1009838,2024-12-01,PRD-2003,Hand Sanitizer Bulk (4gal),Janitorial,78.5,3,235.5,Sales Rep,Delivered
+ORD-20964,SC-CL1009838,2024-12-01,PRD-4005,Monitor Stand (Adjustable),IT Peripherals,44.99,4,179.96,Sales Rep,Delivered
+ORD-20965,SC-CL1009845,2024-11-01,PRD-1005,Desk Organizer Set,Office Supplies,34.99,1,34.99,Phone,Partial Delivery
+ORD-20966,SC-CL1009845,2024-11-01,PRD-5002,Safety Goggles (12-pk),Safety Equipment,65.0,1,65.0,Phone,Delivered
+ORD-20967,SC-CL1009845,2024-01-01,PRD-5002,Safety Goggles (12-pk),Safety Equipment,65.0,2,130.0,Phone,Delivered
+ORD-20968,SC-CL1009845,2024-01-01,PRD-5006,Fire Extinguisher (ABC),Safety Equipment,110.0,2,220.0,Phone,Delivered
+ORD-20969,SC-CL1009845,2024-05-01,PRD-5002,Safety Goggles (12-pk),Safety Equipment,65.0,1,65.0,Phone,Partial Delivery
+ORD-20970,SC-CL1009845,2024-05-01,PRD-1003,Printer Toner Cartridge,Office Supplies,89.99,1,89.99,Phone,Delivered
+ORD-20971,SC-CL1010041,2024-03-01,PRD-1004,Manila Folders (Box 100),Office Supplies,24.75,2,49.5,Sales Rep,Delivered
+ORD-20972,SC-CL1010041,2024-03-01,PRD-1007,Laminating Pouches (200-pk),Office Supplies,42.5,3,127.5,Sales Rep,Delivered - Late
+ORD-20973,SC-CL1010041,2024-08-01,PRD-2004,Paper Towel Rolls (Case 30),Janitorial,48.99,1,48.99,Sales Rep,Delivered
+ORD-20974,SC-CL1010041,2024-08-01,PRD-5007,Ear Plugs (Box 200),Safety Equipment,28.99,1,28.99,Sales Rep,Delivered - Late
+ORD-20975,SC-CL1010041,2024-01-01,PRD-1005,Desk Organizer Set,Office Supplies,34.99,1,34.99,Sales Rep,Delivered
+ORD-20976,SC-CL1010411,2024-09-01,PRD-4005,Monitor Stand (Adjustable),IT Peripherals,44.99,1,44.99,Sales Rep,Delivered
+ORD-20977,SC-CL1010411,2024-12-01,PRD-2003,Hand Sanitizer Bulk (4gal),Janitorial,78.5,1,78.5,Sales Rep,Delivered
+ORD-20978,SC-CL1010411,2024-12-01,PRD-5002,Safety Goggles (12-pk),Safety Equipment,65.0,1,65.0,Sales Rep,Delivered
+ORD-20979,SC-CL1010411,2024-01-01,PRD-1001,Copy Paper (Case),Office Supplies,45.99,1,45.99,Sales Rep,Delivered
+ORD-20980,SC-CL1010411,2024-01-01,PRD-4004,Keyboard (Ergonomic),IT Peripherals,59.99,1,59.99,Sales Rep,Delivered
+ORD-20981,SC-CL1010411,2024-02-01,PRD-4001,Wireless Mouse,IT Peripherals,24.99,9,224.91,Sales Rep,Delivered
+ORD-20982,SC-CL1010411,2024-05-01,PRD-2004,Paper Towel Rolls (Case 30),Janitorial,48.99,1,48.99,Sales Rep,Delivered
+ORD-20983,SC-CL1010424,2024-04-01,PRD-4003,Webcam HD 1080p,IT Peripherals,79.99,9,719.91,Phone,Delivered
+ORD-20984,SC-CL1010424,2024-02-01,PRD-3002,Disposable Cups (500-ct),Breakroom,29.5,4,118.0,Phone,Partial Delivery
+ORD-20985,SC-CL1010424,2024-02-01,PRD-5004,Hi-Vis Vests (25-pk),Safety Equipment,95.5,4,382.0,Phone,Delivered
+ORD-20986,SC-CL1010424,2024-01-01,PRD-2002,Trash Bags (Case 200),Janitorial,52.0,1,52.0,Phone,Delivered - Late
+ORD-20987,SC-CL1010424,2024-01-01,PRD-5007,Ear Plugs (Box 200),Safety Equipment,28.99,2,57.98,Phone,Partial Delivery
+ORD-20988,SC-CL1010424,2024-01-01,PRD-3001,Coffee K-Cups (Box 80),Breakroom,42.99,2,85.98,Phone,Delivered
+ORD-20989,SC-CL1010532,2024-04-01,PRD-5005,Nitrile Gloves (Case 1000),Safety Equipment,74.99,2,149.98,Sales Rep,Delivered - Late
+ORD-20990,SC-CL1010532,2024-04-01,PRD-5005,Nitrile Gloves (Case 1000),Safety Equipment,74.99,2,149.98,Sales Rep,Delivered
+ORD-20991,SC-CL1010532,2024-04-01,PRD-4005,Monitor Stand (Adjustable),IT Peripherals,44.99,3,134.97,Sales Rep,Delivered
+ORD-20992,SC-CL1010532,2024-03-01,PRD-4002,USB-C Hub (7-port),IT Peripherals,64.99,4,259.96,Sales Rep,Delivered
+ORD-20993,SC-CL1010532,2024-03-01,PRD-5007,Ear Plugs (Box 200),Safety Equipment,28.99,4,115.96,Sales Rep,Delivered
+ORD-20994,SC-CL1010532,2024-05-01,PRD-3004,Water Filters (6-pk),Breakroom,38.0,7,266.0,Sales Rep,Delivered
+ORD-20995,SC-CL1010982,2024-06-01,PRD-4005,Monitor Stand (Adjustable),IT Peripherals,44.99,8,359.92,Phone,Delivered
+ORD-20996,SC-CL1010982,2024-12-01,PRD-4004,Keyboard (Ergonomic),IT Peripherals,59.99,3,179.97,Phone,Delivered
+ORD-20997,SC-CL1010982,2024-12-01,PRD-3002,Disposable Cups (500-ct),Breakroom,29.5,3,88.5,Phone,Delivered
+ORD-20998,SC-CL1010982,2024-02-01,PRD-4003,Webcam HD 1080p,IT Peripherals,79.99,1,79.99,Phone,Delivered
+ORD-20999,SC-CL1010982,2024-02-01,PRD-3004,Water Filters (6-pk),Breakroom,38.0,1,38.0,Phone,Delivered
+ORD-21000,SC-CL1010982,2024-09-01,PRD-5006,Fire Extinguisher (ABC),Safety Equipment,110.0,1,110.0,Phone,Delivered
+ORD-21001,SC-CL1010982,2024-09-01,PRD-2003,Hand Sanitizer Bulk (4gal),Janitorial,78.5,1,78.5,Phone,Delivered
+ORD-21002,SC-CL1010982,2024-03-01,PRD-3004,Water Filters (6-pk),Breakroom,38.0,1,38.0,Phone,Delivered
+ORD-21003,SC-CL1010982,2024-03-01,PRD-1004,Manila Folders (Box 100),Office Supplies,24.75,1,24.75,Phone,Delivered
+ORD-21004,SC-CL1010982,2024-05-01,PRD-2001,Industrial Floor Cleaner (5gal),Janitorial,67.99,3,203.97,Phone,Delivered
+ORD-21005,SC-CL1010982,2024-05-01,PRD-4006,Surge Protector (8-outlet),IT Peripherals,32.5,4,130.0,Phone,Delivered
+ORD-21006,SC-CL1010982,2024-01-01,PRD-4006,Surge Protector (8-outlet),IT Peripherals,32.5,1,32.5,Phone,Partial Delivery
+ORD-21007,SC-CL1010982,2024-01-01,PRD-2004,Paper Towel Rolls (Case 30),Janitorial,48.99,1,48.99,Phone,Delivered
+ORD-21008,SC-CL1011189,2024-03-01,PRD-1001,Copy Paper (Case),Office Supplies,45.99,2,91.98,Phone,Delivered
+ORD-21009,SC-CL1011189,2024-10-01,PRD-3004,Water Filters (6-pk),Breakroom,38.0,2,76.0,Phone,Delivered
+ORD-21010,SC-CL1011189,2024-10-01,PRD-1007,Laminating Pouches (200-pk),Office Supplies,42.5,3,127.5,Phone,Delivered
+ORD-21011,SC-CL1011189,2024-12-01,PRD-3004,Water Filters (6-pk),Breakroom,38.0,1,38.0,Phone,Delivered
+ORD-21012,SC-CL1011189,2024-06-01,PRD-2001,Industrial Floor Cleaner (5gal),Janitorial,67.99,9,611.91,Phone,Delivered
+ORD-21013,SC-CL1011189,2024-04-01,PRD-5003,Hard Hats (Case 10),Safety Equipment,120.0,9,1080.0,Phone,Partial Delivery
+ORD-21014,SC-CL1011392,2024-04-01,PRD-1006,Whiteboard Markers (12-pk),Office Supplies,15.99,2,31.98,Phone,Delivered
+ORD-21015,SC-CL1011392,2024-04-01,PRD-1005,Desk Organizer Set,Office Supplies,34.99,2,69.98,Phone,Delivered
+ORD-21016,SC-CL1011392,2024-04-01,PRD-5005,Nitrile Gloves (Case 1000),Safety Equipment,74.99,2,149.98,Phone,Partial Delivery
+ORD-21017,SC-CL1011392,2024-02-01,PRD-4003,Webcam HD 1080p,IT Peripherals,79.99,2,159.98,Phone,Delivered
+ORD-21018,SC-CL1011392,2024-09-01,PRD-3004,Water Filters (6-pk),Breakroom,38.0,3,114.0,Phone,Delivered
+ORD-21019,SC-CL1011392,2024-09-01,PRD-1007,Laminating Pouches (200-pk),Office Supplies,42.5,3,127.5,Phone,Delivered
+ORD-21020,SC-CL1011392,2024-09-01,PRD-1002,Ballpoint Pens (Box 50),Office Supplies,18.5,3,55.5,Phone,Delivered
+ORD-21021,SC-CL1011392,2024-01-01,PRD-5002,Safety Goggles (12-pk),Safety Equipment,65.0,1,65.0,Phone,Delivered
+ORD-21022,SC-CL1011392,2024-01-01,PRD-5004,Hi-Vis Vests (25-pk),Safety Equipment,95.5,2,191.0,Phone,Delivered
+ORD-21023,SC-CL1011392,2024-02-01,PRD-2002,Trash Bags (Case 200),Janitorial,52.0,2,104.0,Phone,Delivered
+ORD-21024,SC-CL1011392,2024-02-01,PRD-2003,Hand Sanitizer Bulk (4gal),Janitorial,78.5,3,235.5,Phone,Delivered - Late
+ORD-21025,SC-CL1011392,2024-03-01,PRD-1001,Copy Paper (Case),Office Supplies,45.99,2,91.98,Phone,Delivered
+ORD-21026,SC-CL1011392,2024-03-01,PRD-3004,Water Filters (6-pk),Breakroom,38.0,2,76.0,Phone,Delivered
+ORD-21027,SC-CL1011392,2024-03-01,PRD-1001,Copy Paper (Case),Office Supplies,45.99,3,137.97,Phone,Delivered
+ORD-21028,SC-CL1011533,2024-07-01,PRD-4002,USB-C Hub (7-port),IT Peripherals,64.99,1,64.99,Online Portal,Delivered
+ORD-21029,SC-CL1011533,2024-07-01,PRD-5006,Fire Extinguisher (ABC),Safety Equipment,110.0,1,110.0,Online Portal,Delivered
+ORD-21030,SC-CL1011533,2024-07-01,PRD-5003,Hard Hats (Case 10),Safety Equipment,120.0,2,240.0,Online Portal,Delivered
+ORD-21031,SC-CL1011533,2024-08-01,PRD-1003,Printer Toner Cartridge,Office Supplies,89.99,1,89.99,Online Portal,Delivered
+ORD-21032,SC-CL1011533,2024-08-01,PRD-5001,First Aid Kit (Industrial),Safety Equipment,89.99,1,89.99,Online Portal,Delivered
+ORD-21033,SC-CL1011533,2024-05-01,PRD-2004,Paper Towel Rolls (Case 30),Janitorial,48.99,4,195.96,Online Portal,Delivered
+ORD-21034,SC-CL1011533,2024-05-01,PRD-5003,Hard Hats (Case 10),Safety Equipment,120.0,4,480.0,Online Portal,Partial Delivery
+ORD-21035,SC-CL1011589,2024-01-01,PRD-5004,Hi-Vis Vests (25-pk),Safety Equipment,95.5,5,477.5,Sales Rep,Delivered
+ORD-21036,SC-CL1011589,2024-01-01,PRD-1002,Ballpoint Pens (Box 50),Office Supplies,18.5,1,18.5,Sales Rep,Delivered - Late
+ORD-21037,SC-CL1011589,2024-01-01,PRD-5006,Fire Extinguisher (ABC),Safety Equipment,110.0,2,220.0,Sales Rep,Delivered
+ORD-21038,SC-CL1011589,2024-01-01,PRD-1003,Printer Toner Cartridge,Office Supplies,89.99,2,179.98,Sales Rep,Delivered
+ORD-21039,SC-CL1011589,2024-06-01,PRD-4006,Surge Protector (8-outlet),IT Peripherals,32.5,2,65.0,Sales Rep,Delivered
+ORD-21040,SC-CL1011589,2024-07-01,PRD-4003,Webcam HD 1080p,IT Peripherals,79.99,1,79.99,Sales Rep,Delivered
+ORD-21041,SC-CL1011589,2024-07-01,PRD-1003,Printer Toner Cartridge,Office Supplies,89.99,1,89.99,Sales Rep,Delivered
+ORD-21042,SC-CL1011589,2024-07-01,PRD-2005,Disinfectant Wipes (Case 12),Janitorial,55.75,1,55.75,Sales Rep,Delivered
+ORD-21043,SC-CL1011589,2024-04-01,PRD-2002,Trash Bags (Case 200),Janitorial,52.0,8,416.0,Sales Rep,Delivered
+ORD-21044,SC-CL1011821,2024-04-01,PRD-5005,Nitrile Gloves (Case 1000),Safety Equipment,74.99,3,224.97,Sales Rep,Delivered
+ORD-21045,SC-CL1011821,2024-04-01,PRD-4002,USB-C Hub (7-port),IT Peripherals,64.99,3,194.97,Sales Rep,Delivered
+ORD-21046,SC-CL1011821,2024-04-01,PRD-4001,Wireless Mouse,IT Peripherals,24.99,3,74.97,Sales Rep,Delivered
+ORD-21047,SC-CL1011821,2024-07-01,PRD-2005,Disinfectant Wipes (Case 12),Janitorial,55.75,3,167.25,Sales Rep,Delivered - Late
+ORD-21048,SC-CL1011821,2024-07-01,PRD-5002,Safety Goggles (12-pk),Safety Equipment,65.0,4,260.0,Sales Rep,Delivered
+ORD-21049,SC-CL1011821,2024-02-01,PRD-5002,Safety Goggles (12-pk),Safety Equipment,65.0,1,65.0,Sales Rep,Delivered
+ORD-21050,SC-CL1011821,2024-02-01,PRD-2004,Paper Towel Rolls (Case 30),Janitorial,48.99,2,97.98,Sales Rep,Delivered
+ORD-21051,SC-CL1011821,2024-02-01,PRD-2002,Trash Bags (Case 200),Janitorial,52.0,2,104.0,Sales Rep,Delivered
+ORD-21052,SC-CL1011821,2024-02-01,PRD-4006,Surge Protector (8-outlet),IT Peripherals,32.5,1,32.5,Sales Rep,Delivered
+ORD-21053,SC-CL1011821,2024-02-01,PRD-2001,Industrial Floor Cleaner (5gal),Janitorial,67.99,1,67.99,Sales Rep,Partial Delivery
+ORD-21054,SC-CL1011905,2024-06-01,PRD-1004,Manila Folders (Box 100),Office Supplies,24.75,3,74.25,Sales Rep,Delivered
+ORD-21055,SC-CL1011905,2024-06-01,PRD-1002,Ballpoint Pens (Box 50),Office Supplies,18.5,3,55.5,Sales Rep,Delivered
+ORD-21056,SC-CL1011905,2024-06-01,PRD-5005,Nitrile Gloves (Case 1000),Safety Equipment,74.99,3,224.97,Sales Rep,Delivered
+ORD-21057,SC-CL1011905,2024-03-01,PRD-1002,Ballpoint Pens (Box 50),Office Supplies,18.5,5,92.5,Sales Rep,Delivered
+ORD-21058,SC-CL1011905,2024-08-01,PRD-4003,Webcam HD 1080p,IT Peripherals,79.99,4,319.96,Sales Rep,Delivered
+ORD-21059,SC-CL1011905,2024-05-01,PRD-5001,First Aid Kit (Industrial),Safety Equipment,89.99,4,359.96,Sales Rep,Delivered
+ORD-21060,SC-CL1011905,2024-04-01,PRD-5007,Ear Plugs (Box 200),Safety Equipment,28.99,1,28.99,Sales Rep,Delivered
+ORD-21061,SC-CL1011905,2024-05-01,PRD-4002,USB-C Hub (7-port),IT Peripherals,64.99,1,64.99,Sales Rep,Delivered
+ORD-21062,SC-CL1012403,2024-06-01,PRD-5003,Hard Hats (Case 10),Safety Equipment,120.0,2,240.0,Online Portal,Delivered
+ORD-21063,SC-CL1012403,2024-07-01,PRD-5004,Hi-Vis Vests (25-pk),Safety Equipment,95.5,1,95.5,Online Portal,Delivered - Late
+ORD-21064,SC-CL1012403,2024-07-01,PRD-1005,Desk Organizer Set,Office Supplies,34.99,1,34.99,Online Portal,Delivered
+ORD-21065,SC-CL1012403,2024-07-01,PRD-1003,Printer Toner Cartridge,Office Supplies,89.99,2,179.98,Online Portal,Delivered - Late
+ORD-21066,SC-CL1012403,2024-02-01,PRD-4006,Surge Protector (8-outlet),IT Peripherals,32.5,9,292.5,Online Portal,Delivered
+ORD-21067,SC-CL1012403,2024-06-01,PRD-3001,Coffee K-Cups (Box 80),Breakroom,42.99,2,85.98,Online Portal,Delivered
+ORD-21068,SC-CL1012403,2024-06-01,PRD-5003,Hard Hats (Case 10),Safety Equipment,120.0,2,240.0,Online Portal,Delivered
+ORD-21069,SC-CL1012403,2024-06-01,PRD-5003,Hard Hats (Case 10),Safety Equipment,120.0,3,360.0,Online Portal,Delivered
+ORD-21070,SC-CL1012849,2024-08-01,PRD-4001,Wireless Mouse,IT Peripherals,24.99,5,124.95,Phone,Delivered
+ORD-21071,SC-CL1012849,2024-05-01,PRD-4006,Surge Protector (8-outlet),IT Peripherals,32.5,1,32.5,Phone,Delivered
+ORD-21072,SC-CL1012849,2024-10-01,PRD-5001,First Aid Kit (Industrial),Safety Equipment,89.99,2,179.98,Phone,Delivered
+ORD-21073,SC-CL1012849,2024-10-01,PRD-4006,Surge Protector (8-outlet),IT Peripherals,32.5,2,65.0,Phone,Delivered
+ORD-21074,SC-CL1012849,2024-10-01,PRD-4002,USB-C Hub (7-port),IT Peripherals,64.99,2,129.98,Phone,Delivered - Late
+ORD-21075,SC-CL1012849,2024-09-01,PRD-1005,Desk Organizer Set,Office Supplies,34.99,3,104.97,Phone,Delivered
+ORD-21076,SC-CL1012849,2024-05-01,PRD-1006,Whiteboard Markers (12-pk),Office Supplies,15.99,4,63.96,Phone,Partial Delivery
+ORD-21077,SC-CL1012849,2024-05-01,PRD-5001,First Aid Kit (Industrial),Safety Equipment,89.99,5,449.95,Phone,Delivered
+ORD-21078,SC-CL1012849,2024-07-01,PRD-5007,Ear Plugs (Box 200),Safety Equipment,28.99,2,57.98,Phone,Delivered
+ORD-21079,SC-CL1012849,2024-04-01,PRD-5001,First Aid Kit (Industrial),Safety Equipment,89.99,4,359.96,Phone,Delivered
+ORD-21080,SC-CL1012849,2024-04-01,PRD-5001,First Aid Kit (Industrial),Safety Equipment,89.99,4,359.96,Phone,Partial Delivery
+ORD-21081,SC-CL1013087,2024-01-01,PRD-5006,Fire Extinguisher (ABC),Safety Equipment,110.0,1,110.0,Phone,Delivered
+ORD-21082,SC-CL1013087,2024-06-01,PRD-2001,Industrial Floor Cleaner (5gal),Janitorial,67.99,1,67.99,Phone,Delivered
+ORD-21083,SC-CL1013087,2024-06-01,PRD-5002,Safety Goggles (12-pk),Safety Equipment,65.0,1,65.0,Phone,Delivered
+ORD-21084,SC-CL1013087,2024-06-01,PRD-1005,Desk Organizer Set,Office Supplies,34.99,2,69.98,Phone,Delivered
+ORD-21085,SC-CL1013087,2024-09-01,PRD-1007,Laminating Pouches (200-pk),Office Supplies,42.5,6,255.0,Phone,Partial Delivery
+ORD-21086,SC-CL1013087,2024-12-01,PRD-2003,Hand Sanitizer Bulk (4gal),Janitorial,78.5,3,235.5,Phone,Delivered
+ORD-21087,SC-CL1013087,2024-12-01,PRD-5006,Fire Extinguisher (ABC),Safety Equipment,110.0,3,330.0,Phone,Delivered
+ORD-21088,SC-CL1013087,2024-10-01,PRD-4001,Wireless Mouse,IT Peripherals,24.99,1,24.99,Phone,Delivered
+ORD-21089,SC-CL1013087,2024-10-01,PRD-5003,Hard Hats (Case 10),Safety Equipment,120.0,2,240.0,Phone,Delivered
+ORD-21090,SC-CL1013087,2024-10-01,PRD-3004,Water Filters (6-pk),Breakroom,38.0,2,76.0,Phone,Delivered
+ORD-21091,SC-CL1013087,2024-06-01,PRD-5002,Safety Goggles (12-pk),Safety Equipment,65.0,2,130.0,Phone,Partial Delivery
+ORD-21092,SC-CL1013087,2024-06-01,PRD-4002,USB-C Hub (7-port),IT Peripherals,64.99,3,194.97,Phone,Delivered
+ORD-21093,SC-CL1013087,2024-06-01,PRD-1002,Ballpoint Pens (Box 50),Office Supplies,18.5,3,55.5,Phone,Partial Delivery
+ORD-21094,SC-CL1013124,2024-07-01,PRD-1002,Ballpoint Pens (Box 50),Office Supplies,18.5,6,111.0,Online Portal,Delivered
+ORD-21095,SC-CL1013124,2024-04-01,PRD-5001,First Aid Kit (Industrial),Safety Equipment,89.99,1,89.99,Online Portal,Partial Delivery
+ORD-21096,SC-CL1013124,2024-04-01,PRD-1003,Printer Toner Cartridge,Office Supplies,89.99,1,89.99,Online Portal,Delivered - Late
+ORD-21097,SC-CL1013124,2024-04-01,PRD-5005,Nitrile Gloves (Case 1000),Safety Equipment,74.99,2,149.98,Online Portal,Delivered
+ORD-21098,SC-CL1013124,2024-03-01,PRD-1003,Printer Toner Cartridge,Office Supplies,89.99,8,719.92,Online Portal,Delivered
+ORD-21099,SC-CL1013124,2024-06-01,PRD-4006,Surge Protector (8-outlet),IT Peripherals,32.5,1,32.5,Online Portal,Delivered
+ORD-21100,SC-CL1013124,2024-03-01,PRD-3001,Coffee K-Cups (Box 80),Breakroom,42.99,1,42.99,Online Portal,Delivered
+ORD-21101,SC-CL1013285,2024-05-01,PRD-2004,Paper Towel Rolls (Case 30),Janitorial,48.99,3,146.97,Online Portal,Delivered - Late
+ORD-21102,SC-CL1013285,2024-03-01,PRD-4002,USB-C Hub (7-port),IT Peripherals,64.99,4,259.96,Online Portal,Delivered
+ORD-21103,SC-CL1013285,2024-03-01,PRD-4002,USB-C Hub (7-port),IT Peripherals,64.99,5,324.95,Online Portal,Delivered
+ORD-21104,SC-CL1013285,2024-05-01,PRD-1006,Whiteboard Markers (12-pk),Office Supplies,15.99,3,47.97,Online Portal,Delivered
+ORD-21105,SC-CL1013285,2024-05-01,PRD-2001,Industrial Floor Cleaner (5gal),Janitorial,67.99,4,271.96,Online Portal,Delivered
+ORD-21106,SC-CL1013305,2024-03-01,PRD-1004,Manila Folders (Box 100),Office Supplies,24.75,2,49.5,Phone,Partial Delivery
+ORD-21107,SC-CL1013305,2024-01-01,PRD-3001,Coffee K-Cups (Box 80),Breakroom,42.99,2,85.98,Phone,Delivered
+ORD-21108,SC-CL1013305,2024-01-01,PRD-2003,Hand Sanitizer Bulk (4gal),Janitorial,78.5,2,157.0,Phone,Delivered
+ORD-21109,SC-CL1013305,2024-01-01,PRD-5004,Hi-Vis Vests (25-pk),Safety Equipment,95.5,3,286.5,Phone,Delivered
+ORD-21110,SC-CL1013305,2024-10-01,PRD-1001,Copy Paper (Case),Office Supplies,45.99,9,413.91,Phone,Delivered
+ORD-21111,SC-CL1013305,2024-05-01,PRD-4004,Keyboard (Ergonomic),IT Peripherals,59.99,3,179.97,Phone,Delivered
+ORD-21112,SC-CL1013305,2024-02-01,PRD-1001,Copy Paper (Case),Office Supplies,45.99,1,45.99,Phone,Delivered
+ORD-21113,SC-CL1013305,2024-02-01,PRD-3004,Water Filters (6-pk),Breakroom,38.0,1,38.0,Phone,Delivered
+ORD-21114,SC-CL1013305,2024-02-01,PRD-2005,Disinfectant Wipes (Case 12),Janitorial,55.75,2,111.5,Phone,Delivered
+ORD-21115,SC-CL1013305,2024-06-01,PRD-3004,Water Filters (6-pk),Breakroom,38.0,3,114.0,Phone,Delivered
+ORD-21116,SC-CL1013305,2024-06-01,PRD-5006,Fire Extinguisher (ABC),Safety Equipment,110.0,4,440.0,Phone,Delivered - Late
+ORD-21117,SC-CL1013305,2024-06-01,PRD-5007,Ear Plugs (Box 200),Safety Equipment,28.99,1,28.99,Phone,Delivered
+ORD-21118,SC-CL1013305,2024-06-01,PRD-4005,Monitor Stand (Adjustable),IT Peripherals,44.99,1,44.99,Phone,Delivered
+ORD-21119,SC-CL1013305,2024-06-01,PRD-1003,Printer Toner Cartridge,Office Supplies,89.99,1,89.99,Phone,Delivered
+ORD-21120,SC-CL1013305,2024-03-01,PRD-2003,Hand Sanitizer Bulk (4gal),Janitorial,78.5,6,471.0,Phone,Delivered
+ORD-21121,SC-CL1013305,2024-01-01,PRD-1003,Printer Toner Cartridge,Office Supplies,89.99,2,179.98,Phone,Partial Delivery
+ORD-21122,SC-CL1013305,2024-01-01,PRD-4003,Webcam HD 1080p,IT Peripherals,79.99,2,159.98,Phone,Delivered
+ORD-21123,SC-CL1013305,2024-01-01,PRD-5002,Safety Goggles (12-pk),Safety Equipment,65.0,2,130.0,Phone,Delivered
+ORD-21124,SC-CL1013643,2024-01-01,PRD-3002,Disposable Cups (500-ct),Breakroom,29.5,1,29.5,Phone,Delivered
+ORD-21125,SC-CL1013643,2024-01-01,PRD-5004,Hi-Vis Vests (25-pk),Safety Equipment,95.5,1,95.5,Phone,Delivered
+ORD-21126,SC-CL1013643,2024-08-01,PRD-1005,Desk Organizer Set,Office Supplies,34.99,4,139.96,Phone,Delivered
+ORD-21127,SC-CL1013643,2024-08-01,PRD-1006,Whiteboard Markers (12-pk),Office Supplies,15.99,5,79.95,Phone,Delivered
+ORD-21128,SC-CL1013643,2024-06-01,PRD-5001,First Aid Kit (Industrial),Safety Equipment,89.99,2,179.98,Phone,Partial Delivery
+ORD-21129,SC-CL1013643,2024-06-01,PRD-3001,Coffee K-Cups (Box 80),Breakroom,42.99,3,128.97,Phone,Delivered
+ORD-21130,SC-CL1013643,2024-04-01,PRD-2001,Industrial Floor Cleaner (5gal),Janitorial,67.99,2,135.98,Phone,Delivered
+ORD-21131,SC-CL1013643,2024-04-01,PRD-1005,Desk Organizer Set,Office Supplies,34.99,2,69.98,Phone,Delivered
+ORD-21132,SC-CL1013643,2024-03-01,PRD-5002,Safety Goggles (12-pk),Safety Equipment,65.0,2,130.0,Phone,Delivered - Late
+ORD-21133,SC-CL1013643,2024-02-01,PRD-1001,Copy Paper (Case),Office Supplies,45.99,3,137.97,Phone,Delivered
+ORD-21134,SC-CL1013643,2024-02-01,PRD-2005,Disinfectant Wipes (Case 12),Janitorial,55.75,4,223.0,Phone,Delivered
+ORD-21135,SC-CL1013643,2024-05-01,PRD-3003,Snack Variety Box (48-ct),Breakroom,56.99,1,56.99,Phone,Delivered
+ORD-21136,SC-CL1013643,2024-05-01,PRD-1007,Laminating Pouches (200-pk),Office Supplies,42.5,1,42.5,Phone,Delivered
+ORD-21137,SC-CL1013643,2024-05-01,PRD-4001,Wireless Mouse,IT Peripherals,24.99,1,24.99,Phone,Delivered
+ORD-21138,SC-CL1013762,2024-06-01,PRD-2004,Paper Towel Rolls (Case 30),Janitorial,48.99,6,293.94,Online Portal,Delivered
+ORD-21139,SC-CL1013762,2024-11-01,PRD-2001,Industrial Floor Cleaner (5gal),Janitorial,67.99,4,271.96,Online Portal,Delivered
+ORD-21140,SC-CL1013762,2024-11-01,PRD-3001,Coffee K-Cups (Box 80),Breakroom,42.99,4,171.96,Online Portal,Delivered
+ORD-21141,SC-CL1013762,2024-04-01,PRD-3002,Disposable Cups (500-ct),Breakroom,29.5,4,118.0,Online Portal,Delivered
+ORD-21142,SC-CL1013762,2024-07-01,PRD-1002,Ballpoint Pens (Box 50),Office Supplies,18.5,3,55.5,Online Portal,Delivered
+ORD-21143,SC-CL1013762,2024-07-01,PRD-5002,Safety Goggles (12-pk),Safety Equipment,65.0,3,195.0,Online Portal,Delivered - Late
+ORD-21144,SC-CL1013878,2024-02-01,PRD-1003,Printer Toner Cartridge,Office Supplies,89.99,3,269.97,Sales Rep,Delivered
+ORD-21145,SC-CL1013878,2024-02-01,PRD-2002,Trash Bags (Case 200),Janitorial,52.0,3,156.0,Sales Rep,Delivered
+ORD-21146,SC-CL1013878,2024-02-01,PRD-4004,Keyboard (Ergonomic),IT Peripherals,59.99,3,179.97,Sales Rep,Delivered - Late
+ORD-21147,SC-CL1013878,2024-10-01,PRD-1004,Manila Folders (Box 100),Office Supplies,24.75,1,24.75,Sales Rep,Delivered
+ORD-21148,SC-CL1013878,2024-10-01,PRD-5006,Fire Extinguisher (ABC),Safety Equipment,110.0,1,110.0,Sales Rep,Delivered
+ORD-21149,SC-CL1013878,2024-10-01,PRD-4003,Webcam HD 1080p,IT Peripherals,79.99,2,159.98,Sales Rep,Delivered
+ORD-21150,SC-CL1013878,2024-03-01,PRD-1006,Whiteboard Markers (12-pk),Office Supplies,15.99,1,15.99,Sales Rep,Delivered
+ORD-21151,SC-CL1014129,2024-01-01,PRD-2001,Industrial Floor Cleaner (5gal),Janitorial,67.99,1,67.99,Sales Rep,Delivered
+ORD-21152,SC-CL1014129,2024-01-01,PRD-1005,Desk Organizer Set,Office Supplies,34.99,1,34.99,Sales Rep,Delivered
+ORD-21153,SC-CL1014129,2024-01-01,PRD-1005,Desk Organizer Set,Office Supplies,34.99,2,69.98,Sales Rep,Delivered
+ORD-21154,SC-CL1014129,2024-02-01,PRD-2004,Paper Towel Rolls (Case 30),Janitorial,48.99,1,48.99,Sales Rep,Delivered
+ORD-21155,SC-CL1014129,2024-06-01,PRD-1007,Laminating Pouches (200-pk),Office Supplies,42.5,2,85.0,Sales Rep,Delivered
+ORD-21156,SC-CL1014129,2024-06-01,PRD-5003,Hard Hats (Case 10),Safety Equipment,120.0,2,240.0,Sales Rep,Delivered
+ORD-21157,SC-CL1014129,2024-06-01,PRD-4003,Webcam HD 1080p,IT Peripherals,79.99,2,159.98,Sales Rep,Delivered
+ORD-21158,SC-CL1014150,2024-06-01,PRD-2001,Industrial Floor Cleaner (5gal),Janitorial,67.99,1,67.99,Phone,Delivered
+ORD-21159,SC-CL1014150,2024-06-01,PRD-4003,Webcam HD 1080p,IT Peripherals,79.99,1,79.99,Phone,Delivered
+ORD-21160,SC-CL1014150,2024-11-01,PRD-1002,Ballpoint Pens (Box 50),Office Supplies,18.5,3,55.5,Phone,Delivered
+ORD-21161,SC-CL1014150,2024-11-01,PRD-4004,Keyboard (Ergonomic),IT Peripherals,59.99,3,179.97,Phone,Delivered - Late
+ORD-21162,SC-CL1014150,2024-01-01,PRD-1002,Ballpoint Pens (Box 50),Office Supplies,18.5,2,37.0,Phone,Delivered
+ORD-21163,SC-CL1014150,2024-01-01,PRD-5006,Fire Extinguisher (ABC),Safety Equipment,110.0,2,220.0,Phone,Delivered
+ORD-21164,SC-CL1014150,2024-04-01,PRD-5005,Nitrile Gloves (Case 1000),Safety Equipment,74.99,3,224.97,Phone,Delivered
+ORD-21165,SC-CL1014150,2024-04-01,PRD-2003,Hand Sanitizer Bulk (4gal),Janitorial,78.5,4,314.0,Phone,Delivered
+ORD-21166,SC-CL1014150,2024-09-01,PRD-5004,Hi-Vis Vests (25-pk),Safety Equipment,95.5,2,191.0,Phone,Delivered
+ORD-21167,SC-CL1014150,2024-09-01,PRD-4005,Monitor Stand (Adjustable),IT Peripherals,44.99,3,134.97,Phone,Partial Delivery
+ORD-21168,SC-CL1014150,2024-07-01,PRD-1002,Ballpoint Pens (Box 50),Office Supplies,18.5,8,148.0,Phone,Delivered
+ORD-21169,SC-CL1014150,2024-03-01,PRD-5002,Safety Goggles (12-pk),Safety Equipment,65.0,3,195.0,Phone,Delivered - Late
+ORD-21170,SC-CL1014150,2024-03-01,PRD-4004,Keyboard (Ergonomic),IT Peripherals,59.99,3,179.97,Phone,Delivered
+ORD-21171,SC-CL1014572,2024-05-01,PRD-2003,Hand Sanitizer Bulk (4gal),Janitorial,78.5,1,78.5,Sales Rep,Delivered
+ORD-21172,SC-CL1014572,2024-05-01,PRD-2001,Industrial Floor Cleaner (5gal),Janitorial,67.99,2,135.98,Sales Rep,Delivered - Late
+ORD-21173,SC-CL1014572,2024-05-01,PRD-1003,Printer Toner Cartridge,Office Supplies,89.99,2,179.98,Sales Rep,Delivered
+ORD-21174,SC-CL1014572,2024-06-01,PRD-1001,Copy Paper (Case),Office Supplies,45.99,3,137.97,Sales Rep,Delivered - Late
+ORD-21175,SC-CL1014572,2024-06-01,PRD-1004,Manila Folders (Box 100),Office Supplies,24.75,3,74.25,Sales Rep,Delivered - Late
+ORD-21176,SC-CL1014572,2024-06-01,PRD-4004,Keyboard (Ergonomic),IT Peripherals,59.99,3,179.97,Sales Rep,Delivered
+ORD-21177,SC-CL1014572,2024-03-01,PRD-4005,Monitor Stand (Adjustable),IT Peripherals,44.99,1,44.99,Sales Rep,Delivered
+ORD-21178,SC-CL1014572,2024-03-01,PRD-4001,Wireless Mouse,IT Peripherals,24.99,1,24.99,Sales Rep,Delivered
+ORD-21179,SC-CL1014572,2024-04-01,PRD-5007,Ear Plugs (Box 200),Safety Equipment,28.99,3,86.97,Sales Rep,Delivered
+ORD-21180,SC-CL1014572,2024-04-01,PRD-5003,Hard Hats (Case 10),Safety Equipment,120.0,3,360.0,Sales Rep,Delivered
+ORD-21181,SC-CL1014572,2024-01-01,PRD-3001,Coffee K-Cups (Box 80),Breakroom,42.99,1,42.99,Sales Rep,Delivered
+ORD-21182,SC-CL1014572,2024-08-01,PRD-4004,Keyboard (Ergonomic),IT Peripherals,59.99,9,539.91,Sales Rep,Delivered
+ORD-21183,SC-CL1014572,2024-05-01,PRD-1004,Manila Folders (Box 100),Office Supplies,24.75,9,222.75,Sales Rep,Delivered
+ORD-21184,SC-CL1015083,2024-08-01,PRD-1002,Ballpoint Pens (Box 50),Office Supplies,18.5,1,18.5,Phone,Delivered
+ORD-21185,SC-CL1015083,2024-04-01,PRD-3002,Disposable Cups (500-ct),Breakroom,29.5,2,59.0,Phone,Delivered
+ORD-21186,SC-CL1015083,2024-04-01,PRD-1001,Copy Paper (Case),Office Supplies,45.99,2,91.98,Phone,Delivered
+ORD-21187,SC-CL1015083,2024-04-01,PRD-5004,Hi-Vis Vests (25-pk),Safety Equipment,95.5,3,286.5,Phone,Delivered
+ORD-21188,SC-CL1015083,2024-07-01,PRD-5004,Hi-Vis Vests (25-pk),Safety Equipment,95.5,3,286.5,Phone,Delivered
+ORD-21189,SC-CL1015083,2024-10-01,PRD-2003,Hand Sanitizer Bulk (4gal),Janitorial,78.5,9,706.5,Phone,Delivered - Late
+ORD-21190,SC-CL1015083,2024-11-01,PRD-1001,Copy Paper (Case),Office Supplies,45.99,1,45.99,Phone,Delivered
+ORD-21191,SC-CL1015359,2024-06-01,PRD-2003,Hand Sanitizer Bulk (4gal),Janitorial,78.5,4,314.0,Phone,Delivered
+ORD-21192,SC-CL1015359,2024-05-01,PRD-1005,Desk Organizer Set,Office Supplies,34.99,2,69.98,Phone,Delivered
+ORD-21193,SC-CL1015359,2024-05-01,PRD-5007,Ear Plugs (Box 200),Safety Equipment,28.99,2,57.98,Phone,Delivered
+ORD-21194,SC-CL1015359,2024-05-01,PRD-1001,Copy Paper (Case),Office Supplies,45.99,3,137.97,Phone,Delivered
+ORD-21195,SC-CL1015359,2024-01-01,PRD-2005,Disinfectant Wipes (Case 12),Janitorial,55.75,2,111.5,Phone,Delivered
+ORD-21196,SC-CL1015359,2024-01-01,PRD-4001,Wireless Mouse,IT Peripherals,24.99,2,49.98,Phone,Delivered
+ORD-21197,SC-CL1015359,2024-01-01,PRD-1001,Copy Paper (Case),Office Supplies,45.99,3,137.97,Phone,Delivered
+ORD-21198,SC-CL1015359,2024-04-01,PRD-1007,Laminating Pouches (200-pk),Office Supplies,42.5,3,127.5,Phone,Delivered
+ORD-21199,SC-CL1015359,2024-04-01,PRD-1003,Printer Toner Cartridge,Office Supplies,89.99,4,359.96,Phone,Delivered
+ORD-21200,SC-CL1015387,2024-12-01,PRD-4006,Surge Protector (8-outlet),IT Peripherals,32.5,2,65.0,Sales Rep,Delivered
+ORD-21201,SC-CL1015387,2024-10-01,PRD-3004,Water Filters (6-pk),Breakroom,38.0,2,76.0,Sales Rep,Delivered
+ORD-21202,SC-CL1015387,2024-10-01,PRD-2004,Paper Towel Rolls (Case 30),Janitorial,48.99,2,97.98,Sales Rep,Delivered
+ORD-21203,SC-CL1015387,2024-07-01,PRD-2005,Disinfectant Wipes (Case 12),Janitorial,55.75,7,390.25,Sales Rep,Delivered - Late
+ORD-21204,SC-CL1015387,2024-01-01,PRD-4003,Webcam HD 1080p,IT Peripherals,79.99,3,239.97,Sales Rep,Delivered
+ORD-21205,SC-CL1015387,2024-01-01,PRD-2005,Disinfectant Wipes (Case 12),Janitorial,55.75,4,223.0,Sales Rep,Delivered
+ORD-21206,SC-CL1015387,2024-04-01,PRD-2002,Trash Bags (Case 200),Janitorial,52.0,7,364.0,Sales Rep,Delivered
+ORD-21207,SC-CL1015387,2024-09-01,PRD-1007,Laminating Pouches (200-pk),Office Supplies,42.5,1,42.5,Sales Rep,Delivered
+ORD-21208,SC-CL1015387,2024-01-01,PRD-2004,Paper Towel Rolls (Case 30),Janitorial,48.99,2,97.98,Sales Rep,Delivered
+ORD-21209,SC-CL1015387,2024-01-01,PRD-3003,Snack Variety Box (48-ct),Breakroom,56.99,3,170.97,Sales Rep,Partial Delivery
+ORD-21210,SC-CL1015387,2024-01-01,PRD-2002,Trash Bags (Case 200),Janitorial,52.0,3,156.0,Sales Rep,Delivered
+ORD-21211,SC-CL1015387,2024-08-01,PRD-3001,Coffee K-Cups (Box 80),Breakroom,42.99,1,42.99,Sales Rep,Delivered
+ORD-21212,SC-CL1015387,2024-08-01,PRD-5002,Safety Goggles (12-pk),Safety Equipment,65.0,1,65.0,Sales Rep,Delivered
+ORD-21213,SC-CL1015387,2024-08-01,PRD-1007,Laminating Pouches (200-pk),Office Supplies,42.5,2,85.0,Sales Rep,Delivered
+ORD-21214,SC-CL1015387,2024-02-01,PRD-5004,Hi-Vis Vests (25-pk),Safety Equipment,95.5,2,191.0,Sales Rep,Delivered
+ORD-21215,SC-CL1015387,2024-02-01,PRD-5001,First Aid Kit (Industrial),Safety Equipment,89.99,2,179.98,Sales Rep,Delivered
+ORD-21216,SC-CL1015387,2024-02-01,PRD-4003,Webcam HD 1080p,IT Peripherals,79.99,2,159.98,Sales Rep,Delivered
+ORD-21217,SC-CL1015842,2024-06-01,PRD-5002,Safety Goggles (12-pk),Safety Equipment,65.0,4,260.0,Phone,Delivered
+ORD-21218,SC-CL1015842,2024-06-01,PRD-1004,Manila Folders (Box 100),Office Supplies,24.75,4,99.0,Phone,Partial Delivery
+ORD-21219,SC-CL1015842,2024-09-01,PRD-1003,Printer Toner Cartridge,Office Supplies,89.99,1,89.99,Phone,Delivered - Late
+ORD-21220,SC-CL1015842,2024-09-01,PRD-4005,Monitor Stand (Adjustable),IT Peripherals,44.99,2,89.98,Phone,Partial Delivery
+ORD-21221,SC-CL1015842,2024-09-01,PRD-4002,USB-C Hub (7-port),IT Peripherals,64.99,2,129.98,Phone,Delivered
+ORD-21222,SC-CL1015842,2024-03-01,PRD-5002,Safety Goggles (12-pk),Safety Equipment,65.0,4,260.0,Phone,Delivered
+ORD-21223,SC-CL1015842,2024-03-01,PRD-5006,Fire Extinguisher (ABC),Safety Equipment,110.0,4,440.0,Phone,Delivered
+ORD-21224,SC-CL1016337,2024-03-01,PRD-1007,Laminating Pouches (200-pk),Office Supplies,42.5,1,42.5,Sales Rep,Delivered
+ORD-21225,SC-CL1016337,2024-03-01,PRD-2004,Paper Towel Rolls (Case 30),Janitorial,48.99,1,48.99,Sales Rep,Delivered
+ORD-21226,SC-CL1016337,2024-03-01,PRD-5007,Ear Plugs (Box 200),Safety Equipment,28.99,1,28.99,Sales Rep,Delivered
+ORD-21227,SC-CL1016337,2024-06-01,PRD-2001,Industrial Floor Cleaner (5gal),Janitorial,67.99,3,203.97,Sales Rep,Delivered
+ORD-21228,SC-CL1016337,2024-06-01,PRD-5007,Ear Plugs (Box 200),Safety Equipment,28.99,3,86.97,Sales Rep,Delivered
+ORD-21229,SC-CL1016337,2024-06-01,PRD-5001,First Aid Kit (Industrial),Safety Equipment,89.99,3,269.97,Sales Rep,Partial Delivery
+ORD-21230,SC-CL1016337,2024-08-01,PRD-2002,Trash Bags (Case 200),Janitorial,52.0,4,208.0,Sales Rep,Delivered - Late
+ORD-21231,SC-CL1016337,2024-08-01,PRD-3003,Snack Variety Box (48-ct),Breakroom,56.99,5,284.95,Sales Rep,Delivered
+ORD-21232,SC-CL1016337,2024-12-01,PRD-2005,Disinfectant Wipes (Case 12),Janitorial,55.75,2,111.5,Sales Rep,Delivered
+ORD-21233,SC-CL1016337,2024-01-01,PRD-5003,Hard Hats (Case 10),Safety Equipment,120.0,7,840.0,Sales Rep,Delivered

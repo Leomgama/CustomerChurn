@@ -1,0 +1,30 @@
+product_id,product_name,product_category,unit_price
+PRD-1001,Copy Paper (Case),Office Supplies,45.99
+PRD-1002,Ballpoint Pens (Box 50),Office Supplies,18.5
+PRD-1003,Printer Toner Cartridge,Office Supplies,89.99
+PRD-1004,Manila Folders (Box 100),Office Supplies,24.75
+PRD-1005,Desk Organizer Set,Office Supplies,34.99
+PRD-1006,Whiteboard Markers (12-pk),Office Supplies,15.99
+PRD-1007,Laminating Pouches (200-pk),Office Supplies,42.5
+PRD-2001,Industrial Floor Cleaner (5gal),Janitorial,67.99
+PRD-2002,Trash Bags (Case 200),Janitorial,52.0
+PRD-2003,Hand Sanitizer Bulk (4gal),Janitorial,78.5
+PRD-2004,Paper Towel Rolls (Case 30),Janitorial,48.99
+PRD-2005,Disinfectant Wipes (Case 12),Janitorial,55.75
+PRD-3001,Coffee K-Cups (Box 80),Breakroom,42.99
+PRD-3002,Disposable Cups (500-ct),Breakroom,29.5
+PRD-3003,Snack Variety Box (48-ct),Breakroom,56.99
+PRD-3004,Water Filters (6-pk),Breakroom,38.0
+PRD-4001,Wireless Mouse,IT Peripherals,24.99
+PRD-4002,USB-C Hub (7-port),IT Peripherals,64.99
+PRD-4003,Webcam HD 1080p,IT Peripherals,79.99
+PRD-4004,Keyboard (Ergonomic),IT Peripherals,59.99
+PRD-4005,Monitor Stand (Adjustable),IT Peripherals,44.99
+PRD-4006,Surge Protector (8-outlet),IT Peripherals,32.5
+PRD-5001,First Aid Kit (Industrial),Safety Equipment,89.99
+PRD-5002,Safety Goggles (12-pk),Safety Equipment,65.0
+PRD-5003,Hard Hats (Case 10),Safety Equipment,120.0
+PRD-5004,Hi-Vis Vests (25-pk),Safety Equipment,95.5
+PRD-5005,Nitrile Gloves (Case 1000),Safety Equipment,74.99
+PRD-5006,Fire Extinguisher (ABC),Safety Equipment,110.0
+PRD-5007,Ear Plugs (Box 200),Safety Equipment,28.99
