@@ -44,4 +44,4 @@ jupyter notebook customers_churn.ipynb
 
 ## Author
 
-Leonardo — [GitHub](https://github.com/Leomgama) · [LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN)
+Leonardo — [GitHub](https://github.com/Leomgama) · [LinkedIn](https://www.linkedin.com/in/leonardo-gama-a99648279/)
